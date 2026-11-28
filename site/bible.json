@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "at Marrow Cut shed, holding Nour’s tally card, witnessing the ghost rig"
+      "status": "Marrow Cut shed, entered in Dray's book as Marrow Cut's dispatcher, riding with the book, knee still bad"
     },
     {
       "name": "Miko",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "at Marrow Cut shed, unbadged and unwritten in Dray’s book"
+      "status": "Marrow Cut shed, still nameless and off every board, badge C9-047 back in Dray's book"
     },
     {
       "name": "the man in the pod",
@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "at Marrow Cut shed, watching an unplated ghost rig head toward Culvert Nine"
+      "status": "Marrow Cut shed, book open, bound to run the yard on Kass's schedule and to no plate sold without her entry"
     },
     {
       "name": "Tobin",
@@ -462,7 +462,8 @@
       "The coast tender’s work-lamp finally moves up the spur; a headlight swings into the shed and Ospina steps down holding File 2244 in one hand and the chipped crescent die in the other, her seal authority ring blinking red on her thumb."
     ],
     "events": [
-      "An unplated ghost rig blows past Marrow Cut’s shed on the shutdown line, heading for Culvert Nine, and someone rides its crew box without a plate."
+      "An unplated ghost rig blows past Marrow Cut’s shed on the shutdown line, heading for Culvert Nine, and someone rides its crew box without a plate.",
+      "Kass confessed to lifting badge C9-047, traded it and what they know about Ospina's chipped seal die for Marrow Cut's own schedule, signed the dispatcher line in ink, and logged the ghost rig's plate as their first entry — which Dray recognizes as one he already sold."
     ]
   }
 }
