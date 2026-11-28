@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "white spur switch stand, kneeling over a dry-inked run sheet with a dented D, Tobin bracing to rise"
+      "status": "on their feet at the switch stand, margin entry half-made (a dry dented D), twenty minutes of warm block left"
     },
     {
       "name": "Miko",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "against the sleeper panel, unwritten, breath at one in seven"
+      "status": "against the sleeper panel at the switch stand, no name taken, breath one in seven, choosing the ditch"
     },
     {
       "name": "Amil Sorge",
@@ -530,7 +530,8 @@
     ],
     "events": [
       "At the switch stand Kass props Tobin against the sleeper panel and prints the first letter of the false name Dov Rennick into the margin of her run sheet, offering him the idle coast tender; Tobin, one breath in six, laughs at the pen.",
-      "Tobin refused even the false name Kass offered and called names handles that get people carried, while Kass's pen froze dry and left only a dent where Dov Rennick should have been."
+      "Tobin refused even the false name Kass offered and called names handles that get people carried, while Kass's pen froze dry and left only a dent where Dov Rennick should have been.",
+      "Kass laid out the tender as the body-case — heater, bunk, cartridge, cutters at Anza — and Tobin answered that Ospina's red ring reads whatever is stood on paper, leaving the bare choice between his body on a shelf and himself in the ditch, until the tender's block began to cool and he told them to let it die."
     ]
   }
 }

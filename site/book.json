@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 149707,
-  "passages": 243,
+  "words": 150415,
+  "passages": 244,
   "arcs": [
     {
       "number": 1,
@@ -317,8 +317,8 @@
       "number": 39,
       "numeral": "XXXIX",
       "title": "The Offer",
-      "words": 1170,
-      "passages": 2
+      "words": 1878,
+      "passages": 3
     }
   ]
 }
