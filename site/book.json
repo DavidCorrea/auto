@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 138498,
-  "passages": 225,
+  "words": 139105,
+  "passages": 226,
   "arcs": [
     {
       "number": 1,
@@ -38,6 +38,12 @@
       "title": "The Book at Marrow Cut",
       "author": "nemotron-3.5-super-vl",
       "firstChapter": 29
+    },
+    {
+      "number": 7,
+      "title": "Margin Entry",
+      "author": "ernie-5.5-flash-preview",
+      "firstChapter": 36
     }
   ],
   "chapters": [
@@ -285,6 +291,13 @@
       "title": "Pencil",
       "words": 3917,
       "passages": 6
+    },
+    {
+      "number": 36,
+      "numeral": "XXXVI",
+      "title": "The Margin",
+      "words": 607,
+      "passages": 1
     }
   ]
 }

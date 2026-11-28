@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "blocked at Culvert Nine’s jaw by Brill’s refusal, with Dray’s rig arrived behind her"
+      "status": "stranded at Culvert Nine's jaw with an empty flatbed"
     },
     {
       "name": "Kass",
@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "dispatcher entry written, warned by Ospina they're party to yard's moves and exposed to Kettering"
+      "status": "on the white spur, outbound and alone, racing Ospina's red ring; bad knee"
     },
     {
       "name": "Miko",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Marrow Cut shed, on deck of rig 4414, no badge, no plate, name written in pencil on Culvert Nine board, hand lamp hung in crew box"
+      "status": "Culvert Nine provisional storeroom loader in pencil, no badge, no plate, hand lamp hung in crew box"
     },
     {
       "name": "the man in the pod",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "arrived at Marrow Cut shed on coast tender, holding File 2244 and chipped die, ring blinking red"
+      "status": "at Marrow Cut with File 2244 and the chipped die, red ring blinking, demanding the name wired to plate 4409"
     },
     {
       "name": "Pell",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "Culvert Nine storeroom, shelves bare, crew's winter spent, Joss Hallen wired to Plate 4217"
+      "status": "Culvert Nine storeroom bare, crew winter spent, Joss Hallen wired to Plate 4217"
     },
     {
       "name": "Fenn",
@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "Marrow Cut shed, yard master, book open with first schedule posted, plate stamp capped"
+      "status": "Marrow Cut yard master, plate 4409 sold to an unknown name in the shed, rig 4412 moved north with Halla Sim"
     },
     {
       "name": "Tobin",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "walking the white spur with two days' water, no plate, no name in book, margin entry only"
+      "status": "on the white spur with two days' water, no plate, margin entry only"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Marrow Cut bench, plate-cutter, three letters left on own plate (A, M, L), enforced Tobin's spur run onto book"
+      "status": "three letters left on their own plate (A, M, L), cut Tobin's wire with two witnesses"
     },
     {
       "name": "Halla Sim",
@@ -152,24 +152,18 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "aboard rig 4412, northbound to Anza, ten cans, yard seal, name in book"
+      "status": "plate 4412, northbound to Anza with ten cans, name in book"
     }
   ],
   "threads": [
     "Whether Kettering's morning desk will clear V. Ospina's flagged seal authority before the review closes.",
     "Fenn filed compressor priority from Culvert Nine's reader without the trade Rhea refused — she says whoever did it explains it at the desk",
     "Whether Kettering's morning desk will clear V. Ospina's flagged seal authority before the review closes.",
-    "Kass's pedal-rail bearing will cook again past the second culvert, forcing them to walk the final stretch to Anza on a bad knee",
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
-    "The plate number in the four thousands that Culvert Nine's reader logged eleven cans against, which Dray knows on sight"
+    "Whether Kettering's morning desk will clear V. Ospina's flagged seal authority before the review closes.",
+    "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?"
   ],
   "facts": [
-    "The man in the pod is a Kettering Bay 4 loader discharged at 21:47, sealed inside as ballast, and is now awake on Teodoro’s couch at Anza with a hurt shoulder.",
-    "Miko rode in the med rig’s tool void from Kettering to Anza and left at the ore siding unlogged, carrying three paid coast tickets under three names.",
-    "Rhea towed the unlogged med rig into Anza with its transponder removed; the rig is dead and untraceable at the node.",
-    "V. Ospina did not use the chipped stamp; they found it in the tool void and still hold it at Kettering.",
-    "A second person was present at Bay 4 when the loader was boxed, holding the lid and counting down aloud while the forger stamped.",
-    "Kass logged four ghost rigs at Kettering, and one vanished from the master board at 04:51 with no alarm or scrub line.",
     "Ivo’s respirator diaphragm was patched with a disc of heavy glove rubber; he is breathing at Anza relay shop.",
     "The pod’s databus was cut, so its repeater held a false “36.4 degrees” last-good reading while the box was cold.",
     "Marlowe gave his name aloud and is entered on Anza's plate as living crew, countersigned by Ospina's live seal authority; Pell's claim is void but the separate \"hands\" claim remains active.",
@@ -201,7 +195,15 @@
     "Ten canisters were received good and one spoiled; the blank rig remains locked in Culvert Nine’s jaw as unclaimed Anza salvage with its hand lamp burning.",
     "Culvert Nine’s dead reader woke and logged the blank rig, eleven canisters received C9, and Anza salvage into Kettering’s oh-eight-hundred queue on a wire no one at Culvert Nine had cut.",
     "Saul erased “M. Varel” and rewrote “Miko Keres” on the manifest sheet, leaving it clipped to the board.",
-    "Kass repaired PR-ANZA-03’s bearing with graphite, tallow, and a C9-047 washer; Miko says it will cook again past the second culvert."
+    "Kass repaired PR-ANZA-03’s bearing with graphite, tallow, and a C9-047 washer; Miko says it will cook again past the second culvert.",
+    "Kass wrote herself into Dray's book as Marrow Cut's dispatcher; the book rides with the dispatcher and the dispatcher rides with the book.",
+    "Halla Sim is wired to plate 4412 and ran north to Anza with ten cans and a yard seal under Kass's run entry.",
+    "Tobin walked onto the white spur with two days' water and no plate; Kass entered him in the margin as south, white spur, two days' water, no return.",
+    "Miko Keres is written on Culvert Nine's storeroom board in pencil by Saul's manifest sheet; she is provisional, not sold, with no badge and no plate.",
+    "Dray sold plate 4409 eleven months ago to a name still wired to a chest in Marrow Cut's shed.",
+    "Ospina holds File 2244 and the chipped crescent die at Marrow Cut; her seal authority ring blinks red and she stamped her mark into Amil's bench.",
+    "A plate-less ghost rig ran past Marrow Cut toward Culvert Nine and vanished down the spur with no crew box light.",
+    "The hand lamp left outside the shed has plate number 4409 scratched into its base; the rider who left it walked into the ditch and may return for the name wired to that plate."
   ],
   "arcs": [
     {
@@ -450,32 +452,63 @@
         "Miko staked her way off the Interior on the name J. Renner, but when Dray wired Anza, Teodoro answered before he was asked why and confirmed Renner had chalked off the overlap log and gone north three weeks ago — dead for plate purposes. Dray chalked Miko off Culvert Nine's tally, lifted badge C9-047 onto the dead-name manifest, and Brill rubbed Miko's inked name off the storeroom steel; with no name and no badge, Miko climbed onto Dray's running board as cargo and rode north toward Marrow Cut, leaving the blank rig and its eleven cans locked in the jaw.",
         "Nameless after Brill rubbed her off the storeroom steel and Dray lifted badge C9-047 onto the dead-name manifest, Miko rode Dray's rig to Marrow Cut and was chalked one-twenty-seven on his scale. In the shed she found eleven off-board rigs and forty riders wired to plates, watched Amil cut a borrowed name and lose a letter of their own, and heard Dray's plan to buy Culvert Nine's crew one can at a time before he rolled back down the line. Then a headlight came up the spur and filled the door.",
         "Rhea tried to haul Culvert Nine's eleven canisters back to Anza on Teodoro's order, but Brill demanded a traded name and Dray held his jaw shut until Joss Hallen was wired to Plate 4217; Brill paid with her shelf's skim and the spoiled can, leaving Culvert Nine bare while Dray rolled north with the cans and Miko still on his deck. Miko jumped off at the jaw and shouted \"Miko Keres!\" at an unmarked ghost train closing to couple with the blank rig, leaving Rhea stranded with her flatbed and a red transponder ping from Kettering's reader two.",
-        "Tobin walked out of Marrow Cut into the line shutdown with two days’ water and no plate. Miko nearly wrote her name into Dray’s book as dispatcher, but Kass stopped her, and Dray laid out the price: a dispatcher rides with the book and cannot sell passage under it. A headlight that is not Dray’s came up the spur without dipping or slowing, and the coast tender’s work-lamp still burns at the bottom of the road."
+        "Tobin walked out of Marrow Cut into the line shutdown with two days’ water and no plate. Miko nearly wrote her name into Dray’s book as dispatcher, but Kass stopped her, and Dray laid out the price: a dispatcher rides with the book and cannot sell passage under it. A headlight that is not Dray’s came up the spur without dipping or slowing, and the coast tender’s work-lamp still burns at the bottom of the road.",
+        "Ospina arrived at Marrow Cut with File 2244 and the chipped crescent die, her seal authority ring blinking red, and demanded the name wired to plate 4409 from Dray's book while Kass sat as the yard's new dispatcher. She stamped her mark into Amil's bench and warned that the rider who left the hand lamp marked 4409 came back for a name still in the shed, not the plate itself. The coast tender's lamp kept burning on the white spur as Dray's book stayed shut and eleven rigs idled without movement."
       ],
+      "summary": "Dray shut Marrow Cut under his rule: no name in the book, no rig moves. Kass became dispatcher, sent Halla Sim north with ten cans, and entered Tobin onto the white spur with no plate. Miko arrived nameless, then left Saul's pencil manifest at Culvert Nine as provisional loader. A ghost rig blew past toward Culvert Nine, and Ospina arrived with File 2244 and the chipped die, claiming the name wired to plate 4409—a plate Dray sold eleven months ago to someone still in the shed.",
+      "isClosed": true,
+      "firstChapter": 29
+    },
+    {
+      "title": "Margin Entry",
+      "question": "Can a dispatcher give a nameless rider a place on the board without writing him into a book that sells people?",
+      "goal": "Kass leaves Marrow Cut’s shut yard to reach Tobin on the white spur before Ospina traces plate 4409 to his body, then must choose between entering a false name on a margin run sheet or letting Tobin stay unwritten and exposed to the cold.",
+      "author": "baidu/ernie-5.5-flash-preview:free",
+      "plan": [
+        {
+          "title": "The Margin",
+          "summary": "Kass pads out to the white spur with a hand lamp and her dispatcher’s sheet before Dray’s idling rigs can start moving under Ospina’s red ring; she finds Tobin alive but refusing any name, his plate wired to his sternum and his water half gone."
+        },
+        {
+          "title": "The Chest",
+          "summary": "Ospina breaks the shed chest at Marrow Cut and finds no name inside, only a second lamp base scratched with a different plate; Dray’s ledger shows plate 4409 was sold to a rider who never took delivery, so the name Ospina wants is on the spur, not in the shed."
+        },
+        {
+          "title": "The Cut",
+          "summary": "Amil speaks Tobin’s true name aloud at his bench with two riders as witnesses, triggering his rule; he cuts the name into a pine block and then cuts another letter from his own plate, leaving A and L."
+        },
+        {
+          "title": "The Offer",
+          "summary": "Kass reaches Tobin and writes a false name on a margin run sheet, offering him the idle coast tender on the spur as a driver with a board not in Dray’s book; Tobin refuses any name and prepares to walk into the ditch rather than be written down."
+        },
+        {
+          "title": "The Ring",
+          "summary": "Ospina arrives on the spur with her ring blinking red and demands the name wired to 4409; Kass steps between them and enters Tobin’s false name into her dispatch log as the tender’s driver, claiming the tender under margin authority before Dray’s shut book can be opened."
+        },
+        {
+          "title": "The Spur",
+          "summary": "Tobin starts the tender and drives off the white spur toward the node Kass names in the margin, while Ospina is blocked by the dispatch entry and Amil’s last letters stay uncut at the shed."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 29
+      "firstChapter": 36
     }
   ],
   "chapter": {
-    "arc": 6,
-    "number": 35,
-    "title": "Pencil",
+    "arc": 7,
+    "number": 36,
+    "title": "The Margin",
     "beats": [
-      "A ghost rig blows past the shed on the dead ore line, headlight high and not dipping, and Dray confirms it isn’t his; nothing on the shutdown schedule is supposed to move, so the yard watches a train pass that has no name and no plate.",
-      "Kass takes Dray’s pen and writes her name into the dispatcher line of his book, trading the badge Dray lifted onto the dead-name manifest and what she knows about Ospina’s chipped die for a schedule of the yard’s own: Dray agrees, she rides with the book, and no crew plate can be sold under her name without her entry.",
-      "Dray re-plates the blank rig from Culvert Nine with a plate from the four-thousands page, wires ten good canisters into its crew box, and sends it north to Anza; Miko hangs the hand lamp in the crew box as the rig couples out, and the first rig in months moves under Marrow Cut’s own schedule.",
-      "Saul takes a pencil and writes Miko Keres back onto Culvert Nine’s storeroom board line by line, saying pencil is for correction so Brill can lift it if she finds a better trade, leaving Miko provisionally on the books but not sold.",
-      "Kass posts the yard’s schedule to the forty wired riders, the eleven rigs are prepped for Marrow Cut’s own runs, and Tobin’s two days’ water vanishes down the white spur while the shutdown holds and the coast tender’s lamp still sits at the bottom of the road.",
-      "The coast tender’s work-lamp finally moves up the spur; a headlight swings into the shed and Ospina steps down holding File 2244 in one hand and the chipped crescent die in the other, her seal authority ring blinking red on her thumb."
+      "Kass walks off Marrow Cut's locked apron onto the white spur — a raised salt causeway with no cover, hand lamp in one fist, Dray's folded dispatch sheet in the other — while behind her eleven off-board rigs idle in their cradles (rigs with no plate in the book, so no legal green to move). She's racing the red ring: Ospina's seal-authority ring, blinking red because her authority's flagged for review, and the moment it clears, Dray's shut book gets a name and those rigs roll. Hook: her lamp finds drag furrows in the salt crust and a single set of boot prints going out alone, none coming back.",
+      "She finds Tobin alive in the lee of a dead switch cabinet, seventeen and blue-lipped, canteen half gone, sternum bare where his plate used to sit and the cut wire still looped through the grommet — unwritten, off every board. He's got enough left to hand her a fake name before she's asked, his habit being to give anyone a false name so no one can ever write him down; she's a dispatcher and has heard the trick all week. Hook: he's stopped shivering hard and started shivering slow, and he can't feel his fingers on the canteen.",
+      "Kass lays the sheet on her knee and offers to write him into the book — a name buys a yard bunk and a rig that moves for you; no name means margin, and margin means nobody owes you a search party when the cold wins. Tobin shoves the sheet back: put me in the margin and I stay nobody, nobody can't be sold, nobody's not in the book — and he still won't give the true name. The standoff the whole chapter turns on.",
+      "A yard horn coughs and the idle rigs shudder; across the yard Ospina's red strobe swings off the fence line and tracks toward the tool shed where Dray keeps the chest of plates and the ledger. Kass does the math out loud and ugly — once that chest opens, Ospina has the plate and the name wired to it, and the name she's hunting is standing right here refusing to be written. The clock drops to minutes.",
+      "Kass thumbs the pen over the blank margin of the run sheet, knowing the only play left is to write him down under a name that isn't his and get him moving before the ring reaches them — and Tobin's slow shiver cuts out altogether, the quiet that's worse than the shaking. Hook: Ospina's shadow hits the shed door as Kass drops to her knees in the salt beside a boy who's stopped answering."
     ],
     "events": [
-      "An unplated ghost rig blows past Marrow Cut’s shed on the shutdown line, heading for Culvert Nine, and someone rides its crew box without a plate.",
-      "Kass confessed to lifting badge C9-047, traded it and what they know about Ospina's chipped seal die for Marrow Cut's own schedule, signed the dispatcher line in ink, and logged the ghost rig's plate as their first entry — which Dray recognizes as one he already sold.",
-      "Dray stamped plate 4412 onto the blank rig, wired Halla Sim's living name to it after Kass read page four, sealed ten good canisters into the crew box, and sent it north to Anza under Marrow Cut's own schedule with Miko's rehung hand lamp burning — and before it cleared the spur, a voice in the shed offered eleven cans to buy Halla's plate.",
-      "Saul writes Miko Keres back onto Culvert Nine’s storeroom board in pencil as a provisional, unsold correction, then recovers the ghost train’s hand lamp scratched with plate 4409, the plate Dray sold eleven months ago.",
-      "Kass posts Marrow Cut's first schedule in eleven months, writing forty riders and eleven rigs into the book; Amil forces Tobin's fatal spur walk onto the page as a yard cost; the coast tender's lamp still burns unmoved at the bottom of the road while Dray warns that something is coming up the spur that doesn't need a book to move.",
-      "Ospina drives the coast tender up the spur into Marrow Cut's shed, flashing File 2244 and the chipped die, warning Kass they're exposed to Kettering's desk and claiming the rider with plate 4409 is after a name still in the shed."
+      "Kass climbs Marrow Cut's locked gate and starts out alone across the white spur to reach Tobin before Ospina's red seal-authority ring clears and Dray's book releases the eleven idling off-board rigs, then her lamp finds fresh drag furrows and a single set of boot prints going out with none coming back."
     ]
   }
 }
