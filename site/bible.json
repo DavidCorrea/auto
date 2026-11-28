@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "standing over the pinned block on the white spur, live margin entry wet on her sheet, uncapped pen in fist, back to Tobin"
+      "status": "outside cab holding dispatch sheet with margin entry"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "white spur at Marrow Cut, kneeling at the pinned pine block, thumb reading its end grain; File 2244 touched at Kettering's morning desk, ring double-ticking, waiting for oh-eight-hundred"
+      "status": "standing outside cab on white spur, red ring blinking double-time, still waiting for oh-eight-hundred"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "at the lip of the ditch, plate 4409 wired at the sternum, entered on the margin as driver under a false name he has not accepted"
+      "status": "inside coast tender cab on white spur, door shut, refusing name Dov Rennick, engine cold"
     },
     {
       "name": "Amil Sorge",
@@ -510,7 +510,8 @@
         "Kass went out along the white spur and found Tobin alive but refusing any name — plate cut off at the sternum, water half gone, the shiver gone long and slow. As the yard horn blew a fourth time and Dray's key seated in the tool-shed chest, Ospina's red ring lit the shed door, and Kass went down on her knees in the salt with the boy across her back, counting for his next breath.",
         "Ospina pried Dray's tool-shed chest open with a red-ringed pry bar and found no name inside — only the yard ledger showing plate 4409 sold eleven months back with delivery never taken, and a second lamp base scratched 4409 lying cell-less in the dirt. Dray held the yard shut to the exact letter and would not move one rig, so Ospina logged a yard lamp, walked out the white spur, and at the switch stand threw the shutter wide on a hunched figure beside a low flame lamp, demanding the name wired to its chest.",
         "In Marrow Cut's tool shed, the plate-cutter Amil Sorge spoke the true name Ansel Rusk aloud before two witnesses, and their rule forced the hand — Amil cut the name into a block of pine, then peeled the M off their own chest plate, leaving only A and L. They handed the finished block to Beck, the coal-locker runner, with orders to walk it two klicks down the white spur and point it at the boy. As Beck stepped out, Ospina's red ring was already climbing the spur toward the shed — she'd make it in twelve minutes, and Beck needed forty.",
-        "In \"The Offer,\" Kass hauled Tobin upright on the white spur and offered him a false name—Dov Rennick—plus the idling coast tender as his way north, but Tobin refused any name and started toward the cold ditch. The ink froze to a dent with no color, Beck arrived carrying Amil's pine block cut with the true name and under orders to point it at the boy, and Ospina's red ring climbed the last of the salt toward all three as Tobin reached for the wood."
+        "In \"The Offer,\" Kass hauled Tobin upright on the white spur and offered him a false name—Dov Rennick—plus the idling coast tender as his way north, but Tobin refused any name and started toward the cold ditch. The ink froze to a dent with no color, Beck arrived carrying Amil's pine block cut with the true name and under orders to point it at the boy, and Ospina's red ring climbed the last of the salt toward all three as Tobin reached for the wood.",
+        "Kass stepped between Ospina and Tobin on the white spur and wrote a margin entry naming Tobin “Dov Rennick,” crew in service, northbound to Anza, to block Ospina’s reclamation claim. Ospina countered that the pine block cut with Tobin’s true name is the more durable truth and read the grain while the tender’s heat block faded to a pinprick. Tobin stood at the lip of the ditch as Beck carried the block ten paces up the dark and Ospina’s red ring changed tone, signaling Kettering’s desk had taken up her authority."
       ],
       "summary": "",
       "isClosed": false,
@@ -519,23 +520,18 @@
   ],
   "chapter": {
     "arc": 7,
-    "number": 40,
-    "title": "The Ring",
+    "number": 41,
+    "title": "The Spur",
     "beats": [
-      "Ospina comes up onto the rail bed out of the dark, ring counting red at her wrist and the chipped crescent seal die (the stamp that makes a cargo mark official) shut in her fist; she reads the plate wired to Tobin's chest—4409—and demands the name that goes with it, declaring the rider sold eleven months back, delivery never taken, unclaimed, and due to her as recovery, hand out for the boy.",
-      "Kass puts her body between Ospina and Tobin and gives back as sharp as she gets—Ospina reading the boy as a manifest line, \"one rider, plate 4409,\" Kass answering that a plate isn't a person and a name isn't a handle if she says so—then lays down her own standing: dispatcher, written into Dray's book, and a dispatcher's word carries north of Marrow Cut.",
-      "Ospina's eye catches the flat shape under Beck's coat and she raises her voice—\"runner, show me your hands\"—and Beck, who folds to whoever's loudest, begins turning Amil's pine block face-out toward her, ANSEL RUSK about to catch the light; Kass stays low and quiet, turns Beck by the shoulders to face up the dark, and pins the block face-down on a tie before Ospina reads one letter.",
-      "The tender's cab lamp browns down to a coal and holds there; Kass does the arithmetic out loud—minutes of warm block left, then a cold box nobody drives anywhere—and knows the write happens now or not at all, while Tobin at the lip says dryly that paper's got no more say than he does.",
-      "Kass pulls the sheet from the sock where the ink lives, warms the gelled cartridge against her own ribs until the nib runs, and writes in real ink this time—\"Dov Rennick, driver,\" the coast tender claimed under Marrow Cut margin, off Dray's shut book—saying it aloud as crew in service and northbound, so the line she makes is a driver's line and not a salvage line, and lifts the nib on a wet, standing entry.",
-      "Ospina reads the margin and is stopped by it—a live dispatch is a board, and crew under dispatch can't be taken as unclaimed cargo, least of all by a ring already flagged for the morning desk—but she doesn't turn back: she notes that a false name on the paper and plate 4409 on the chest now both stand against each other, puts her hand out again toward the block pinned under Kass's, and says the true name keeps till the oh-eight-hundred desk reads every line, while the tender's lamp gutters toward dead and the warm block runs out under all of them."
+      "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold.",
+      "Tobin strips the cab floor panel, finds the heat block below cranking temperature, and jumps its last heat to the starter motor; the engine turns over and catches, and the cab lamp dies completely.",
+      "Ospina steps toward the cab to read plate 4409 off Tobin’s chest and claim him as unclaimed ballast, but Kass holds the dispatch sheet between them and reads the margin entry, and Ospina stops because reclamation only takes what is at rest and nobody’s, and their own ringed authority is under desk review.",
+      "Tobin eases the tender onto the grade in total dark, driving by feel and the last coal glow, while Kass stays on the tie and Ospina does not follow.",
+      "Amil’s knife stays flat on the bench and A and L remain on their chest; Beck holds the pine block ten paces up the dark, but no new name is spoken before two witnesses, so the cutter’s rule does not fire and the last letters stay uncut.",
+      "Tobin throws the switch for the north line to Anza and the tender rolls onto the main; the engine begins to miss because the block spent its final heat on the start, and Ospina’s red ring stops blinking and goes steady, meaning Kettering’s desk has acted and she is no longer waiting for oh-eight-hundred."
     ],
     "events": [
-      "Ospina came up the white spur with her seal authority ring blinking red and the crescent die in her fist, read plate 4409 off Tobin's chest, declared him unclaimed and due for recovery, and put her hand out for him while Kass's ink froze in her sock.",
-      "Kass put herself between Ospina and Tobin, argued that a plate and a name are not handles, and laid down her standing as Marrow Cut's dispatcher with margin authority — which Ospina answered by demanding to see the line while Kass's ink cartridge sat frozen in her sock.",
-      "Ospina caught sight of Amil's pine block under Beck's coat and shouted for his hands; Kass refused to shout, turned Beck up the dark, and pinned the block face-down on a tie before Ospina could read a letter — and Ospina answered that cut pine reads from the back by thumbnail.",
-      "The tender's cab lamp browns to a coal and Kass counts the clocks out loud — twelve minutes of light, less than that on the warming pine — while Tobin weighs the warm cab against the ditch and Ospina holds out her hand.",
-      "Kass warmed the gel cartridge against her ribs and wrote a live margin entry — \"Dov Rennick, driver, crew in service, northbound, Anza\" — claiming the coast tender off Dray's shut book, and Ospina's flagged ring suddenly changed its count.",
-      "Ospina conceded Kass's live margin entry blocks her reclamation until the oh-eight-hundred desk, then set her thumb on the end grain of Amil's pine block to wait out the true name while the tender's lamp guttered and Tobin took a step in the dark behind Kass."
+      "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold, leaving himself alone in the dark with the engine silent and his plate wired shut."
     ]
   }
 }
