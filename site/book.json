@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 141728,
-  "passages": 230,
+  "words": 142109,
+  "passages": 231,
   "arcs": [
     {
       "number": 1,
@@ -298,6 +298,13 @@
       "title": "The Margin",
       "words": 3230,
       "passages": 5
+    },
+    {
+      "number": 37,
+      "numeral": "XXXVII",
+      "title": "The Chest",
+      "words": 381,
+      "passages": 1
     }
   ]
 }

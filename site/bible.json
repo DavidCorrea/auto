@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "Marrow Cut tool shed door, ring polling fast under Kettering's morning desk review"
+      "status": "at Marrow Cut tool shed, chest broken open, File 2244 in hand, seal authority ring still blinking red, chipped crescent die in palm"
     },
     {
       "name": "Pell",
@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "Marrow Cut yard master, plate 4409 sold to an unknown name in the shed, rig 4412 moved north with Halla Sim"
+      "status": "at Marrow Cut tool shed, key in hand, logged chest breach to yard channel, eleven off-board rigs still idling, forty riders still parked"
     },
     {
       "name": "Tobin",
@@ -490,7 +490,9 @@
           "summary": "Tobin starts the tender and drives off the white spur toward the node Kass names in the margin, while Ospina is blocked by the dispatch entry and Amil’s last letters stay uncut at the shed."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Kass went out along the white spur and found Tobin alive but refusing any name — plate cut off at the sternum, water half gone, the shiver gone long and slow. As the yard horn blew a fourth time and Dray's key seated in the tool-shed chest, Ospina's red ring lit the shed door, and Kass went down on her knees in the salt with the boy across her back, counting for his next breath."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 36
@@ -498,21 +500,17 @@
   ],
   "chapter": {
     "arc": 7,
-    "number": 36,
-    "title": "The Margin",
+    "number": 37,
+    "title": "The Chest",
     "beats": [
-      "Kass walks off Marrow Cut's locked apron onto the white spur — a raised salt causeway with no cover, hand lamp in one fist, Dray's folded dispatch sheet in the other — while behind her eleven off-board rigs idle in their cradles (rigs with no plate in the book, so no legal green to move). She's racing the red ring: Ospina's seal-authority ring, blinking red because her authority's flagged for review, and the moment it clears, Dray's shut book gets a name and those rigs roll. Hook: her lamp finds drag furrows in the salt crust and a single set of boot prints going out alone, none coming back.",
-      "She finds Tobin alive in the lee of a dead switch cabinet, seventeen and blue-lipped, canteen half gone, sternum bare where his plate used to sit and the cut wire still looped through the grommet — unwritten, off every board. He's got enough left to hand her a fake name before she's asked, his habit being to give anyone a false name so no one can ever write him down; she's a dispatcher and has heard the trick all week. Hook: he's stopped shivering hard and started shivering slow, and he can't feel his fingers on the canteen.",
-      "Kass lays the sheet on her knee and offers to write him into the book — a name buys a yard bunk and a rig that moves for you; no name means margin, and margin means nobody owes you a search party when the cold wins. Tobin shoves the sheet back: put me in the margin and I stay nobody, nobody can't be sold, nobody's not in the book — and he still won't give the true name. The standoff the whole chapter turns on.",
-      "A yard horn coughs and the idle rigs shudder; across the yard Ospina's red strobe swings off the fence line and tracks toward the tool shed where Dray keeps the chest of plates and the ledger. Kass does the math out loud and ugly — once that chest opens, Ospina has the plate and the name wired to it, and the name she's hunting is standing right here refusing to be written. The clock drops to minutes.",
-      "Kass thumbs the pen over the blank margin of the run sheet, knowing the only play left is to write him down under a name that isn't his and get him moving before the ring reaches them — and Tobin's slow shiver cuts out altogether, the quiet that's worse than the shaking. Hook: Ospina's shadow hits the shed door as Kass drops to her knees in the salt beside a boy who's stopped answering."
+      "At the chest Dray stands with his key already in the lock and won't turn it: the shut was struck so that a green seal-authority ring opens the book, Ospina's is still stuttering red because the oh-eight-hundred desk won't clear her, and by the exact letter no chest opens and no rig rolls. Out of lawful moves and watching the name she came for slide off the board, Ospina sets a pry bar under the hasp and breaks the chest open herself — and Dray, flat as a gauge, logs it aloud: chest broken, red ring, no rig moves. Hook: the lid comes up on cold brass, not a name.",
+      "Inside there's the ledger, but the thing laid on top is a hand-lamp base, its plate scratched deep, and it isn't 4409 — it reads 4412, a rider who lit out north this morning under the new dispatcher's own run entry, plate gone with her and the base left in the box. Outside the door sits the other lamp, base-up, 4409 gouged into it, dropped by whoever walked off into the ditch. Two lamps, two numbers, not one name between them. Hook: Ospina turns to the 4409 line and it isn't a name at all.",
+      "She reads the entry out — numbers only, because a name said in front of Amil's bench with two riders hung on the end of it gets cut, and the cutter's got three letters left on their own chest (A, M, L). The whole yard goes still waiting to hear a name; Ospina gives them \"four-oh-nine, sold eleven months back, delivery not taken,\" and Amil's knife stays down. Hook: Dray tells her the buyer never came for it — the plate's been out on the flats shedding lamps and dropping into ditches, and if she wants a living name it was never in his book.",
+      "Ospina's got the chest and nothing to move with it: red ring, so the eleven off-board rigs keep idling in their cradles and the forty riders under the tarps stay parked, and now there's a broken hasp with her name on it that somebody at a clean desk will write up against her clearance. She and Dray go at it — she calls his letter a tidy way to let forty people freeze, he calls a broken chest the same nothing a green ring would've bought her — and neither bends. Hook: the ring on her finger throws one more red pulse, like it's counting her too.",
+      "Ospina does the arithmetic out loud and lands it: the plate she can lawfully seize is void, the body and hardware in the shed aren't her man, and the live name is the one still walking around out there — the rider shedding lamps, or the boy the dispatcher wrote onto the margin and then went out after. She swings her red light off the ledger and out the door. Hook: two kilometers down the white spur her beam finds the switch stand, and a hand lamp burning low in its lee with a shape hunched over it."
     ],
     "events": [
-      "Kass climbs Marrow Cut's locked gate and starts out alone across the white spur to reach Tobin before Ospina's red seal-authority ring clears and Dray's book releases the eleven idling off-board rigs, then her lamp finds fresh drag furrows and a single set of boot prints going out with none coming back.",
-      "Kass reaches Tobin at the dead switch stand at the end of the white spur, finds him unwritten and half-frozen, and he hands her a false name — Dov Rennick — while his shivering turns slow and his fingers stop closing on the canteen.",
-      "Kass offered Tobin either the book or the margin, he refused both as columns that get a person sold or forgotten, and then volunteered the plate number 4409 — which Kass refused to write down.",
-      "From the white spur Kass watched Ospina's red ring reach Marrow Cut's tool shed and worked out loud that a cleared ring means Dray's chest opens, a name gets read out at Amil's bench at the cost of one of Amil's last three letters, and forty riders roll on a flagged authority — then the ring's blink quickened to a desk poll and Dray crossed the apron with the chest key.",
-      "Kass decides to write Tobin into her dispatch margin under his false name and claim the plated-less spur tender as his run, but stops mid-letter when his slow shiver cuts out and she finds him barely breathing, then hauls him up as Ospina's shadow reaches the shed door."
+      "Ospina breaks open the tool-shed chest at Marrow Cut after Dray refuses to turn his key because her seal authority ring is still polling red at Kettering's morning desk; Dray logs the breach and the chest reveals no name inside, only cold brass."
     ]
   }
 }
