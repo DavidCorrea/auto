@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "outside cab holding dispatch sheet with margin entry"
+      "status": "at the tender's door on the white spur, unseen by Tobin, asking him to say his name back"
     },
     {
       "name": "Miko",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "inside coast tender cab on white spur, door shut, refusing name Dov Rennick, engine cold"
+      "status": "coast tender cab, white spur, engine running in total dark, no cab lamp, hand on the throttle"
     },
     {
       "name": "Amil Sorge",
@@ -531,7 +531,8 @@
       "Tobin throws the switch for the north line to Anza and the tender rolls onto the main; the engine begins to miss because the block spent its final heat on the start, and Ospina’s red ring stops blinking and goes steady, meaning Kettering’s desk has acted and she is no longer waiting for oh-eight-hundred."
     ],
     "events": [
-      "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold, leaving himself alone in the dark with the engine silent and his plate wired shut."
+      "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold, leaving himself alone in the dark with the engine silent and his plate wired shut.",
+      "With the heat block below cranking temperature, Tobin jumps its last heat to the starter with a hand crank and a salvaged heat cable, and the engine catches as the cab lamp dies, leaving him in total dark with his hand on the throttle."
     ]
   }
 }
