@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "remains at Marrow Cut as spur master, chest broken and logged, eleven off-board rigs still idling, forty riders still parked, book shut"
+      "status": "tool-shed doorway, ribs strapped in steel, book shut, ruled the pine is not a page and cannot object"
     },
     {
       "name": "Tobin",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "tool-shed bench at Marrow Cut, knife still flat, three letters left (A, M, L), waiting on a second witness and a length of pine"
+      "status": "tool-shed bench at Marrow Cut, knife point set in the pine, A/M/L still on their plate, two witnesses standing"
     },
     {
       "name": "Halla Sim",
@@ -161,6 +161,14 @@
       "wants": "the boy on the spur written down before the ring or the cold takes him",
       "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
       "status": ""
+    },
+    {
+      "name": "Beck",
+      "pronouns": "he/him",
+      "role": "Marrow Cut yard runner, fourteen, second witness",
+      "wants": "a bunk counted to him on the yard's board instead of the coal locker",
+      "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
+      "status": "tool-shed bench as second witness, told he carries the finished block out to the white spur"
     }
   ],
   "threads": [
@@ -521,7 +529,8 @@
     ],
     "events": [
       "At the tool-shed bench, Amil Sorge keeps the knife flat and refuses to cut while Cira reports that Tobin has hours at most and Ospina's red ring is already counting over him.",
-      "Amil named the only trade left — a name cut into pine is the one name no ledger holds or sells — and confessed the rule binds their hand before two witnesses, costing a letter of their own name per stroke, while a brake released out in the idling line."
+      "Amil named the only trade left — a name cut into pine is the one name no ledger holds or sells — and confessed the rule binds their hand before two witnesses, costing a letter of their own name per stroke, while a brake released out in the idling line.",
+      "Cira brings young Beck and a length of crate pine to the bench, Beck and Cira are set as the two witnesses, and Dray — unable to object because by his own word the margin is not the book — watches from the shed door while Ospina's white lamp flares wide and steadies over the switch stand, and Amil sets the knife into the wood."
     ]
   }
 }
