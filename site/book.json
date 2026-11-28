@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 131897,
-  "passages": 214,
+  "words": 132379,
+  "passages": 215,
   "arcs": [
     {
       "number": 1,
@@ -271,6 +271,13 @@
       "title": "Brill Pays",
       "words": 2762,
       "passages": 6
+    },
+    {
+      "number": 34,
+      "numeral": "XXXIV",
+      "title": "Two Witnesses",
+      "words": 482,
+      "passages": 1
     }
   ]
 }

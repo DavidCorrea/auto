@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Dray's deck, chalked one-twenty-seven, nameless, bound for Marrow Cut"
+      "status": "at Amil's bench in Marrow Cut's shed, having spoken Tobin's name with Kass and Saul as witnesses"
     },
     {
       "name": "the man in the pod",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "at Marrow Cut end bench, Corwin Adley spoken aloud and cut"
+      "status": "plate wired at sternum, name spoken aloud, awaiting the cut"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "at Marrow Cut end bench, lost another letter from their own blank plate"
+      "status": "plate-cutter set on Tobin's sternum wire, down to four letters on their own blank plate"
     }
   ],
   "threads": [
@@ -440,7 +440,8 @@
         "Dray stopped forty meters short of Culvert Nine's door plate, set his lamp on the dirt, and said he'd wait as long as his fuel held — three weeks. Through Saul he laid out the yard's rule: a rig lives only while a living name is wired to its crew plate; a blank rig is a parts pile. He refused Brill's own name as spent, and she called nobody out to the steel. The spoiled can began sweating on the clamp pin, and Dray admitted he'd known Culvert Nine's count for a year and a half, because something has been reading her jaw into the ore line's queue.",
         "Brill paid Orlin Dray the jaw crank and two good cans, but he took them and gave nothing back — his bargain was for a name, and no name had been said. Miko offered her badge and Brill shut her down, then Kass limped up on a cooked bearing, showed Nour's tally card, and read a rescinded Anza clearance struck through the blank rig's ground-off plate at 04:51 — the same minute a rig vanished from Kettering's board. Culvert Nine's dead reader clattered a second time, logging eleven cans against a plate number in the four thousands, and Dray said, \"Say that number again.\"",
         "Miko staked her way off the Interior on the name J. Renner, but when Dray wired Anza, Teodoro answered before he was asked why and confirmed Renner had chalked off the overlap log and gone north three weeks ago — dead for plate purposes. Dray chalked Miko off Culvert Nine's tally, lifted badge C9-047 onto the dead-name manifest, and Brill rubbed Miko's inked name off the storeroom steel; with no name and no badge, Miko climbed onto Dray's running board as cargo and rode north toward Marrow Cut, leaving the blank rig and its eleven cans locked in the jaw.",
-        "Nameless after Brill rubbed her off the storeroom steel and Dray lifted badge C9-047 onto the dead-name manifest, Miko rode Dray's rig to Marrow Cut and was chalked one-twenty-seven on his scale. In the shed she found eleven off-board rigs and forty riders wired to plates, watched Amil cut a borrowed name and lose a letter of their own, and heard Dray's plan to buy Culvert Nine's crew one can at a time before he rolled back down the line. Then a headlight came up the spur and filled the door."
+        "Nameless after Brill rubbed her off the storeroom steel and Dray lifted badge C9-047 onto the dead-name manifest, Miko rode Dray's rig to Marrow Cut and was chalked one-twenty-seven on his scale. In the shed she found eleven off-board rigs and forty riders wired to plates, watched Amil cut a borrowed name and lose a letter of their own, and heard Dray's plan to buy Culvert Nine's crew one can at a time before he rolled back down the line. Then a headlight came up the spur and filled the door.",
+        "Rhea tried to haul Culvert Nine's eleven canisters back to Anza on Teodoro's order, but Brill demanded a traded name and Dray held his jaw shut until Joss Hallen was wired to Plate 4217; Brill paid with her shelf's skim and the spoiled can, leaving Culvert Nine bare while Dray rolled north with the cans and Miko still on his deck. Miko jumped off at the jaw and shouted \"Miko Keres!\" at an unmarked ghost train closing to couple with the blank rig, leaving Rhea stranded with her flatbed and a red transponder ping from Kettering's reader two."
       ],
       "summary": "",
       "isClosed": false,
@@ -449,23 +450,17 @@
   ],
   "chapter": {
     "arc": 6,
-    "number": 33,
-    "title": "Brill Pays",
+    "number": 34,
+    "title": "Two Witnesses",
     "beats": [
-      "The headlight resolves into Rhea's flatbed grinding up to Marrow Cut's door plate; she steps down with Teodoro's written order for Anza's eleven canisters, and Dray, planted on his own concrete, tells her the cans sit locked in Culvert Nine's jaw and he means to buy them with a name — but Rhea doesn't trade, she trusts the reader's log that calls them Anza salvage, and swings back onto the flatbed to beat him down the spur.",
-      "At Culvert Nine's jaw Rhea slaps the order on the plate and tells Brill to crank it open and load the eleven cans — ten good, one spoiled — on the log's authority; Brill, who can't hand over a thing without a trade, plants herself against the jaw and names the only price she takes, setting the record against the trade.",
-      "Dray's rig rolls back down with Miko on the deck, still chalked one-twenty-seven and nameless, and in front of Rhea, Saul, and Brill he says the price out loud: a can for a name, and Rig Seven — Plate 4217, dark eleven months — stays a parts pile unless a living name is wired to its plate before two witnesses.",
-      "Brill caves to the trade she can't refuse, unlocks her own storeroom, and loads Dray's deck with the ten good cans, the spoiled one sweating on its pin, and the last of her skim — a whole crew's winter — to buy one name out of Dray's book, leaving her shelves bare.",
-      "Saul counts the empty shelves aloud and tells Brill flat what her crew eats a month on — nothing, unless the rig earns it back before the cold — and Brill doesn't pull a single can back off the deck.",
-      "As Dray's rig turns north for Marrow Cut and Amil's bench, Miko watches Culvert Nine's stripped storeroom drop behind and knows the whole lever now — a living name said before two witnesses and the knife does the rest — and the only names left to spend are still breathing, hers among them, with the second bell not yet rung."
+      "Miko stands at Amil's bench in Marrow Cut's shed with Kass and Saul as witnesses and speaks Tobin's name aloud, claiming him as living crew before the wired plates.",
+      "Amil cuts Tobin's plate wire from his sternum, and the same blade bites into Amil's own blank chest, erasing another letter while Tobin's wire falls free.",
+      "Tobin walks out past the door plate with a canteen of two days' water and no name on any board, stepping off Dray's manifest and into the line shutdown.",
+      "Dray tells Miko that cutting Tobin's wire does not fill a dispatcher's chair, that the blank rig in Culvert Nine's jaw still carries no plate, and that nothing in Marrow Cut moves until a living name is written in his book.",
+      "Miko opens Dray's book to the blank line with her pen hovering, knowing her name is the cost, while a headlight cuts across the shed door and does not dip."
     ],
     "events": [
-      "Rhea arrives at Marrow Cut with Teodoro's order for Culvert Nine's canisters, refuses Dray's demand to trade a name for them, and drives back down the spur as Dray's rig starts behind her and her transponder faults red.",
-      "Rhea arrives at Culvert Nine’s jaw with Teodoro’s order, but Brill refuses to open it without a name written on the tally steel, and Dray’s rig arrives behind Rhea to trap her.",
-      "Dray states his price cold—plate 4217 stays a parts pile unless a living name is wired to it before Saul and Brill—and offers nameless Miko as that name.",
-      "Brill names Joss Hallen to be wired to Plate 4217, then loads Dray's deck with ten good cans, the spoiled can, and her last skim, leaving her storeroom shelves bare as a live ping from Kettering closes in.",
-      "Saul counts Culvert Nine's stripped storeroom and tells Brill her crew eats nothing in a month unless the now-live Rig Seven runs the line and earns the food back before winter, and Brill refuses to pull a single can off Dray's deck.",
-      "Miko leaps from Dray's rig and throws herself in front of an unmanned ghost train approaching Culvert Nine's jaw, shouting her own name before Brill and Saul as the lead lamp fills her vision."
+      "Miko speaks Tobin's name aloud before Kass and Saul at Amil's bench, invoking the shed's rule that any spoken name must be cut free."
     ]
   }
 }
