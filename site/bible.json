@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "white spur, four hundred meters past the drag furrows, crouched at the cabinet with her lamp, spare wool glove on Tobin's right hand, evidence glove still in her pocket"
+      "status": "white spur, crouched in the lee of the dead switch cabinet, sheet on her knee, refused by Tobin on both columns"
     },
     {
       "name": "Miko",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "white spur, lee of the dead switch cabinet at the switch stand, plate cut off, cut wire still looped in his coat eyelet, half a canteen, hypothermic — slow shiver, no feeling in his hands"
+      "status": "white spur, slow shiver, half a canteen, hand in a wool glove; gave the false name Dov Rennick and spoke plate 4409 aloud"
     },
     {
       "name": "Amil Sorge",
@@ -509,7 +509,8 @@
     ],
     "events": [
       "Kass climbs Marrow Cut's locked gate and starts out alone across the white spur to reach Tobin before Ospina's red seal-authority ring clears and Dray's book releases the eleven idling off-board rigs, then her lamp finds fresh drag furrows and a single set of boot prints going out with none coming back.",
-      "Kass reaches Tobin at the dead switch stand at the end of the white spur, finds him unwritten and half-frozen, and he hands her a false name — Dov Rennick — while his shivering turns slow and his fingers stop closing on the canteen."
+      "Kass reaches Tobin at the dead switch stand at the end of the white spur, finds him unwritten and half-frozen, and he hands her a false name — Dov Rennick — while his shivering turns slow and his fingers stop closing on the canteen.",
+      "Kass offered Tobin either the book or the margin, he refused both as columns that get a person sold or forgotten, and then volunteered the plate number 4409 — which Kass refused to write down."
     ]
   }
 }
