@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 132799,
-  "passages": 216,
+  "words": 133411,
+  "passages": 217,
   "arcs": [
     {
       "number": 1,
@@ -276,8 +276,8 @@
       "number": 34,
       "numeral": "XXXIV",
       "title": "Two Witnesses",
-      "words": 902,
-      "passages": 2
+      "words": 1514,
+      "passages": 3
     }
   ]
 }
