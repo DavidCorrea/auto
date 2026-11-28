@@ -153,6 +153,14 @@
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
       "status": "plate 4412, northbound to Anza with ten cans, name in book"
+    },
+    {
+      "name": "Cira",
+      "pronouns": "she/her",
+      "role": "old Marrow Cut yard rider, one of the forty parked",
+      "wants": "the boy on the spur written down before the ring or the cold takes him",
+      "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
+      "status": ""
     }
   ],
   "threads": [
@@ -491,7 +499,8 @@
         }
       ],
       "chapterSummaries": [
-        "Kass went out along the white spur and found Tobin alive but refusing any name — plate cut off at the sternum, water half gone, the shiver gone long and slow. As the yard horn blew a fourth time and Dray's key seated in the tool-shed chest, Ospina's red ring lit the shed door, and Kass went down on her knees in the salt with the boy across her back, counting for his next breath."
+        "Kass went out along the white spur and found Tobin alive but refusing any name — plate cut off at the sternum, water half gone, the shiver gone long and slow. As the yard horn blew a fourth time and Dray's key seated in the tool-shed chest, Ospina's red ring lit the shed door, and Kass went down on her knees in the salt with the boy across her back, counting for his next breath.",
+        "Ospina pried Dray's tool-shed chest open with a red-ringed pry bar and found no name inside — only the yard ledger showing plate 4409 sold eleven months back with delivery never taken, and a second lamp base scratched 4409 lying cell-less in the dirt. Dray held the yard shut to the exact letter and would not move one rig, so Ospina logged a yard lamp, walked out the white spur, and at the switch stand threw the shutter wide on a hunched figure beside a low flame lamp, demanding the name wired to its chest."
       ],
       "summary": "",
       "isClosed": false,
@@ -500,21 +509,18 @@
   ],
   "chapter": {
     "arc": 7,
-    "number": 37,
-    "title": "The Chest",
+    "number": 38,
+    "title": "The Cut",
     "beats": [
-      "At the chest Dray stands with his key already in the lock and won't turn it: the shut was struck so that a green seal-authority ring opens the book, Ospina's is still stuttering red because the oh-eight-hundred desk won't clear her, and by the exact letter no chest opens and no rig rolls. Out of lawful moves and watching the name she came for slide off the board, Ospina sets a pry bar under the hasp and breaks the chest open herself — and Dray, flat as a gauge, logs it aloud: chest broken, red ring, no rig moves. Hook: the lid comes up on cold brass, not a name.",
-      "Inside there's the ledger, but the thing laid on top is a hand-lamp base, its plate scratched deep, and it isn't 4409 — it reads 4412, a rider who lit out north this morning under the new dispatcher's own run entry, plate gone with her and the base left in the box. Outside the door sits the other lamp, base-up, 4409 gouged into it, dropped by whoever walked off into the ditch. Two lamps, two numbers, not one name between them. Hook: Ospina turns to the 4409 line and it isn't a name at all.",
-      "She reads the entry out — numbers only, because a name said in front of Amil's bench with two riders hung on the end of it gets cut, and the cutter's got three letters left on their own chest (A, M, L). The whole yard goes still waiting to hear a name; Ospina gives them \"four-oh-nine, sold eleven months back, delivery not taken,\" and Amil's knife stays down. Hook: Dray tells her the buyer never came for it — the plate's been out on the flats shedding lamps and dropping into ditches, and if she wants a living name it was never in his book.",
-      "Ospina's got the chest and nothing to move with it: red ring, so the eleven off-board rigs keep idling in their cradles and the forty riders under the tarps stay parked, and now there's a broken hasp with her name on it that somebody at a clean desk will write up against her clearance. She and Dray go at it — she calls his letter a tidy way to let forty people freeze, he calls a broken chest the same nothing a green ring would've bought her — and neither bends. Hook: the ring on her finger throws one more red pulse, like it's counting her too.",
-      "Ospina does the arithmetic out loud and lands it: the plate she can lawfully seize is void, the body and hardware in the shed aren't her man, and the live name is the one still walking around out there — the rider shedding lamps, or the boy the dispatcher wrote onto the margin and then went out after. She swings her red light off the ledger and out the door. Hook: two kilometers down the white spur her beam finds the switch stand, and a hand lamp burning low in its lee with a shape hunched over it."
+      "At the tool-shed bench Amil Sorge sits with their blank plate turned to the wall — A, M, L still showing, knife flat and unmoved — while Cira, an old yard rider crusted with frost, says the boy out on the spur will freeze or be claimed by the red ring long before Kettering's desk ever clears.",
+      "Amil names the only trade left: a name cut into wood is the one name that isn't in Dray's book, but the rule binds them — any name spoken aloud before them with two witnesses and they must cut it, and every cut peels a letter off their own chest, and they have three.",
+      "Cira fetches young Beck to stand as the second witness and they set a length of pine from a packing crate on the bench; Dray watches from the shed door and cannot object, since by his own word the margin isn't the book — while far down the spur a hard white lamp flares and steadies over the switch stand.",
+      "Amil speaks Tobin's true name aloud, the only one he ever gave, eleven months back when Amil wired 4409 to his sternum, and the rule seizes their hand before their will can, the knife biting into the pine.",
+      "Amil cuts the whole name into the block stroke by stroke, a name on a board no ledger holds and no one can sell, so the boy is finally a person the world can point to; then their free hand drifts up to their own chest.",
+      "Amil cuts the M off their plate and lets it drop, leaving A and L and one letter fewer of the name they are still trying to remember, cracking a dry joke as it falls; then Beck lifts the finished block and starts out onto the white spur toward the boy, the red-ringed lamp still counting over the switch stand ahead of him."
     ],
     "events": [
-      "Ospina breaks open the tool-shed chest at Marrow Cut after Dray refuses to turn his key because her seal authority ring is still polling red at Kettering's morning desk; Dray logs the breach and the chest reveals no name inside, only cold brass.",
-      "Ospina broke open the chest and found no name inside, only a lamp base scratched 4412 (Halla Sim's, gone north) on the ledger and a second base scratched 4409 lying dark outside the door — and the 4409 line in Dray's book carries no buyer's name at all.",
-      "Ospina reads the ledger entry aloud — plate 4409 sold eleven months back, delivery not taken, no buyer's name — and Amil's knife stays down because no second witness steps forward; Dray confirms the buyer never came for the plate, so the name Ospina seeks was never in his book, only the plate number and the bargain's letter, and Dray tells her the book won't give her a living name it never took.",
-      "Ospina and Dray argue over the broken chest and red ring, ending with the ring pulsing like a countdown as she turns toward the spur.",
-      "Ospina read the plate void and the shed empty, took a lamp and a two-kilometer walk down the white spur counting posts, and found a low-burning hand lamp in the lee of the locked switch stand with a hunched shape over it."
+      "At the tool-shed bench, Amil Sorge keeps the knife flat and refuses to cut while Cira reports that Tobin has hours at most and Ospina's red ring is already counting over him."
     ]
   }
 }
