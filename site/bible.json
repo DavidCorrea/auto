@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "at the tender's door on the white spur, unseen by Tobin, asking him to say his name back"
+      "status": "on the white spur at the coast tender's door, sheet in hand, holding the margin entry"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "standing outside cab on white spur, red ring blinking double-time, still waiting for oh-eight-hundred"
+      "status": "stopped at the cab door, ring tone changed to desk-review, waiting for the tender to stall"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "coast tender cab, white spur, engine running in total dark, no cab lamp, hand on the throttle"
+      "status": "in the coast tender cab, engine running rough, not yet moving"
     },
     {
       "name": "Amil Sorge",
@@ -532,7 +532,8 @@
     ],
     "events": [
       "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold, leaving himself alone in the dark with the engine silent and his plate wired shut.",
-      "With the heat block below cranking temperature, Tobin jumps its last heat to the starter with a hand crank and a salvaged heat cable, and the engine catches as the cab lamp dies, leaving him in total dark with his hand on the throttle."
+      "With the heat block below cranking temperature, Tobin jumps its last heat to the starter with a hand crank and a salvaged heat cable, and the engine catches as the cab lamp dies, leaving him in total dark with his hand on the throttle.",
+      "Ospina moved to pull Tobin out of the cab as unclaimed ballast, but Kass held the margin entry between them and pinned her with two limits — reclamation only takes what's at rest and nobody's, and a flagged ring can't carry a claim to the desk — so Ospina stopped, then said she'd simply wait for the engine to die."
     ]
   }
 }
