@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on the white spur rail bed, shoulder in Ospina's line, Tobin behind her, dispatcher's claim spoken, hand on the frozen ink"
+      "status": "white spur at Marrow Cut, knee pinning Amil's pine block face-down, twelve minutes of tender lamp left, margin line unwritten"
     },
     {
       "name": "Miko",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "lip of the ditch, plate 4409 still wired at the sternum, hand on Amil's pine block, unwritten"
+      "status": "lip of the ditch, plate 4409 wired at the sternum, still refusing any name, considering the idling cab"
     },
     {
       "name": "Amil Sorge",
@@ -532,7 +532,8 @@
     "events": [
       "Ospina came up the white spur with her seal authority ring blinking red and the crescent die in her fist, read plate 4409 off Tobin's chest, declared him unclaimed and due for recovery, and put her hand out for him while Kass's ink froze in her sock.",
       "Kass put herself between Ospina and Tobin, argued that a plate and a name are not handles, and laid down her standing as Marrow Cut's dispatcher with margin authority — which Ospina answered by demanding to see the line while Kass's ink cartridge sat frozen in her sock.",
-      "Ospina caught sight of Amil's pine block under Beck's coat and shouted for his hands; Kass refused to shout, turned Beck up the dark, and pinned the block face-down on a tie before Ospina could read a letter — and Ospina answered that cut pine reads from the back by thumbnail."
+      "Ospina caught sight of Amil's pine block under Beck's coat and shouted for his hands; Kass refused to shout, turned Beck up the dark, and pinned the block face-down on a tie before Ospina could read a letter — and Ospina answered that cut pine reads from the back by thumbnail.",
+      "The tender's cab lamp browns to a coal and Kass counts the clocks out loud — twelve minutes of light, less than that on the warming pine — while Tobin weighs the warm cab against the ditch and Ospina holds out her hand."
     ]
   }
 }
