@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at Marrow Cut tool shed, chest broken open, File 2244 in hand, seal authority ring still blinking red, chipped crescent die in palm"
+      "status": "at Marrow Cut tool shed with File 2244 and chipped die, seal authority ring still blinking red, ledger closed"
     },
     {
       "name": "Pell",
@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "at Marrow Cut tool shed, key in hand, logged chest breach to yard channel, eleven off-board rigs still idling, forty riders still parked"
+      "status": "remains at Marrow Cut as spur master, chest broken and logged, eleven off-board rigs still idling, forty riders still parked, book shut"
     },
     {
       "name": "Tobin",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Marrow Cut bench, three letters left (A, M, L), exposed to any name read aloud in the yard"
+      "status": "at bench with blank plate (three letters A, M, L remaining), knife unmoved, rule untriggered"
     },
     {
       "name": "Halla Sim",
@@ -511,7 +511,8 @@
     ],
     "events": [
       "Ospina breaks open the tool-shed chest at Marrow Cut after Dray refuses to turn his key because her seal authority ring is still polling red at Kettering's morning desk; Dray logs the breach and the chest reveals no name inside, only cold brass.",
-      "Ospina broke open the chest and found no name inside, only a lamp base scratched 4412 (Halla Sim's, gone north) on the ledger and a second base scratched 4409 lying dark outside the door — and the 4409 line in Dray's book carries no buyer's name at all."
+      "Ospina broke open the chest and found no name inside, only a lamp base scratched 4412 (Halla Sim's, gone north) on the ledger and a second base scratched 4409 lying dark outside the door — and the 4409 line in Dray's book carries no buyer's name at all.",
+      "Ospina reads the ledger entry aloud — plate 4409 sold eleven months back, delivery not taken, no buyer's name — and Amil's knife stays down because no second witness steps forward; Dray confirms the buyer never came for the plate, so the name Ospina seeks was never in his book, only the plate number and the bargain's letter, and Dray tells her the book won't give her a living name it never took."
     ]
   }
 }
