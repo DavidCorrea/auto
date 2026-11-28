@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 143102,
-  "passages": 233,
+  "words": 143643,
+  "passages": 234,
   "arcs": [
     {
       "number": 1,
@@ -303,8 +303,8 @@
       "number": 37,
       "numeral": "XXXVII",
       "title": "The Chest",
-      "words": 1374,
-      "passages": 3
+      "words": 1915,
+      "passages": 4
     }
   ]
 }
