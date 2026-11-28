@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 159336,
-  "passages": 258,
+  "words": 160045,
+  "passages": 259,
   "arcs": [
     {
       "number": 1,
@@ -331,8 +331,8 @@
       "number": 41,
       "numeral": "XLI",
       "title": "The Spur",
-      "words": 3019,
-      "passages": 5
+      "words": 3728,
+      "passages": 6
     }
   ]
 }

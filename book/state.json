@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "standing on the tie at the foot of the grade, dispatch sheet in hand, not following"
+      "status": "standing on the tie at the foot of the grade, dispatch sheet still in hand"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "holding at the bottom of the grade with the pry bar, not following, waiting for the engine to die"
+      "status": "bottom of the white spur grade, ring steady red, Kettering's decision in hand and undisclosed"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "driving the coast tender up the white spur grade in total dark, engine beginning to skip, at the crest near the north-line switch"
+      "status": "northbound on the Anza main line aboard the coast tender, engine missing, plate 4409 still wired to his chest"
     },
     {
       "name": "Amil Sorge",
@@ -535,7 +535,8 @@
       "With the heat block below cranking temperature, Tobin jumps its last heat to the starter with a hand crank and a salvaged heat cable, and the engine catches as the cab lamp dies, leaving him in total dark with his hand on the throttle.",
       "Ospina moved to pull Tobin out of the cab as unclaimed ballast, but Kass held the margin entry between them and pinned her with two limits — reclamation only takes what's at rest and nobody's, and a flagged ring can't carry a claim to the desk — so Ospina stopped, then said she'd simply wait for the engine to die.",
       "Tobin drove the coast tender up the dark grade by feel and the yard's last coal glow while Kass held the tie at the foot of the rise and Ospina stayed at the bottom, refusing to follow, waiting for the engine to stop.",
-      "In Marrow Cut's tool shed, Amil keeps the knife flat and their last two letters A and L uncut because Beck has carried the second witness and the name-block up the dark, leaving only one witness so the rule stays disarmed, even as Cira wants the boy written and Beck's shape turns back toward the shed."
+      "In Marrow Cut's tool shed, Amil keeps the knife flat and their last two letters A and L uncut because Beck has carried the second witness and the name-block up the dark, leaving only one witness so the rule stays disarmed, even as Cira wants the boy written and Beck's shape turns back toward the shed.",
+      "Tobin stops the tender with the parking dog, breaks the padlocked switch with the hand crank, throws the points for the Anza main by feel and sound, rolls onto the line as the engine starts missing, and gives Ospina a false name; below, Ospina's ring stops blinking and goes steady, and they will not say which way Kettering read the file."
     ]
   }
 }
