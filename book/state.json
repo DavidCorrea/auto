@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on their feet at the switch stand, margin entry half-made (a dry dented D), twenty minutes of warm block left"
+      "status": "on the white spur rail bed, shoulder in Ospina's line, Tobin behind her, dispatcher's claim spoken, hand on the frozen ink"
     },
     {
       "name": "Miko",
@@ -530,7 +530,8 @@
       "Ospina reads the margin and is stopped by it—a live dispatch is a board, and crew under dispatch can't be taken as unclaimed cargo, least of all by a ring already flagged for the morning desk—but she doesn't turn back: she notes that a false name on the paper and plate 4409 on the chest now both stand against each other, puts her hand out again toward the block pinned under Kass's, and says the true name keeps till the oh-eight-hundred desk reads every line, while the tender's lamp gutters toward dead and the warm block runs out under all of them."
     ],
     "events": [
-      "Ospina came up the white spur with her seal authority ring blinking red and the crescent die in her fist, read plate 4409 off Tobin's chest, declared him unclaimed and due for recovery, and put her hand out for him while Kass's ink froze in her sock."
+      "Ospina came up the white spur with her seal authority ring blinking red and the crescent die in her fist, read plate 4409 off Tobin's chest, declared him unclaimed and due for recovery, and put her hand out for him while Kass's ink froze in her sock.",
+      "Kass put herself between Ospina and Tobin, argued that a plate and a name are not handles, and laid down her standing as Marrow Cut's dispatcher with margin authority — which Ospina answered by demanding to see the line while Kass's ink cartridge sat frozen in her sock."
     ]
   }
 }

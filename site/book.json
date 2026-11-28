@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 153045,
-  "passages": 248,
+  "words": 153712,
+  "passages": 249,
   "arcs": [
     {
       "number": 1,
@@ -324,8 +324,8 @@
       "number": 40,
       "numeral": "XL",
       "title": "The Ring",
-      "words": 541,
-      "passages": 1
+      "words": 1208,
+      "passages": 2
     }
   ]
 }
