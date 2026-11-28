@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "at bench with blank plate (three letters A, M, L remaining), knife unmoved, rule untriggered"
+      "status": "tool-shed bench at Marrow Cut, knife still flat, three letters left (A, M, L), waiting on a second witness and a length of pine"
     },
     {
       "name": "Halla Sim",
@@ -520,7 +520,8 @@
       "Amil cuts the M off their plate and lets it drop, leaving A and L and one letter fewer of the name they are still trying to remember, cracking a dry joke as it falls; then Beck lifts the finished block and starts out onto the white spur toward the boy, the red-ringed lamp still counting over the switch stand ahead of him."
     ],
     "events": [
-      "At the tool-shed bench, Amil Sorge keeps the knife flat and refuses to cut while Cira reports that Tobin has hours at most and Ospina's red ring is already counting over him."
+      "At the tool-shed bench, Amil Sorge keeps the knife flat and refuses to cut while Cira reports that Tobin has hours at most and Ospina's red ring is already counting over him.",
+      "Amil named the only trade left — a name cut into pine is the one name no ledger holds or sells — and confessed the rule binds their hand before two witnesses, costing a letter of their own name per stroke, while a brake released out in the idling line."
     ]
   }
 }
