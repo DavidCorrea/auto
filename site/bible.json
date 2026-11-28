@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Marrow Cut shed, still nameless and off every board, badge C9-047 back in Dray's book"
+      "status": "provisionally written onto Culvert Nine’s storeroom board in pencil by Saul, not sold, present at Marrow Cut shed"
     },
     {
       "name": "the man in the pod",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "at Marrow Cut door plate, identifying the rig’s plate range"
+      "status": "at Marrow Cut shed, carrying manifest sheet for Culvert Nine south and hand lamp with plate 4409"
     },
     {
       "name": "Wren",
@@ -472,7 +472,8 @@
     "events": [
       "An unplated ghost rig blows past Marrow Cut’s shed on the shutdown line, heading for Culvert Nine, and someone rides its crew box without a plate.",
       "Kass confessed to lifting badge C9-047, traded it and what they know about Ospina's chipped seal die for Marrow Cut's own schedule, signed the dispatcher line in ink, and logged the ghost rig's plate as their first entry — which Dray recognizes as one he already sold.",
-      "Dray stamped plate 4412 onto the blank rig, wired Halla Sim's living name to it after Kass read page four, sealed ten good canisters into the crew box, and sent it north to Anza under Marrow Cut's own schedule with Miko's rehung hand lamp burning — and before it cleared the spur, a voice in the shed offered eleven cans to buy Halla's plate."
+      "Dray stamped plate 4412 onto the blank rig, wired Halla Sim's living name to it after Kass read page four, sealed ten good canisters into the crew box, and sent it north to Anza under Marrow Cut's own schedule with Miko's rehung hand lamp burning — and before it cleared the spur, a voice in the shed offered eleven cans to buy Halla's plate.",
+      "Saul writes Miko Keres back onto Culvert Nine’s storeroom board in pencil as a provisional, unsold correction, then recovers the ghost train’s hand lamp scratched with plate 4409, the plate Dray sold eleven months ago."
     ]
   }
 }
