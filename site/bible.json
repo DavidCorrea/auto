@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "white spur at Marrow Cut, knee pinning Amil's pine block face-down, twelve minutes of tender lamp left, margin line unwritten"
+      "status": "white spur rail bed at Marrow Cut, knee off the pine block, dispatch sheet in hand with a wet standing margin entry naming Dov Rennick as driver of the coast tender"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "crouched on the white spur rail bed, crescent die laid on a tie beside the pinned block, ring still counting red"
+      "status": "on the white spur beside the pinned pine block, ring double-ticking as Kettering's morning desk touches File 2244"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "lip of the ditch, plate 4409 wired at the sternum, still refusing any name, considering the idling cab"
+      "status": "at the lip of the ditch, plate 4409 wired at the sternum, entered on the margin as driver under a false name he has not accepted"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "ten paces up the white spur from Kass and Ospina, facing Marrow Cut, block handed off and going cold"
+      "status": "ten paces up the dark, block face turned north, going cold"
     }
   ],
   "threads": [
@@ -533,7 +533,8 @@
       "Ospina came up the white spur with her seal authority ring blinking red and the crescent die in her fist, read plate 4409 off Tobin's chest, declared him unclaimed and due for recovery, and put her hand out for him while Kass's ink froze in her sock.",
       "Kass put herself between Ospina and Tobin, argued that a plate and a name are not handles, and laid down her standing as Marrow Cut's dispatcher with margin authority — which Ospina answered by demanding to see the line while Kass's ink cartridge sat frozen in her sock.",
       "Ospina caught sight of Amil's pine block under Beck's coat and shouted for his hands; Kass refused to shout, turned Beck up the dark, and pinned the block face-down on a tie before Ospina could read a letter — and Ospina answered that cut pine reads from the back by thumbnail.",
-      "The tender's cab lamp browns to a coal and Kass counts the clocks out loud — twelve minutes of light, less than that on the warming pine — while Tobin weighs the warm cab against the ditch and Ospina holds out her hand."
+      "The tender's cab lamp browns to a coal and Kass counts the clocks out loud — twelve minutes of light, less than that on the warming pine — while Tobin weighs the warm cab against the ditch and Ospina holds out her hand.",
+      "Kass warmed the gel cartridge against her ribs and wrote a live margin entry — \"Dov Rennick, driver, crew in service, northbound, Anza\" — claiming the coast tender off Dray's shut book, and Ospina's flagged ring suddenly changed its count."
     ]
   }
 }
