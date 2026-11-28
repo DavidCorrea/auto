@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on the white spur, outbound and alone, racing Ospina's red ring; bad knee"
+      "status": "white spur, four hundred meters past the drag furrows, crouched at the cabinet with her lamp, spare wool glove on Tobin's right hand, evidence glove still in her pocket"
     },
     {
       "name": "Miko",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on the white spur with two days' water, no plate, margin entry only"
+      "status": "white spur, lee of the dead switch cabinet at the switch stand, plate cut off, cut wire still looped in his coat eyelet, half a canteen, hypothermic — slow shiver, no feeling in his hands"
     },
     {
       "name": "Amil Sorge",
@@ -508,7 +508,8 @@
       "Kass thumbs the pen over the blank margin of the run sheet, knowing the only play left is to write him down under a name that isn't his and get him moving before the ring reaches them — and Tobin's slow shiver cuts out altogether, the quiet that's worse than the shaking. Hook: Ospina's shadow hits the shed door as Kass drops to her knees in the salt beside a boy who's stopped answering."
     ],
     "events": [
-      "Kass climbs Marrow Cut's locked gate and starts out alone across the white spur to reach Tobin before Ospina's red seal-authority ring clears and Dray's book releases the eleven idling off-board rigs, then her lamp finds fresh drag furrows and a single set of boot prints going out with none coming back."
+      "Kass climbs Marrow Cut's locked gate and starts out alone across the white spur to reach Tobin before Ospina's red seal-authority ring clears and Dray's book releases the eleven idling off-board rigs, then her lamp finds fresh drag furrows and a single set of boot prints going out with none coming back.",
+      "Kass reaches Tobin at the dead switch stand at the end of the white spur, finds him unwritten and half-frozen, and he hands her a false name — Dov Rennick — while his shivering turns slow and his fingers stop closing on the canteen."
     ]
   }
 }
