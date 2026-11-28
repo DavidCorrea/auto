@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "plate wired at sternum, name spoken aloud, awaiting the cut"
+      "status": "plate wire cut, sternum bare, standing free but unnamed in Marrow Cut shed"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "plate-cutter set on Tobin's sternum wire, down to four letters on their own blank plate"
+      "status": "bled at chest plate after cutting another letter, down to three letters remaining on blank plate"
     }
   ],
   "threads": [
@@ -460,7 +460,8 @@
       "Miko opens Dray's book to the blank line with her pen hovering, knowing her name is the cost, while a headlight cuts across the shed door and does not dip."
     ],
     "events": [
-      "Miko speaks Tobin's name aloud before Kass and Saul at Amil's bench, invoking the shed's rule that any spoken name must be cut free."
+      "Miko speaks Tobin's name aloud before Kass and Saul at Amil's bench, invoking the shed's rule that any spoken name must be cut free.",
+      "Amil cut Tobin's sternum wire free and paid the cost by cutting another letter from their own blank plate, leaving Tobin unnamed and Amil bleeding with three letters left."
     ]
   }
 }
