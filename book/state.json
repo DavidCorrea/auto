@@ -145,6 +145,14 @@
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
       "status": "Marrow Cut's shed, at their bench, three letters left on their own plate"
+    },
+    {
+      "name": "Halla Sim",
+      "pronouns": "she/her",
+      "role": "yard rider at Marrow Cut, plate wired at the sternum",
+      "wants": "a bunk at a node with her name on a board nobody can sell",
+      "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
+      "status": "Marrow Cut shed, name entered in Dray's book beside plate 4412, now with a standing offer of eleven cans against her"
     }
   ],
   "threads": [
@@ -463,7 +471,8 @@
     ],
     "events": [
       "An unplated ghost rig blows past Marrow Cut’s shed on the shutdown line, heading for Culvert Nine, and someone rides its crew box without a plate.",
-      "Kass confessed to lifting badge C9-047, traded it and what they know about Ospina's chipped seal die for Marrow Cut's own schedule, signed the dispatcher line in ink, and logged the ghost rig's plate as their first entry — which Dray recognizes as one he already sold."
+      "Kass confessed to lifting badge C9-047, traded it and what they know about Ospina's chipped seal die for Marrow Cut's own schedule, signed the dispatcher line in ink, and logged the ghost rig's plate as their first entry — which Dray recognizes as one he already sold.",
+      "Dray stamped plate 4412 onto the blank rig, wired Halla Sim's living name to it after Kass read page four, sealed ten good canisters into the crew box, and sent it north to Anza under Marrow Cut's own schedule with Miko's rehung hand lamp burning — and before it cleared the spur, a voice in the shed offered eleven cans to buy Halla's plate."
     ]
   }
 }

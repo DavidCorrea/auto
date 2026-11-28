@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 135699,
-  "passages": 221,
+  "words": 136430,
+  "passages": 222,
   "arcs": [
     {
       "number": 1,
@@ -283,8 +283,8 @@
       "number": 35,
       "numeral": "XXXV",
       "title": "Pencil",
-      "words": 1118,
-      "passages": 2
+      "words": 1849,
+      "passages": 3
     }
   ]
 }
