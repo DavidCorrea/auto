@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine storeroom table, Sela Kade written in the node's book"
+      "status": "Culvert Nine storeroom table, first non-slate entry written in the node's book, awaiting the desk"
     },
     {
       "name": "Saul",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "Culvert Nine storeroom apron, at Coffey's table, bag emptied and folded, named Sela Kade and answerable for the feed until thaw"
+      "status": "storeroom apron, bag emptied, claimed Rell as their sister before witnesses, keeping the grease jar off Coffey's page"
     },
     {
       "name": "Teague",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "at the dead relay junction box, bare palm pressed to live bus bar, hand burning, unable to release, junction status light green, unknown headlight approaching"
+      "status": "dead junction box, two miles north, palm welded to the live bus, now named and printed as living crew"
     }
   ],
   "threads": [
@@ -755,7 +755,8 @@
     "events": [
       "Rell reaches the dead relay junction box and grounds the source clip with her bare palm to keep Coffey's rig powered, burning her hand and lighting the junction's status green as an unknown headlight swings onto the grade.",
       "Coffey ordered the last two slate marks filled with Rhea and the unnamed wire-hand and called the transport wagon to the storeroom ramp, but Culvert Nine's eleven stood between the cages and the door and Miko refused to sign her badge away, leaving Coffey with one mark struck and the second still blank.",
-      "Silt emptied their salvage bag onto Coffey's table, spoke \"Sela Kade\" before Fenn and two witnesses, and claimed the stolen current as their own accountable account until thaw, so the node's reader printed a person onto the line instead of a leak."
+      "Silt emptied their salvage bag onto Coffey's table, spoke \"Sela Kade\" before Fenn and two witnesses, and claimed the stolen current as their own accountable account until thaw, so the node's reader printed a person onto the line instead of a leak.",
+      "Silt names Rell Kade as living crew and witness-stands her feed, Rhea and Miko back it, Fenn writes her into the node's book and the line prints and repeats the name, and Coffey sends his tally man north up the stub for her while the unlit rig starts rolling that way too."
     ]
   }
 }
