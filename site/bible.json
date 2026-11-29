@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "confirmed grid-quality power on dead reader line, traced to pump hall, holding position as bells ring down the line"
+      "status": "crouched at reader base, multimeter reading 12V clean sine on dead line, tracing conduit to pump hall, wrench ready"
     },
     {
       "name": "Kass",
@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "margin sheet matches Sela Kade to author-of-record line, Dray's book clipped, sees whole line now reads the node"
+      "status": "Dray's book under arm, margin sheet clipped, margin matched to author-of-record, watching the line wake"
     },
     {
       "name": "Miko",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "badge C9-047, standing as left-flank witness at the slate"
+      "status": "left flank witness, badge C9-047, on tire rim favoring ribs, count stopped at forty-nine"
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "silent at storeroom doorway, ten full notches, node now legible to the line she built to be invisible"
+      "status": "storeroom doorway, arms folded, ten full notches, refusing to trade or name anyone, now exposed on a legible node"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "wrote first name on a node they mean to keep, file settled at oh-eight-thirty, reader printing autonomously on unexplained power"
+      "status": "jaw board, pencil capped, first name written on a node they meant to keep, clean-slate creed buckling against fed reality"
     },
     {
       "name": "Saul",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "standing as right-flank witness at the slate, flimsy in pocket"
+      "status": "right flank witness, hand lamp unlit, flimsy in pocket, watching the grade"
     },
     {
       "name": "Wren",
@@ -216,8 +216,7 @@
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "somebody cut a bright stripe in the jaw's drive screw and packed it with sealed-tube grease that is neither Rhea's nor Brill's — Silt recognized the mark on Rhea's glove and said nothing",
     "Who has been keeping Culvert Nine's dead reader and receiving jaw alive from inside — the same unseen hand that filed the compressor priority and packed the drive screw with sealed-tube grease no one on the apron owns?",
-    "Brill will not hand over a can without a trade and built the station to be no one's name, and she still holds Rhea's winch-and-flatbed debt — what does she spend when the node is dragged into the light?",
-    "Silt's terms for naming — the feed stays theirs to run, no one asks where the current comes from — will be tested when the name hits the line"
+    "Brill will not hand over a can without a trade and built the station to be no one's name, and she still holds Rhea's winch-and-flatbed debt — what does she spend when the node is dragged into the light?"
   ],
   "facts": [
     "Miko Keres wrote her real name on Culvert Nine’s storeroom board and is its station loader, badge C9-047, after burning her last two coast tickets in the stove.",
@@ -750,7 +749,8 @@
       "At dawn on Culvert Nine's apron, Fenn warns they will write the node vacant at oh-eight-thirty unless a name fills the blank tally line; Silt steps forward from the dead relay with their canvas bag and refuses the vacant designation.",
       "Silt states their terms for naming — the feed stays theirs, no questions about the current source — Brill objects that a spoken name creates a handle any desk can grab, Miko and Saul are called as witnesses and take position at the tally slate, and as Silt opens their mouth to speak their name, the jaw's dead reader (feed cut days ago) inexplicably lights a green eye.",
       "Silt names themselves Sela Kade before witnesses Miko and Saul, Kass records it in the margin, and Rhea discovers live grid-quality power on the reader's dead leads feeding from the flooded pump hall — then the jaw housing begins printing on its own.",
-      "Fenn writes Sela Kade on the tally slate, the dead reader pushes the entry live down the line triggering a chain of answering bells, and a heavy rig's diesel is heard grinding up the ore stub toward the now-legible node."
+      "Fenn writes Sela Kade on the tally slate, the dead reader pushes the entry live down the line triggering a chain of answering bells, and a heavy rig's diesel is heard grinding up the ore stub toward the now-legible node.",
+      "The name goes live on the line, Brill confronts Sela over the cost of visibility, Fenn's resolve cracks, Rhea confirms impossible power feeding the reader from the pump hall, and Coffey's consolidation rig crests the grade and stops on the apron."
     ]
   }
 }
