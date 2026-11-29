@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on the ballast with margin sheet showing active crew entry for Ansel Rusk with Beck's witness mark, reader showing green ENTRY ACCEPTED PLATE 4409 IN SERVICE RIG NOT DERELICT"
+      "status": "walking up grade toward Anza relay node, margin sheet secured"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "walking down the grade toward the main line with a dead seal ring, a broken crowbar, and a voided File 2244; no authority on this siding"
+      "status": "retreating down main line with dead ring, voided File 2244"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "unconscious in the tender cab, gray to the lips, not shivering, plate 4409 wired, listed as living crew under Kass's dispatch, rig not derelict, heat block dead, one flywheel start remaining"
+      "status": "alive but freezing, not shivering, plate 4409 confirmed in service, one flywheel start remaining unspent, engine dead cold"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on tender step, pencil in fist, lamp base cold, witness mark made"
+      "status": "stationary on tender step at siding, pencil in fist, lamp base cold"
     }
   ],
   "threads": [
@@ -582,7 +582,8 @@
       "Ospina invokes clause twelve on her belt reader, filing Tobin as unwitnessed cargo under File 2244 using the name read from the cab's receive-only set, and tears off the printed recovery strip while moving toward the tender with her crowbar.",
       "Ospina invoked the desk's nearest-line rule and held out her pencil to Beck, offering him her glowing clause-twelve cargo strip held close against Kass's silently advanced crew line, and Beck took the pencil and looked between the two.",
       "Beck signs the witness box, making Kass's margin entry live; the board accepts it, and Ospina strikes the toolbox lid with the crowbar before rising toward the cab.",
-      "Ospina destroys the receive-only set with her crowbar, her dead ring flaring once before dying against the active dispatch entry; she walks away with her voided File 2244 while Tobin freezes in the cab, the rig legally in service but the heat block dead and no fire left to start it."
+      "Ospina destroys the receive-only set with her crowbar, her dead ring flaring once before dying against the active dispatch entry; she walks away with her voided File 2244 while Tobin freezes in the cab, the rig legally in service but the heat block dead and no fire left to start it.",
+      "Ospina retreats, the board confirms Tobin as living crew, but the tender remains dead cold with one unspent start and Tobin freezing in the chair, not shivering, while Kass walks back toward Anza and Beck stays on the step."
     ]
   }
 }
