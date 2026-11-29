@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on the dispatcher's ground at the chocked tender, pencil over a blank crew line, holding silent, one breath from writing"
+      "status": "dispatcher's ground at the siding cab, pencil down, writing the true name as living crew, half the name on the sheet"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "on the siding's dispatcher's ground, crowbar claw pressed to Tobin's sternum plate wire, File 2244 live, dead red ring, demanding Kass speak the true name"
+      "status": "at the cab ladder, crowbar claw leaning on Tobin's sternum brass, dead red ring, racing the bell"
     },
     {
       "name": "Pell",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on tender step, cell-less lamp base, silent witness, knows the rule"
+      "status": "tender step, broke his silence, blurted that the receive-only set holds the cut name"
     }
   ],
   "threads": [
@@ -581,7 +581,8 @@
       "Ospina reaches Tobin's stalled tender on the siding, reads him the cargo clause from File 2244, and offers him a warm cage at Kettering if he speaks his true name into her live reader — otherwise he freezes as unclaimed derelict cargo.",
       "Tobin defiantly gives Ospina the false name \"Vossler Kray,\" which she rejects because it won't match his wired plate; Ospina then turns to Kass, identifying her as the only one who can write a true name that will hold.",
       "Kass works through the rules aloud, realizing they can write Tobin's true name from the pine block onto their margin sheet without speaking it, avoiding Amil's knife rule which only triggers on spoken names.",
-      "Ospina set her crowbar's claw against the plate wire at Tobin's sternum and gave Kass a plain binary — speak the true name into her live reader and log the boy as cargo, or hold silent and let Ospina write him into the book herself — as the oh-eight-hundred bell climbed the line and Beck waited as the only witness left to sign."
+      "Ospina set her crowbar's claw against the plate wire at Tobin's sternum and gave Kass a plain binary — speak the true name into her live reader and log the boy as cargo, or hold silent and let Ospina write him into the book herself — as the oh-eight-hundred bell climbed the line and Beck waited as the only witness left to sign.",
+      "Ospina raised her voice and Beck broke, blurting that the tender's receive-only set holds the cut name as written letters; Kass turned to the dash and began silently copying the name onto the crew line to log Tobin as living crew before the bell can make him cargo."
     ]
   }
 }
