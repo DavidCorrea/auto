@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 186287,
-  "passages": 307,
+  "words": 186959,
+  "passages": 308,
   "arcs": [
     {
       "number": 1,
@@ -399,8 +399,8 @@
       "number": 49,
       "numeral": "XLIX",
       "title": "Where's Your Board",
-      "words": 945,
-      "passages": 2
+      "words": 1617,
+      "passages": 3
     }
   ]
 }
