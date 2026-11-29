@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 236609,
-  "passages": 390,
+  "words": 237041,
+  "passages": 391,
   "arcs": [
     {
       "number": 1,
@@ -502,8 +502,8 @@
       "number": 62,
       "numeral": "LXII",
       "title": "A Name Anyone Can Read",
-      "words": 671,
-      "passages": 1
+      "words": 1103,
+      "passages": 2
     }
   ]
 }

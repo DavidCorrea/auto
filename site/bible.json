@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on apron with Dray's book and margin sheet, Silt entered as author of record"
+      "status": "holding Dray's book and margin sheet, pen ready to record author of record"
     },
     {
       "name": "Miko",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "on apron beside jaw, arm braced, count stopped at forty-nine, watching as provisional loader C9-047"
+      "status": "badge C9-047, standing as left-flank witness at the slate"
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "in storeroom doorway, crew fed, ten notches full, silent opposition to naming the node"
+      "status": "in storeroom doorway, opposed to the naming, warning a spoken name makes the node traceable"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "at jaw board, pencil over blank line, holding for oh-eight-thirty bell to settle the file"
+      "status": "line-trust officer, pencil over blank line, oh-eight-thirty deadline approaching"
     },
     {
       "name": "Saul",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "at dead relay doorway, watching grade, unread flimsy in pocket"
+      "status": "standing as right-flank witness at the slate, flimsy in pocket"
     },
     {
       "name": "Wren",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "on Culvert Nine apron, canvas bag in hand, having stepped forward to give their name before Fenn's oh-eight-thirty deadline"
+      "status": "standing at the tally slate on Culvert Nine's apron, about to speak their name with Miko and Saul witnessing, Fenn's pencil poised, the dead reader suddenly showing green"
     },
     {
       "name": "Teague",
@@ -747,7 +747,8 @@
       "A man in a consolidation marshal's coat steps down with a slate — Coffey, who folds scattered off-schedule nodes into fewer provable ones before deep cold — and reads the legible node like a line he can already close. Hook: his pencil finds the space beside the fresh name, and behind them all the reader clicks awake, waiting to see whose name it pushes next."
     ],
     "events": [
-      "At dawn on Culvert Nine's apron, Fenn warns they will write the node vacant at oh-eight-thirty unless a name fills the blank tally line; Silt steps forward from the dead relay with their canvas bag and refuses the vacant designation."
+      "At dawn on Culvert Nine's apron, Fenn warns they will write the node vacant at oh-eight-thirty unless a name fills the blank tally line; Silt steps forward from the dead relay with their canvas bag and refuses the vacant designation.",
+      "Silt states their terms for naming — the feed stays theirs, no questions about the current source — Brill objects that a spoken name creates a handle any desk can grab, Miko and Saul are called as witnesses and take position at the tally slate, and as Silt opens their mouth to speak their name, the jaw's dead reader (feed cut days ago) inexplicably lights a green eye."
     ]
   }
 }
