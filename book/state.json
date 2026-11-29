@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "remains on the grate with crowbar raised, her seal ring dead red and her hold voided by the drum's authority"
+      "status": "at the requisition drum with crowbar planted, hand closed on the chipped crescent die in her pocket, waiting on Voss's price"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "Relay Nine's apron, plate 4409 printed as freight, no consignee, standing on the warm half of the grate"
+      "status": "Relay Nine's apron, standing on the dead cold half of the grate, printed freight with no consignee, plate 4409 still wired at his sternum"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "at Tobin's shoulder with cell-less lamp base, not backing down"
+      "status": "wedged against Tobin's shoulder on the cold grate, cell-less lamp base held to his own ribs, first refusal of his life"
     },
     {
       "name": "Calder Voss",
@@ -631,7 +631,8 @@
       "Voss confronts Ospina on Relay Nine's grate, declaring the requisition drum the only authority, while Ospina refuses to yield the floor and Tobin shivers with his plate wired to his chest.",
       "Voss shows Ospina the requisition drum and reveals that Relay Nine's last live heat card is about to expire, taking the grate's warmth with it.",
       "Kass reads the drum's tallies and finds Tobin's tender and Tobin himself unlogged — no vehicle, no crew, nothing the floor owes heat to — while Voss lifts a fist of blank stock and declares every print that comes true on Relay Nine passes through his hand.",
-      "Voss feeds a blank into the requisition drum with the freight key and plate 4409 set on the number wheel, printing Tobin as freight with no consignee, and tells Ospina only the drum's keeper can cancel it, at which point her hand closes on something in her pocket."
+      "Voss feeds a blank into the requisition drum with the freight key and plate 4409 set on the number wheel, printing Tobin as freight with no consignee, and tells Ospina only the drum's keeper can cancel it, at which point her hand closes on something in her pocket.",
+      "Voss's freight print killed the warm half of the grate and left Tobin freezing on cold steel with plate 4409 declared stock, Beck refused to surrender the lamp base when Voss raised his voice, and Voss reached into his coat to name his price."
     ]
   }
 }
