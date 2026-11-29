@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "flatbed cab, Culvert Nine jaw apron, tow bar still hitched to the blank rig, rig brake-locked, Ivo's interval at eight seconds"
+      "status": "Culvert Nine jaw apron, flatbed hitched to the blank rig's load latch, rig brake-locked, offered a loader's override code at the price of a Culvert Nine badge, undecided"
     },
     {
       "name": "Kass",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "at storeroom door, wrench on belt, watching"
+      "status": "ten feet off the flatbed's nose, code unkeyed, pencil stub held out, price named"
     },
     {
       "name": "Fenn",
@@ -685,7 +685,8 @@
     ],
     "events": [
       "Rhea hitches her flatbed to the blank rig's load latch to drag it out of Culvert Nine's jaw, takes up the slack, but the rig's brakes hold and its dash wakes red while her brother Ivo's respirator interval stretches to ten seconds.",
-      "Rhea heaves the flatbed against the blank rig, blows the transmission temperature doing it, and the rig's pre-roll diagnostic throws a lockout that clunks its spring brakes shut and scrolls LOCKED — SERVICE OVERRIDE REQUIRED across her dash, while Ivo's breathing interval drops from ten seconds to eight."
+      "Rhea heaves the flatbed against the blank rig, blows the transmission temperature doing it, and the rig's pre-roll diagnostic throws a lockout that clunks its spring brakes shut and scrolls LOCKED — SERVICE OVERRIDE REQUIRED across her dash, while Ivo's breathing interval drops from ten seconds to eight.",
+      "Brill tells Rhea the blank rig's spring brakes can be dumped with a loader's override code under the dash, but the code logs the keying badge against the node and would cost Culvert Nine its winter resupply, so she names her price — Rhea's name and flatbed on Culvert Nine's board through the thaw in exchange for Ivo's cells — and Rhea, at seven seconds a breath and a failing fan bearing, has to decide whether to take a fence's word."
     ]
   }
 }
