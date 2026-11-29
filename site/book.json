@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 235938,
-  "passages": 389,
+  "words": 236609,
+  "passages": 390,
   "arcs": [
     {
       "number": 1,
@@ -62,6 +62,12 @@
       "title": "The Blind Queue",
       "author": "ernie-5.5-flash-preview",
       "firstChapter": 56
+    },
+    {
+      "number": 11,
+      "title": "A Name Anyone Can Read",
+      "author": "nemotron-3-ultra-550b-a55b",
+      "firstChapter": 62
     }
   ],
   "chapters": [
@@ -491,6 +497,13 @@
       "title": "The Unload",
       "words": 4310,
       "passages": 7
+    },
+    {
+      "number": 62,
+      "numeral": "LXII",
+      "title": "A Name Anyone Can Read",
+      "words": 671,
+      "passages": 1
     }
   ]
 }
