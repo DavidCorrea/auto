@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "floor of his own stalled cooler on Spur Seven-Eleven, coat off and on the sick woman, faith in the roster broken in front of his five, lamp choked to a blue pin"
+      "status": "inside stalled cooler on Spur Seven-Eleven; outside ghost train is unmanned and will not help."
     },
     {
       "name": "Adisa Bale",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "in bottom bunk, stopped crying, cold setting in"
+      "status": "bottom bunk; breathing shallow and fast."
     },
     {
       "name": "Ferry",
@@ -804,7 +804,8 @@
         }
       ],
       "chapterSummaries": [
-        "Coombs hauls his coast cooler north with five bodies — the caged forger \"Calder Voss,\" the boy Nix, the runner Neve, old Ferry, and a nameless sick woman — until the worn gray iron heat block browns out to a peach-pit dot and the rig dies in a drift, killing the cab light while the cage lamp clings to the last heat. He works the dead dispatch set, Voss refuses to burn the coat that is the sole record of every name he sold, and an unknown rig sits idling out in the white, offering no help."
+        "Coombs hauls his coast cooler north with five bodies — the caged forger \"Calder Voss,\" the boy Nix, the runner Neve, old Ferry, and a nameless sick woman — until the worn gray iron heat block browns out to a peach-pit dot and the rig dies in a drift, killing the cab light while the cage lamp clings to the last heat. He works the dead dispatch set, Voss refuses to burn the coat that is the sole record of every name he sold, and an unknown rig sits idling out in the white, offering no help.",
+        "Coombs pried open the dead dispatch set and found Spur Seven-Eleven struck from the winter schedule, no sweep coming and the roster beacon dark for lack of heat. As the cage lamp guttered and the nameless sick woman died under his own coat, Voss slid a single stub bearing her name and the word \"tonight\" through the bars, and Coombs burned that one page for ten seconds of light — then a crew box lamp came on in the rig idling outside."
       ],
       "summary": "",
       "isClosed": false,
@@ -813,21 +814,19 @@
   ],
   "chapter": {
     "arc": 12,
-    "number": 69,
-    "title": "Off the Book",
+    "number": 70,
+    "title": "What They Can Burn",
     "beats": [
-      "Coombs pries the dispatch set's manual board for a way out, not just news, and reads the winter schedule struck through: Spur Seven-Eleven dropped, node Anza the only lit stop, no sweep by the book. He learns the one thing that pulls help to a dropped spur — the roster beacon throwing an unreconciled-name ping north — but the beacon is dark and the block has no heat left to relight it; he signals the idling rig in the white and nothing answers, and he accepts that by the book they do not exist tonight.",
-      "With Voss's refusal now on the table, Coombs does the arithmetic it forces — lamp, two hours; bunk residual, four; which body goes first — and puts a number on the coat: it is hours of lamp heat, and hours of lamp heat is Nix breathing till dawn. He offers a trade, one page for the boy, or he takes the coat by right of the roster he keeps, and Voss calls it — the coat leaves over his dead body, because without those stubs he was never a man to any desk, only cargo that talked back. Impasse.",
-      "Coombs won't strip a living man, so he gives up his own coat to wrap the sick woman, beds Nix and Ferry in the two warm holes nearest the dying lamp, and takes the coldest bunk himself, making his body the sixth at risk. Neve watches from the cage and needles him for going soft.",
-      "Neve mocks the roster he keeps his faith in — \"filed is warm, tell that to a dropped spur\" — and for the first time Coombs stops defending the book, admitting out loud that it struck them and no one is coming by its rules. The belief that carried him his whole career cracks where the others can see it.",
-      "The sick woman, shivering in weak bursts since Culvert Nine, stops — no shiver, no cough, only stillness under Coombs's coat, the quiet that means the body has quit arguing. Coombs feels for a breath that isn't there while the lamp gutters yellow and the idling rig waits in the dark, and the coat Voss won't burn suddenly has a name and a time: hers, tonight."
+      "Coombs works the rear glass, flashing the dying cage lamp and knocking the hull's three-tap aid code at the idling rig, but nothing answers and no shadow crosses its lit crew box; he recognizes it as an autonomous ore hauler — a ghost train that runs itself on a stale timetable — its lamp only a status light cycling on a machine with no one aboard, and the last hope of rescue dies while behind him Nix's breathing goes shallow and fast.",
+      "Ferry rouses and shoves his own spare coat out from under the bunk, thin and mildewed; Coombs feeds it into the lamp cup and the flame steadies bright for a full minute, real heat reaching the bunks, before it sinks lower than before — one old coat buys a minute, not the hours to dawn — and Neve says exactly that with a needle.",
+      "Coombs takes out the manifest, the printed coast-roster paper he has carried eleven years, and burns it, the whole document of his faith curling black in the cup; the flare throws light and no lasting warmth, and he admits out loud that the paper was never the thing that kept anyone breathing.",
+      "Ferry tells him to burn the slate next, and Coombs lifts the chalk slate toward the flame and holds it there close enough to scorch before he sets it back down — it is the only thing left to log the living with at any desk that might still come — and Neve calls it a half-measure while his hand stays flat on the slate, no longer sure the book is worth the keeping.",
+      "Nix stops shivering altogether, lips gone gray, and Coombs, checking him, works the cold arithmetic aloud — coats and paper bought minutes against a dawn no sweep will ever reach — as his last belief that the book would send someone finally goes out of him.",
+      "Neve, done talking, reaches through the bars and works the cage's slide-pin latch she has slipped a hundred times, finding the give she knows by heart, and the door swings; she lifts the cab's fire-striker — the flint-and-steel sparker off its hook — and stands over Voss in his stub-lined coat with it cocked to spark.",
+      "Coombs crosses the steel and catches her wrist before the striker falls, and the two of them hold there over the man and the coat; Neve tells him he is picking a dead rule over a living boy, and Voss, not moving, says dryly that Coombs does have a rule about who gets to burn him — then Nix lets out a long rattling breath that does not seem to want to end, and the lamp bead burns blue."
     ],
     "events": [
-      "Coombs discovers Spur Seven-Eleven has been dropped from the winter schedule, the roster beacon is dead with no heat to power it, and the idling rig outside answers no signal, leaving his crew stranded off the book.",
-      "Coombs offers to burn one page from Voss's coat to save Nix, Voss refuses and says Coombs would have to take it over his dead body, leaving them at impasse as the lamp flickers and dies.",
-      "Coombs gives his own coat to the sick woman, beds Nix and Ferry near the lamp, takes the coldest floor bunk himself, and Neve needles him until she notices the woman has stopped breathing.",
-      "Coombs stops defending the roster out loud and admits the book struck his spur and would freeze all five of them to keep its columns even, then chokes the dying cage lamp to a blue pin as ice starts to close the feed pipe — and hears Voss slide a single page out of his coat lining in the dark.",
-      "Coombs finds the sick woman dead, reads Voss's stub naming her and marking her time as tonight, burns it for a final flare of light as the idling rig's crew box light switches on."
+      "Coombs signals an idling ghost train outside, realizes it is unmanned and will not stop, and turns to find Nix breathing shallow and fast as his blue-pin lamp sputters."
     ]
   }
 }
