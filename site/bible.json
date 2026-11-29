@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "one tie short of the culvert mouth, climbing, off ground, margin gray, no chalk or ring, no way back down"
+      "status": "climbing grade toward siding, counting ties from sixty-one, margin sheet with false name Vossler Kray, dispatcher's ground active while on ties"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "holds the foot of the grade on Kass's spike with File 2244 hung through its eye; cut the pedal-rail loose into the dark"
+      "status": "climbing grade behind Kass, faster, silent, carrying crowbar and File 2244, ring steady red, File live on reader"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on dead tender at siding, plate 4409 still wired, collar cut open, cutters put away, choosing to wait with his name"
+      "status": "on dead coast tender at siding, plate 4409 wired, heat block dead, crank across knees, refusing to cut wire, waiting for true name"
     },
     {
       "name": "Amil Sorge",
@@ -160,7 +160,7 @@
       "role": "old Marrow Cut yard rider, one of the forty parked",
       "wants": "the boy on the spur written down before the ring or the cold takes him",
       "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
-      "status": "counting at ninety-nine in the cut below, second set of boots climbing faster"
+      "status": "in cut below, counting stopped at ninety-nine"
     },
     {
       "name": "Beck",
@@ -582,7 +582,8 @@
       "Tobin attempts a momentum start down the short siding grade, but the cold engine fails to catch; he jumps clear and chocks the tender before it plunges into the washed-out culvert, wrenching his hand, and discovers a woman counting aloud from the bottom of the cut beside an unlit hand lamp scratched with plate 4409.",
       "Tobin heard Ospina's arithmetic relayed over the receive-only set, reasoned that a plate can be logged and sold while a nameless man can't be logged at all, and set the side-cutters' jaws on the first brass twist of his plate wire, on the edge of cutting.",
       "A rider from the ditch — Beck — climbs onto Tobin's tender step with the cell-less lamp base scratched 4409, demanding Tobin speak his true name aloud before two witnesses so Amil's knife can cut it from the plate; Tobin gives his false name Vossler Kray instead, and Beck sits to wait for the real one as Cira counts from below and a second climber approaches.",
-      "Tobin refuses to cut his plate wire, rejects the third option of burning his last start for twenty minutes of heat, cuts his frozen collar open to breathe, and declares he'd rather keep the plate wired to his chest than be nameless in a warm bunk."
+      "Tobin refuses to cut his plate wire, rejects the third option of burning his last start for twenty minutes of heat, cuts his frozen collar open to breathe, and declares he'd rather keep the plate wired to his chest than be nameless in a warm bunk.",
+      "Tobin keeps plate 4409 and waits in the dead tender while Cira's counting stops at ninety-nine in the cut below, and Kass begins climbing the grade counting ties from sixty-one, with Ospina climbing faster and silent behind her, ring steady red and File 2244 live."
     ]
   }
 }
