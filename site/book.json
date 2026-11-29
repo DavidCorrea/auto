@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 226894,
-  "passages": 375,
+  "words": 227278,
+  "passages": 376,
   "arcs": [
     {
       "number": 1,
@@ -477,6 +477,13 @@
       "title": "The Brother's Breath",
       "words": 3532,
       "passages": 6
+    },
+    {
+      "number": 60,
+      "numeral": "LX",
+      "title": "The Blind Feed",
+      "words": 384,
+      "passages": 1
     }
   ]
 }

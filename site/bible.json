@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine jaw apron, in the flatbed's bunk compartment, squeezing a manual bag over Ivo's mask with no chest rise"
+      "status": "on grating in bunk compartment, empty-handed, Anza mechanic's tab ANZ-MECH-112"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Culvert Nine apron at the flatbed's nose, badge C9-047, reporting the reader printing unattended since oh-six"
+      "status": "at bunk frame, counting breaths in loader's cadence, badge C9-047 (storeroom board)"
     },
     {
       "name": "the man in the pod",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "at sealed jaw, three transport seals crimped, holding Kettering hold flimsy, watching"
+      "status": "at jaw board, fourth crimp (C9-4472) on load latch, hold flimsy written for Kettering oh-eight-hundred queue"
     },
     {
       "name": "Saul",
@@ -664,7 +664,8 @@
       "chapterSummaries": [
         "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board and crimped three transport seals (C9-4471) on the rig, the crank, and the load latch, freezing its eleven canisters for Kettering's oh-eight-hundred queue. Saul's hand-crank override was rejected—matched seal authority required—and Rhea, trusting the rig's \"not available\" diagnostic over Brill, hung the caging bolt back up while her brother Ivo's respirator ran down to fumes. Forty miles up the ore line, a boost box on the signal trunk keeps feeding the queue from a dead relay no one at Culvert Nine has reached.",
         "Kass pedaled up the ore line to a dead relay and found Silt hand-cranking a boost box that feeds a live trunk into Culvert Nine's unattended reader, printing false requisition strips for the oh-eight-hundred queue. Behind the reader, stacked self-heating cans warm the hut, and one deferred strip is a respirator cell for Rhea's brother. Kass backed toward the doorway as Silt stopped cranking, raised a hand lamp, and stepped into the light.",
-        "Kass and Saul reach Silt's dead relay and find the scavenger hand-cranking a boost box that keeps feeding false requisitions into Kettering's oh-eight-hundred queue; Silt admits they never cut the wire but won't open the jaw because the diverted canisters are their whole winter. When the reader prints Silt as author of record, Silt goes quiet, takes up the crank, and the queue runs on—while a single mounted light climbs the grade toward the hut with no engine behind it."
+        "Kass and Saul reach Silt's dead relay and find the scavenger hand-cranking a boost box that keeps feeding false requisitions into Kettering's oh-eight-hundred queue; Silt admits they never cut the wire but won't open the jaw because the diverted canisters are their whole winter. When the reader prints Silt as author of record, Silt goes quiet, takes up the crank, and the queue runs on—while a single mounted light climbs the grade toward the hut with no engine behind it.",
+        "Rhea tried to tow the sealed blank rig off Culvert Nine's apron and the rig's own diagnostic clamped its spring brakes and drank her air line, then told her the only override left needs a live node service authority — hers was stripped at Anza. Brill offered the four-digit loader's code for a price (Rhea's name and badge on the storeroom board through the thaw) and Rhea refused it, trusting the truck's readout over a fence's word. Ivo's respirator ran down to fifteen seconds and quit, and Rhea got the squeeze bag over his mask and got no chest rise."
       ],
       "summary": "",
       "isClosed": false,
@@ -673,23 +674,19 @@
   ],
   "chapter": {
     "arc": 10,
-    "number": 59,
-    "title": "The Brother's Breath",
+    "number": 60,
+    "title": "The Blind Feed",
     "beats": [
-      "On Culvert Nine's jaw apron, Rhea—coatless, counting Ivo's breaths at nine seconds and stretching in the flatbed's cab—gives up on the paper route (Fenn's three crimps, a matched seal dead in a Relay Nine drawer) and hitches her flatbed to the blank rig's load latch to drag it and its cans bodily out of the jaw; the rig's dash wakes red as she takes up the slack.",
-      "Rhea pulls, the flatbed's drive screams, and the rig won't budge—then the rig's diagnostic, the self-check a rig has to pass before it will roll, throws a lockout and seals the brakes with a clunk she feels up the tow bar, and she reads it aloud: LOCKED, service override required; up in the cab Ivo's interval drops to eight.",
-      "Brill, wrench on her belt and hanging back so Fenn can't call it tampering with Kettering's salvage, says the lockout has a loader's override code that drops the brake seal and tells Rhea the code exists—but won't put her own hands on it while it costs Culvert Nine its receiving standing, so she names a price, and Rhea would have to take a fence's word.",
-      "Rhea thumbs the diagnostic again; it flags a loader's override as service-authority work her stripped Anza clearances can't touch, shows Brill's code on the dash as unauthorized, and warns a forced release will redline and void the rig—so Rhea believes the truck over the woman and refuses the code with something sharp about fences.",
-      "She works only the machines she trusts—bleeds and re-sets the flatbed's brakes, drops to low gear and heaves again, gets down and checks the jaw ring by hand—and each try drives the diagnostic deeper into lockout while Fenn watches from the seals, unmoved, and the apron reader keeps feeding the queue behind him.",
-      "Out of machine answers and still refusing the one human hand that could open the jaw, Rhea counts for Ivo's next breath and it comes late; she turns to Brill, whose pocket is already closing over the code, and Brill is walking back toward her storeroom—and the breath after that doesn't come when Rhea counts for it."
+      "Miko takes the squeeze bag off Rhea at the bunk frame and counts Ivo's breaths out loud in a flat loader's cadence, one finger up per second, while Rhea stands on the grating with empty hands for the first time in forty miles; the apron reader keeps laying strips on the pile, and Fenn is already at the jaw board with a fresh flimsy and a fourth crimp.",
+      "Fenn writes the blank rig into his hold as in transit to Kettering's oh-eight-hundred queue and crimps the load latch, which by the desk's rule puts the eleven canisters on the road at oh-eight-hundred and off Culvert Nine's resupply line entirely; Brill tells him the road can have it, then tells Rhea the loader's rule flat out — hands do the work only when the reader's dead, and hers is printing — and Rhea does the arithmetic and realizes the lock is forty miles up a wire.",
+      "At the dead relay Silt keeps the boost box cranked and the false requisitions coming; Kass stops arguing about cans and reads the author line on the strip instead, then asks Silt to countersign as author of record, and Silt refuses a name on the grounds that a name in a queue is a name a reclaimer can read; Saul says the wire's been feeding this hut's lamp and hot plate since the pumps died, so cutting it costs Silt the only winter they have.",
+      "A single lamp comes up the grade with no engine behind it — V. Ospina on a hand-pumped line trolley with File 2244 in their coat and the chipped crescent die in their fist, walked out from Relay Nine because their ring is dead in a common-stock drawer and steel doesn't check clearance; Ospina says they'll stand behind paper, they already did it once for a man in a pod, and they put the precedent on the table: a queue with no person behind it is false paper, and a Kettering officer named Adisa Bale voided his own hold on exactly that at oh-eight-hundred.",
+      "Kass makes the trade Silt can't refuse: she writes Silt into her dispatcher margin as author of record for the diverted salvage, out loud, with Saul and Ospina hearing it, and Silt — who has spent eleven months being nobody's business — takes the crank handle off the boost box and opens the trunk to cut the feed themselves, on the condition that Kass says the name to the reclaimer's face when he comes.",
+      "The reader at Culvert Nine stops mid-word with half a strip hanging out of the slot and its little motor dead; Fenn's in-transit flimsy now cites a queue entry with a blank author line, he asks the reader to confirm and the reader says nothing, and he ends up holding paper his own desk's rule makes void, so he writes the time in his book instead of a disposition.",
+      "With the reader dead the hand crank on the jaw is legal for the first time all morning — and Fenn's fourth crimp runs straight through its handle, and breaking a line-trust crimp is a crime with a badge attached to it; Brill stops at the storeroom door with her hand in her coat pocket, Miko's count goes past twelve, and Rhea kneels at the jaw lip with a screwdriver and looks up at Fenn."
     ],
     "events": [
-      "Rhea hitches her flatbed to the blank rig's load latch to drag it out of Culvert Nine's jaw, takes up the slack, but the rig's brakes hold and its dash wakes red while her brother Ivo's respirator interval stretches to ten seconds.",
-      "Rhea heaves the flatbed against the blank rig, blows the transmission temperature doing it, and the rig's pre-roll diagnostic throws a lockout that clunks its spring brakes shut and scrolls LOCKED — SERVICE OVERRIDE REQUIRED across her dash, while Ivo's breathing interval drops from ten seconds to eight.",
-      "Brill tells Rhea the blank rig's spring brakes can be dumped with a loader's override code under the dash, but the code logs the keying badge against the node and would cost Culvert Nine its winter resupply, so she names her price — Rhea's name and flatbed on Culvert Nine's board through the thaw in exchange for Ivo's cells — and Rhea, at seven seconds a breath and a failing fan bearing, has to decide whether to take a fence's word.",
-      "Rhea queries the rig's diagnostic, which confirms the loader's override is service-authority work her stripped Anza clearance can't touch and that forcing the springs will redline and void the rig, so she trusts the truck over Brill and refuses the code and the human hand with it.",
-      "Rhea bleeds her flatbed's tanks, feeds the blank rig's air across a gladhand line and gets it vented, heaves again in low gear, and crawls to the jaw ring by hand while Miko's badge and a cut crimp are both refused, until the rig's diagnostic closes its override path entirely and names Culvert Nine's receiving authority as the only caller left.",
-      "Out of machine answers and refusing Brill's code, Rhea counts Ivo's breaths as they stretch past fifteen seconds, watches Brill pocket the override and walk into her storeroom, then finds the respirator's fan dead and Ivo's chest not rising under the squeeze bag."
+      "Miko takes over bagging Ivo and counts his breaths aloud while Rhea stands empty-handed; the apron reader keeps printing oh-eight-hundred queue strips and Fenn crimps a fourth transport seal on the blank rig's load latch."
     ]
   }
 }
