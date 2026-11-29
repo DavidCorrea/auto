@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "on the grade running north toward the dead junction, uncounted, source clip lead still warm in tally man's hand"
+      "status": "at the dead relay junction box, bare palm pressed to live bus bar, hand burning, unable to release, junction status light green, unknown headlight approaching"
     }
   ],
   "threads": [
@@ -731,7 +731,8 @@
       "chapterSummaries": [
         "Dawn: Silt said \"Sela Kade\" aloud before Fenn and two witnesses, and Culvert Nine's dead reader woke on twelve volts of clean sine off a line Rhea had cut, printed the name, and pushed it down the stub until every node answered. Marshal Coffey's runner parked on air brakes: nine bunks on a warm roster at Relay Nine, or a derelict-leaning ruling. Brill named nobody, Fenn wrote their first name on a node they meant to keep, and the jaw fed out a blank inch of tape.",
         "Coffey ruled Culvert Nine a consolidation candidate — scatter the crew onto Relay Nine's nine warm bunks by dark or the stock rides the derelict queue — and Brill named nobody, so Fenn broke a career of silence to say the hard number aloud: eleven mouths, nine bunks, two left on the grade. Rhea, paying her winch debt in the jaw, found fresh hand-warm sealed-tube grease on the drive screw and the ladder rung and watched a point of light wink out in the flooded pump hall as the runner's air brakes sighed down to silence.",
-        "In Culvert Nine's drained sump, Rhea and Miko rousted Rell, the wire-hand keeping the node's reader, jaw, and the line's far junction alive on two hundred milliamps of stolen current, but Coffey's tally men traced the leak down and cornered her against the board. Silt was hauled in to name the source's author and refused, so Rhea laid her meter face-down and put herself between the tally beam and Rell while the marshal's pencil hung capped above a blank inch of tape."
+        "In Culvert Nine's drained sump, Rhea and Miko rousted Rell, the wire-hand keeping the node's reader, jaw, and the line's far junction alive on two hundred milliamps of stolen current, but Coffey's tally men traced the leak down and cornered her against the board. Silt was hauled in to name the source's author and refused, so Rhea laid her meter face-down and put herself between the tally beam and Rell while the marshal's pencil hung capped above a blank inch of tape.",
+        "Coffey forced Culvert Nine's crew to choose between nine warm bunks at Relay Nine or two left on the grade; Rhea talked Miko off the slate, then Rell fled north with the source clip while Coffey's rig began losing power on the grade and Fenn finally put pencil to paper."
       ],
       "summary": "",
       "isClosed": false,
@@ -740,23 +741,19 @@
   ],
   "chapter": {
     "arc": 11,
-    "number": 65,
-    "title": "The Chalk Slate",
+    "number": 66,
+    "title": "The Junction",
     "beats": [
-      "The sump standoff ends without the name — Silt still won't say it — and Coffey, done bargaining with one stubborn woman, has his tally men bring the whole sump up to the storeroom, where he lays his rosters and a chalk slate on the table: nine warm bunks at Relay Nine by dark, the rest to the derelict queue, Rell marched up among them and still uncounted.",
-      "Coffey reads the deep-cold forecast aloud and works the room — the bunks are warm, fed by the clock, a name on a board nobody can sell — and Brill's coldest, hungriest crew begin drifting toward the chalk.",
-      "Miko, burned hand won't close and ribs screaming, picks up the chalk and hovers over an empty bunk line — three meals and off this rock before winter — nearly signing just to feel something, until Rhea knocks her knuckles off the slate.",
-      "Coffey turns to Silt and names his price: give up the feed-thief as cargo and he logs the node staffed instead of derelict, sparing the crew the grade — hold your tongue and the two without bunks freeze out on it; Silt, nine years from the sister she only just found, won't spend her.",
-      "Brill cracks — watching her own people reach for the cages, she breaks the rule she built her whole invisible life on and moves to trade the skimmed storeroom, ten full notches, to keep Culvert Nine off every book, and Saul plants himself between her and the stock.",
-      "Cornered, all three doors closing at once — named, traded, or scattered — Rell refuses the count one last time and bolts from the storeroom up the line toward the dead junction where her current keeps the switches warm, and behind her the far junction that lights Coffey's own rig begins to cool."
+      "Rell reaches the dead relay junction box and finds the current won't hold unless a body grounds the source clip, so she presses her bare palm to the live bus to keep Coffey's rig from freezing on the grade, knowing the burn will trace her to the line.",
+      "Coffey orders his tally men to fill the last two slate marks with Rhea and Rell and call the transport cages, but the Culvert Nine crew stands between the cages and the storeroom door while Miko refuses to sign her name even as the marshal's air brakes hiss on the apron.",
+      "Silt steps forward with the canvas bag, speaks their name—Sela Kade—before Fenn and two witnesses, and claims the feed as their own accountable gift so the dead reader logs a person instead of a leak.",
+      "Silt names Rell as living crew, Culvert Nine's wire-hand, before Coffey can write her down as derelict, and Fenn's pencil moves to write her on the slate.",
+      "Brill uncrosses her arms, walks to the table, and lets Coffey write the whole node down—stockpile, ten notches, every mouth—because a named crew cannot be erased and her invisibility would now get them killed.",
+      "At the dead junction, Coffey's rig stalls as the points ice over and the heat plant dies with people aboard; Rell holds the source clip to the bus with her bare hand despite the burn, and the junction light flares in her grip.",
+      "Coffey closes his binder and logs Culvert Nine kept and staffed, Sela Kade and Rell entered as living crew, then pulls out onto the grade as his headlight swings onto the now-legible station and the node exists on its own terms."
     ],
     "events": [
-      "Coffey ends the sump standoff without a name, moves the entire confrontation to the storeroom, and sets up a chalk slate offering nine warm bunks at Relay Nine by dark — the rest to the derelict queue — with Rell standing uncounted among them.",
-      "Coffey reads the deep-cold forecast and nine crew sign for the warm bunks at Relay Nine, filling the left side of the slate; five more of Brill's hungriest crew drift toward the two remaining marks on the right without speaking; Brill stays silent in the doorway, arms folded, not stopping them; Coffey waits with chalk in hand.",
-      "Miko picked up Coffey's chalk and started signing herself onto an empty bunk line, and Rhea knocked her knuckles off the slate and argued her off it before the mark became a name.",
-      "Coffey offered Silt a staffed node and a name on his board in exchange for giving up the second pair of hands in the sump grease; Silt named the current instead of the woman, refused, and the far junction's power began to fail.",
-      "Brill offered Coffey the entire ten-notch stockpile in trade for erasing Culvert Nine from every book, Saul blocked the storeroom, and Coffey refused — the station has been legible since dawn, and an unwritten consignor is a file on himself — leaving the two empty marks on the right of the slate to be filled.",
-      "Rell bolts from the storeroom and runs north up the line toward the dead junction, the tally men chase but lose her in the dark, and the far junction's current fails — dimming Coffey's rig lights and freezing its points — while Fenn finally writes in their log."
+      "Rell reaches the dead relay junction box and grounds the source clip with her bare palm to keep Coffey's rig powered, burning her hand and lighting the junction's status green as an unknown headlight swings onto the grade."
     ]
   }
 }
