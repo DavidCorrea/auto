@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "in the sump room, meter clipped to source clip confirming whole feed, realizing Rell is the priority filer"
+      "status": "pinned by tally beam at board, meter pegged red on source clip, Coffey's men descending"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "in the sump room, injured ribs and burned hand, present for the reveal"
+      "status": "ribs screaming, burned hand on SUMP DRAIN breaker, grinning through pain"
     },
     {
       "name": "the man in the pod",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "in the sump room, exposed as the wire-hand, refusing to be counted, with Coffey's men descending"
+      "status": "cornered in sump room, far junction held green by improvised bridge, reader and jaw segments dead to absorb surge"
     }
   ],
   "threads": [
@@ -752,7 +752,8 @@
     "events": [
       "Rhea and Miko descend into the flooded pump hall following a trail of fresh sealed-tube grease and a phantom current draw, discovering an unmarked bulkhead door standing open with warm, grid-quality air spilling out, and Miko slips inside ahead of her.",
       "Rhea and Miko enter a dry sump room powered by stolen grid-quality current; Miko grabs a live busbar and gets held by current, Rhea pulls her free and reads the draw — two hundred milliamps clean sine, thin enough to read as \"unaccounted\" on desk meters — then a voice from the dark says \"You're standing in my water\" and the only light dies.",
-      "Rell reveals herself as the wire-hand who filed the compressor priority and keeps the reader, jaw, and far junction alive on stolen current; Rhea verifies the entire feed runs through this room, and Coffey's men descend the catwalk."
+      "Rell reveals herself as the wire-hand who filed the compressor priority and keeps the reader, jaw, and far junction alive on stolen current; Rhea verifies the entire feed runs through this room, and Coffey's men descend the catwalk.",
+      "Miko throws the sump drain breaker, waking a dead pump that surges the stolen feed; Rell frantically bridges the reader and jaw segments to protect the far junction, and Coffey's tally hand pins Rhea at the board with a beam and declares the feed located."
     ]
   }
 }
