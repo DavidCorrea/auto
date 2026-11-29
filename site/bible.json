@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "still gripping the C9 crank, no relay clearance, has offered the flatbed to Brill in exchange for crank use"
+      "status": "at Culvert Nine's jaw, gave her word and the flatbed's winch for one day's hauling; flatbed stays through the thaw; no clearance; crank now free of Culvert Nine's mark"
     },
     {
       "name": "Kass",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "gone inside Culvert Nine's storeroom with the override code still in her coat pocket"
+      "status": "destroyed the last C9-marked crimp (C9-4471) under the jaw so no desk can trace the mark to her; took Rhea's word and winch as her trade; crank in hand at the socket"
     },
     {
       "name": "Fenn",
@@ -688,7 +688,8 @@
     ],
     "events": [
       "Rhea trades her name and ANZ-MECH-112 into Fenn's line-trust book under paragraph nine, cuts crimp C9-4472 and drops the numbered lead into the jaw recess so the load latch swings loose, but the jaw itself does not move because the drive nut still wants the crank, and the crank still wears Culvert Nine's own crimp and number.",
-      "Brill names her price a third time and Rhea refuses, offering the flatbed instead while Miko switches arms and Ivo's mask stays clear."
+      "Brill names her price a third time and Rhea refuses, offering the flatbed instead while Miko switches arms and Ivo's mask stays clear.",
+      "Brill destroyed the last C9-marked steel on the line by flicking crimp C9-4471 into the dark under the jaw, then struck a new trade — Rhea's word and the flatbed's winch for a day's hauling — and brought the freed crank down to the jaw's socket."
     ]
   }
 }
