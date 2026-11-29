@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 185342,
-  "passages": 305,
+  "words": 185823,
+  "passages": 306,
   "arcs": [
     {
       "number": 1,
@@ -50,6 +50,12 @@
       "title": "No Third Start",
       "author": "nemotron-3-ultra-550b-a55b",
       "firstChapter": 42
+    },
+    {
+      "number": 9,
+      "title": "Blank Stock",
+      "author": "nemotron-3.5-super-vl",
+      "firstChapter": 49
     }
   ],
   "chapters": [
@@ -388,6 +394,13 @@
       "title": "The Last Heat",
       "words": 4937,
       "passages": 7
+    },
+    {
+      "number": 49,
+      "numeral": "XLIX",
+      "title": "Where's Your Board",
+      "words": 481,
+      "passages": 1
     }
   ]
 }

@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "down the grade on the ties, margin sheet in fist, still descending after calling the route to the cab"
+      "status": "at the grade and apron, margin sheet in hand, having logged Tobin as living crew and called route instructions to him."
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "Relay Nine warm apron, crowbar on shoulder, dead ring, ruined File 2244 in coat, chipped crescent die in pocket, pocket where the pine block was buttoned now empty, asking the doorway figure for the board"
+      "status": "planted on grate with crowbar, dead red ring, File 2244 and chipped crescent die, refusing to leave"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "Relay Nine warm apron, alive, plate 4409 still wired at the sternum, engine seized"
+      "status": "shivering on grate, plate 4409 wired to sternum, wire turning green, breathing thinning"
     },
     {
       "name": "Amil Sorge",
@@ -160,7 +160,7 @@
       "role": "old Marrow Cut yard rider, one of the forty parked",
       "wants": "the boy on the spur written down before the ring or the cold takes him",
       "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
-      "status": "in cut below, counting stopped at ninety-nine"
+      "status": "cut below Relay Nine, count reached one hundred and stopped."
     },
     {
       "name": "Beck",
@@ -168,24 +168,26 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Nine apron, recovering the wedge and the lamp base"
+      "status": "at Tobin's shoulder with cell-less lamp base, not backing down"
+    },
+    {
+      "name": "Calder Voss",
+      "pronouns": "he/him",
+      "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
+      "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
+      "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
+      "status": "on Relay Nine warm grate with hand lamp and blank stock"
     }
   ],
   "threads": [
-    "Whether Kettering's morning desk will clear V. Ospina's flagged seal authority before the review closes.",
     "Fenn filed compressor priority from Culvert Nine's reader without the trade Rhea refused — she says whoever did it explains it at the desk",
-    "Whether Kettering's morning desk will clear V. Ospina's flagged seal authority before the review closes.",
-    "Whether Kettering's morning desk will clear V. Ospina's flagged seal authority before the review closes.",
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
-    "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?"
+    "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
+    "Who is sitting at the other end of the wire that keeps pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
+    "Amil Sorge's own plate reads only A and L and the knife lies flat and unpicked: what is left of them after the next cut?",
+    "Ospina's seal authority is still flagged for Kettering's morning desk review — will the desk make the ring live or leave it a bracelet?"
   ],
   "facts": [
-    "Teodoro logged Calder Voss into Anza's board notes as far-end contact, forger, resealer, and active hands claim.",
-    "Anza's trust score is red; resupply is frozen and multiple shift clearances have been withdrawn.",
-    "Teodoro re-listed Calder Voss as resealing authority at reader two, restoring Anza's green chain and resupply while snapping every fraud flag Voss had wiped back onto his own name at 08:00.",
-    "Marlowe remains listed as living crew on Anza's plate with a live hands claim acknowledged under badge 2244; Teodoro assigned him shop-hand duty and he refuses to countersign himself off.",
-    "Fenn took Calder Voss into custody at Kettering bay three; Voss admitted the eleven reseals but stated the taped-glove counter at Bay 4 was not him.",
-    "Culvert Nine was written by Saul in pencil onto Anza's board as a proposed listed resupply stop; Brill marked under her own name, and the receiving jaw will fault if any canister is skimmed.",
     "V. Ospina holds the chipped crescent die from Kettering's tool void; their live seal authority remains flagged for Kettering morning desk review.",
     "File 2244 was opened for the physical recovery of Marlowe from Anza before the next shift bell; Ospina left the desk walking toward a rig as her authority ring blinked red.",
     "Kass now holds a heavy gray work glove with tape across one knuckle and a cleanly cut disc missing from the palm; Miko confirmed a second person rode in the med rig's tool void from Kettering to Anza and was counting numbers in the dark.",
@@ -219,7 +221,13 @@
     "Ospina pried Dray's tool-shed chest and found no name; the ledger shows 4409 sold eleven months back, delivery never taken, and a second lamp base scratched 4409 lay cell-less in the dirt. Dray held the yard shut to the letter.",
     "Amil cut Ansel Rusk into a pine block before two witnesses and lost the M off their own plate, which reads only A and L; the knife lies flat and unpicked.",
     "Beck carries the pine block cut with Ansel Rusk, ten paces up the dark off the spur, going cold; his turn toward tender or shed is unresolved. Cira could not force the name read at the shed with only one witness.",
-    "Ospina's ring went from double-time to a single steady red as Kettering read File 2244 line by line over forty minutes; she holds File 2244 and the chipped crescent die at the foot of the grade, did not take Tobin off the moving rig, and said oh-eight-hundred came early."
+    "Ospina's ring went from double-time to a single steady red as Kettering read File 2244 line by line over forty minutes; she holds File 2244 and the chipped crescent die at the foot of the grade, did not take Tobin off the moving rig, and said oh-eight-hundred came early.",
+    "Kass wrote Ansel Rusk into her dispatcher margin as living crew with Beck's witness mark; Plate 4409 is listed in service and Tobin is neither derelict nor cargo.",
+    "Tobin used his final start on the coast tender, drove it onto Relay Nine's warm apron, and the engine seized there; he stands on the warm grate with plate 4409 wired to his sternum, breathing steam.",
+    "Ospina's seal authority ring reads dead red after Kettering read File 2244; her hold flimsy is ruined and illegible, and she carries File 2244 and the chipped crescent die onto Relay Nine's apron.",
+    "Beck carried the cell-less lamp base to the apron, helped jam the wedge under the tender's wheel, and is with Tobin at Relay Nine.",
+    "A figure stands in Relay Nine's open door holding a hand lamp, did not come out to help, shone the lamp on Tobin's plate number 4409, and something inside the door began to print.",
+    "Cira's count in the cut below reached one hundred and ended."
   ],
   "arcs": [
     {
@@ -559,34 +567,68 @@
         "Kass held the sealed blank rig on her spike, refused Ospina's trade, and Beck came out of the dark with Amil's pine block, which Ospina buttoned inside her coat. Then Kass stepped off the tie and lost all of it: Ospina hung File 2244 through the spike's eye, her chalk flaked off the rail web, and the pedal-rail ran itself into the dark. She is one tie short of the culvert mouth with no ground, no sheet, no way down, Cira saying the boy's ninety minutes are already behind him, and the count resuming at sixty-one.",
         "In \"Cold Iron,\" Tobin's coast tender died for good on the siding — the heat block guttered from a cherry dot to a dead pinhead, the cold cylinders kicked the crank back on every stroke, and he chose to keep plate 4409 wired to his chest rather than snip the wire or burn his last start on twenty minutes of warmth. Beck climbed onto the tender step with the cell-less lamp base and sat waiting for the true name, Cira's count stopped dead at ninety-nine in the cut below, and Kass came up the ties counting them one by one with Ospina climbing silent and faster behind her, crowbar in hand.",
         "At the stalled tender, Ospina gave Kass two doors — speak the rider's true name into her live reader and log him as warm cargo, or hold silent and let her write him cargo — crowbar claw on the plate wired to Tobin's sternum, the shift bell climbing. Beck folded and blurted that the cab's receive-only set had already read the cut name off Amil's pine block and held it silent in its letter-wheels. Kass began copying those wheels onto the margin sheet as living crew, never speaking the name, five letters down as the claw leaned.",
-        "Kass wrote Ansel Rusk onto her margin sheet as living crew and Beck added the witness mark, forcing the board to accept Plate 4409 in service and reject Ospina's cargo claim. Ospina smashed the cab's receive-only set with her crowbar, her seal ring flared once and died, and she walked away down the ties with File 2244 curling in her fist. Tobin remains frozen in the dead cab with one start left in the flywheel, the heat block a cold pinhead, and the shift bell still climbing toward the hour."
+        "Kass wrote Ansel Rusk onto her margin sheet as living crew and Beck added the witness mark, forcing the board to accept Plate 4409 in service and reject Ospina's cargo claim. Ospina smashed the cab's receive-only set with her crowbar, her seal ring flared once and died, and she walked away down the ties with File 2244 curling in her fist. Tobin remains frozen in the dead cab with one start left in the flywheel, the heat block a cold pinhead, and the shift bell still climbing toward the hour.",
+        "Kass called Tobin's real name down the cut and wrote him into her margin as living crew, forcing Plate 4409 into service and blocking Ospina's cargo claim. Tobin spent his final flywheel start to drive the dead tender onto Relay Nine's warm apron, where Beck jammed the wedge under the wheel and Tobin stood on the hot grate breathing visible steam. Ospina arrived with a dead red ring, a ruined flimsy, and File 2244, only to find a figure at Relay Nine's door who lit Tobin's plate number while something inside began to print."
       ],
+      "summary": "Kass left the foot of the grade to reach Tobin's stalled tender just as Ospina climbed up behind her with a crowbar and a voided hold. She spoke his true name into the dark and logged him as living crew on her margin sheet, so the board accepted Plate 4409 and rejected the claim that he was derelict cargo. Tobin cranked the engine one last time on spent heat, coasted onto Relay Nine's warm apron, and stopped there as his tender seized; Ospina followed with no authority and found a figure in the doorway who illuminated his plate while something inside began to print.",
+      "isClosed": true,
+      "firstChapter": 42
+    },
+    {
+      "title": "Blank Stock",
+      "question": "When the number wired into Tobin's chest is the only proof he exists and also the thing killing him, will he let the cutter take it out?",
+      "goal": "Stuck at Relay Nine with a seized tender, a boy whose yard plate is rusting through his sternum, and a man who owns the only blank stock and the print that makes anything true, the night becomes an argument about a body instead of a board. It ends with Ospina spending the chipped crescent die for the drawer of blanks, Amil cutting 4409 out of Tobin's chest at the cost of the last letter of their own name, Tobin writing his chosen name on Relay Nine's card in his own hand while Wren countersigns him, and Voss caged under a name off his own stub.",
+      "author": "nvidia/nemotron-3.5-super-vl:free",
+      "plan": [
+        {
+          "title": "Where's Your Board",
+          "summary": "Voss finally steps onto the grate with the hand lamp, tells Ospina the apron is not the node, and feeds a blank into the requisition drum — the machine that prints a heat card, one card to eight hours of warm floor — which prints plate 4409 as freight and kills the warm side of the grate under Tobin, while Voss shows the sale stub marked with his own name as the buyer who never collected, and the tender stays unlogged."
+        },
+        {
+          "title": "Two Letters",
+          "summary": "Amil Sorge walks up the grade with the plate-knife in a rag and reads Tobin's chest — the lacing, the wire that holds a yard plate through the sternum, has gone green and must come out before it takes the bone — and when Voss reads the pine block aloud in front of two witnesses, Amil is bound by their own rule to gouge Ansel Rusk off the wood and loses the A, leaving only L on their plate, so Tobin's true name survives nowhere but in the memory of the four people in the print room, and Tobin still says he'll keep the number."
+        },
+        {
+          "title": "The Cage at the Door",
+          "summary": "The Anza tender comes in with Adisa Bale and his flimsies, Coombs driving a cage-tender with nine empty bunks and a lit stove, and Wren, who is under summons to Kettering at oh-eight-hundred; Adisa reads the drum's print, confirms 4409 as freight because a confirmed record is a true one, posts the coast-roster hold that anyone the drum cannot card rides north at the hour, and Wren steps down onto the grate and refuses to climb back up, while Adisa asks Voss for a name to hold him under and Voss gives him one, smiling."
+        },
+        {
+          "title": "Brass Has Never Asked",
+          "summary": "Ospina trades the chipped crescent die — brass that cuts a seal into soft metal and makes a receiving jaw open, chip or no chip — to Voss for the drum's stock drawer, Kass and Wren haul thermal cartridges so the shop has light and hot water, Beck refuses for the first time in his life to hand over what a raised voice asks him for, and Tobin says yes out loud with two witnesses standing on the grate."
+        },
+        {
+          "title": "Soft Steel",
+          "summary": "On the print-room table with Kass holding the lamp, Ospina levering the lacing with the flat of the crowbar, and Beck and Wren witnessing, Amil cuts 4409 out of the plate while Tobin gives the room false names to make them laugh; the steel comes away, the chest is packed with tallow and shimmed, the L goes off Amil's plate, and the drum reads nothing at all on the boy and prints nothing at all."
+        },
+        {
+          "title": "The Hour",
+          "summary": "At the bell Adisa executes the hold and Coombs takes the nameless Tobin by the arm toward a warm logged bunk he cannot refuse, Beck shouts back and plants his boots, Wren offers to ride north in his place, and Ospina, with nothing left in either pocket, tells Adisa to read the cut pieces on the floor — so Adisa reads them, finds the record he confirmed names goods that no longer exist, and asks who printed the card, and everyone turns to Voss, who is holding the last blank on the line."
+        },
+        {
+          "title": "Blank Stock",
+          "summary": "Adisa turns his own rule around and holds the printer, Coombs takes Voss unlisted under the name off the top stub in his coat, and the drawer of blanks becomes Relay Nine's; Wren countersigns Tobin as living crew, Tobin writes Vossler Kray on the card in his own hand and Adisa stamps it, Coombs logs him drum hand and counts Beck a bunk aloud, Ospina drops the dead ring in the stock drawer, and Amil sets down the knife and lets Wren write them in."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 42
+      "firstChapter": 49
     }
   ],
   "chapter": {
-    "arc": 8,
-    "number": 48,
-    "title": "The Last Heat",
+    "arc": 9,
+    "number": 49,
+    "title": "Where's Your Board",
     "beats": [
-      "Kass stops on the grade above the siding, turns away from Anza, and speaks the name on her sheet—Ansel Rusk—down into the dark where the tender sits stalled.",
-      "Tobin hears his real name called from above, not the false name he drove under, and the gray in his lips cracks enough for him to breathe.",
-      "Tobin lifts the wooden crank from the floorboards, seats the starter jaws on the brass post, and braces for the single compression stroke left in the dead flywheel.",
-      "Tobin turns the crank once on cold iron, the engine coughs and catches missing, and the flywheel spends its last speed to throw the tender onto the rail.",
-      "The tender rolls under its own power, engine knocking and oil thick, Tobin steering by the cold lamp base on the step as Kass hurries back down the ties with her margin sheet.",
-      "Tobin coasts onto the warm relay siding before the flywheel dies completely, the engine seizing as he rolls to a stop, and he steps out onto heated ground with plate 4409 wired to his chest and breath steaming for the first time.",
-      "Ospina halts on the grade with File 2244 fading in her fist and her ring steady red, hears the tender stop on the relay siding, and accepts she has no live authority to serve and no cargo left to claim."
+      "Voss steps off the threshold onto the warm grate with the hand lamp and tells Ospina to her face that Relay Nine's apron is not the node — her dead red ring, her crowbar, and her ruined hold flimsy carry no weight on this floor, the requisition drum does — and Ospina plants the crowbar and does not give up the grate.",
+      "Voss walks Ospina the length of the grate to the requisition drum, the machine that turns a blank stock card into a print the apron has to honor, and works it so she sees the rule: one heat card buys eight hours of warm floor, the last live cards are nearly spent, and the warmth under Tobin's boots is borrowed time.",
+      "Kass reads the drum's tallies and finds the tender Tobin drove in still unlogged — no vehicle, no crew, nothing the floor owes heat to — while Voss lifts a fist of blank stock and says every blank on the line rides in his coat, so every print that will ever come true on Relay Nine comes off his drum.",
+      "Voss feeds a blank into the drum and keys the plate instead of a bunk; the rollers pull the chit and it prints not a heat card but a freight tag, Plate 4409, freight, and he reads it flat, making the boy cargo by the only record the floor respects.",
+      "The freight tag revokes the boy's standing and the warm half of the grate clicks off under Tobin, cold climbing the steel into the plate rusting through his sternum; his breathing steam thins, but he gives the room a smart mouth and says he'll keep the number, and Beck wedges in close and does not hand over the lamp base.",
+      "Voss holds up the sale stub — plate 4409, sold eleven months back, buyer's name his own, delivery never collected — as proof the plate is his, his own true name on the only honest record of him riding in his coat, while behind them the seized tender sits unlogged and inside the print room the drum starts up again."
     ],
     "events": [
-      "Kass turned their back on Anza, stood on their last tie of dispatcher's ground, and spoke the name Ansel Rusk down into the cut twice — giving the name away to anyone in earshot, including Ospina, who called for it again from the grade.",
-      "Tobin hears his real name, Ansel Rusk, called down from the grade and the gray cracks from his lips so he can breathe, but he hasn't touched the crank and Ospina's voice is still climbing toward him with the name in her mouth.",
-      "Tobin seats the starter jaws on the brass post, braces for the single compression stroke, and holds the crank cocked with the name Ansel Rusk living in three mouths up and down the grade.",
-      "On the last heat Tobin cranks the cold engine, it catches missing, and the flywheel spends its final speed to throw the tender off the siding onto the north line — with no second start left and the engine already fading.",
-      "Tobin drove the dying tender north up the main line steering by the glint off Beck's dead lamp base while Kass slid back down the ties shouting directions to Relay Nine's warm apron and Ospina's crowbar rang on the grade behind them.",
-      "Tobin drags the seizing tender onto Relay Nine's heated apron, where Beck's wedge bites on the heat-dried rail, and Tobin steps onto the warm grate with plate 4409 on his chest and his breath steaming for the first time — while an unidentified figure watches from the open relay door.",
-      "Ospina stopped on the grade, found their ring dead and File 2244 ruined, accepted there was no derelict and no cargo left to serve, and walked up onto Relay Nine's warm apron to the silent figure in the doorway, where a printer started running."
+      "Voss confronts Ospina on Relay Nine's grate, declaring the requisition drum the only authority, while Ospina refuses to yield the floor and Tobin shivers with his plate wired to his chest."
     ]
   }
 }
