@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "print-room table at Relay Nine, empty-handed, crowbar on the floor, plate 4409 handed over"
+      "status": "at Relay Nine apron holding File 2244 and chipped crescent die, dead red seal authority ring"
     },
     {
       "name": "Pell",
@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "cage-tender parked across apron mouth, preparing to enforce hold at oh-eight-hundred"
+      "status": "cage-tender at apron mouth with nine bunks, counting five bodies, preparing to enforce hold at oh-eight-hundred"
     },
     {
       "name": "Adisa Bale",
@@ -120,7 +120,7 @@
       "role": "Kettering desk remand officer",
       "wants": "to confirm the lid-hand record and execute the coast-roster hold before the hour",
       "flaw": "treats a confirmed record as a true one",
-      "status": "Relay Nine apron, holding flimsies, 4409 confirmed as freight, coast-roster hold announced for the hour."
+      "status": "confirmed Plate 4409 as freight at oh-seven-forty, now writing Sorge and Tobin as unlisted ahead of coast-roster hold"
     },
     {
       "name": "Orlin Dray",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "Relay Nine cold grate, plate off, taped chest, unlisted and refusing, offered a bunk in Coombs's cage"
+      "status": "unlisted, barefoot on warm grate, tallow pack in chest has one hour before cold failure; Beck and Wren flank him"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "on the drum's deck, hand on the glass, blank plate, under the hold"
+      "status": "written unlisted by Bale beside Tobin on Relay Nine apron; plate reads A and L"
     },
     {
       "name": "Halla Sim",
@@ -613,7 +613,8 @@
         "Voss came onto the grate, declared the apron his board, and printed plate 4409 as freight in bond, which killed the warm half of the floor under Tobin's bare feet; Beck refused to hand over the lamp base. Then the requisition drum ran two cards with nobody at the keys — crew in service, and eight hours of heat — and Ospina produced the chipped crescent die while a figure with a hand lamp stayed in the print room doorway. Voss asked who was in there, and Ospina told him to name his price before the third card printed.",
         "Amil read the green yard-lacing in Tobin's sternum and said it had to come out tonight, then was bound by their own rule to cut 'Ansel Rusk' off the pine block when Voss read it before two witnesses — losing the A, leaving only L, so the true name now lives in six heads and nothing printed. While all watched the chest, someone robbed the whole blank-stock drawer from the drum's blind side and crimped Voss's coat seam with a crescent. The drum ran a third card itself: a warm bunk at Relay Nine, name blank. A stove-lit tender climbs the grade; Voss wants the plate, Tobin keeps the number.",
         "Adisa Bale came up the grade with a folder of flimsies, read the drum's loop, and confirmed Plate 4409 as freight because a confirmed record is a true one, then posted the coast-roster hold: anyone the drum can't card rides north in Coombs's cage at oh-eight-hundred. Wren stepped off the tender ladder onto the grate and refused the bunk, and Beck planted his boots beside Tobin for the second time in his life. When Bale demanded one name he could write, Voss sold him \"Ansel Rusk\" out of his own coat, Bale wrote it and asked the apron if anybody answered to it, and nobody did.",
-        "Voss traded the chipped crescent die for the requisition drum's keys, leaving Ospina empty-handed and sealing Culvert Nine's jaw shut on Miko's canisters; a warm thermal cartridge appeared outside the print-room door from an unknown listener; Amil cut plate 4409 from Tobin's sternum, packed the hole with tallow and steel, and Voss pocketed the plate and his closed-sale stub as the drum spat out a nameless card."
+        "Voss traded the chipped crescent die for the requisition drum's keys, leaving Ospina empty-handed and sealing Culvert Nine's jaw shut on Miko's canisters; a warm thermal cartridge appeared outside the print-room door from an unknown listener; Amil cut plate 4409 from Tobin's sternum, packed the hole with tallow and steel, and Voss pocketed the plate and his closed-sale stub as the drum spat out a nameless card.",
+        "Amil cut the green lacing and plate 4409 out of Tobin's sternum, packed the hole with tallow and a shim, and spent their last letter off their own chest, so the boy's name lives in four heads and nowhere a machine will take it. Voss pocketed the plate and his closed-sale stub; the drum reads nothing on Tobin, and its stock drawer turns out swept, a crescent pressed in the runner. Coombs's cage waits with nine bunks and a lit stove, and the hold goes live at the hour with Tobin and Beck unlisted."
       ],
       "summary": "",
       "isClosed": false,
@@ -622,23 +623,19 @@
   ],
   "chapter": {
     "arc": 9,
-    "number": 53,
-    "title": "Soft Steel",
+    "number": 54,
+    "title": "The Hour",
     "beats": [
-      "Kass swings the shop lamp over the print-room table while Ospina seats the flat of the crowbar under the green yard-lacing laced through Tobin's sternum; Beck and Wren step in as the two witnesses, and Tobin starts throwing out false names to make them laugh.",
-      "Amil works the wire loose in one wet pull, packs the hole with gritty shop tallow and a steel shim, and presses it flat while Tobin names another man entirely, grinning through the steam rising off his shoulders.",
-      "Ospina lifts plate 4409 free—steel with a hole in it, green at the edges—and Tobin calls out a third name, loud enough for the room, so Amil's rule binds: any name spoken aloud before two witnesses gets cut, and every cut takes another letter from Amil's own plate.",
-      "Amil cuts the last letter, the L, off their plate; it reads nothing now, Amil wraps the knife in the rag and sets it down, and Tobin stops laughing because the name survives only in the four heads at the table.",
-      "Kass slides Tobin through the requisition drum, but the machine reads nothing at all on the boy—no plate, no name, no crew—and the stock drawer kicks out no card and prints nothing at all; Voss's blank stock has nothing left to claim.",
-      "The cage-tender horn sounds from the apron: Bale's oh-eight-hundred hold is live, anyone uncarded rides north in Coombs's cage, and Tobin stands on the cold grate with an empty sternum and no record the board can see."
+      "Amil's palm goes on the glass and the reader head crosses, back, crosses; the paper mouth gives up nothing a roster will take, and Bale writes Sorge down unlisted beside the boy — Coombs counts five bodies against nine bunks, and Amil says flatly that the tallow in Tobin's chest has an hour in it before the cold stiffens it and the tape lifts.",
+      "The hour horn goes, Bale reads the hold off his own flimsy because he won't be softer than his own paper, Coombs takes Tobin by the arm, and Tobin goes without a fight — three steps off the grate toward the stove on bare feet, because no one has ever had to drag him toward a warm floor.",
+      "Beck shouts, the first time in his life, loud enough to carry to the cage, and plants his boots on the lip of the grate with both hands open and empty; Coombs raises his voice the way he always has, and Beck gives him nothing — not the pine block, not the boy, not a step backward.",
+      "Wren offers to ride north in Tobin's place, carded and already summoned so it costs her only the seat, and Coombs refuses her: one bunk, one body he can log, and he doesn't swap a name he can't write — so she stays and takes the boy's other side instead.",
+      "Ospina, with nothing left in either pocket — die traded, ring dead red, plate in Voss's coat — tells Bale to get off his paper and read the pieces on the floor: the curled strip of L on Tobin's taped chest, the 61 KG ribbon, four feet of clean card, and the swept runner with the crescent pressed in the wood.",
+      "Bale kneels and reads them in the shop lamp, and the record he confirmed at oh-seven-forty — Plate 4409, freight in bond, delivery taken — names goods standing nowhere on this apron, only a rusted rectangle of yard steel in a forger's coat; he tells Voss to produce the freight or admit the record he signed is a lie about a person.",
+      "Voss lays the plate and the closed-sale stub on the drum deck and says the machine printed it, not him; Bale asks the apron who printed the card, and every head turns to the pocket with the last blank in it — while the hand lamp in the doorway comes down, the figure behind it steps in out of the cold, and the print-room door swings shut with Coombs's stove on the wrong side of it."
     ],
     "events": [
-      "Kass positions the lamp, Ospina seats the crowbar under Tobin's yard-lacing, Beck and Wren step in as witnesses, and Tobin throws out a string of false names until Ospina begins to lever and he chokes it off.",
-      "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there.",
-      "Ospina cut the old lacing and lifted plate 4409 off Tobin's chest and handed it to Voss, who pocketed it as delivery taken on his closed sale; then Tobin shouted his own chosen name, \"Vossler Kray,\" in front of Beck and Wren, binding Amil to a second cut with only one letter left on their plate.",
-      "Amil cuts the last letter L off their own plate, wraps the knife, sets it down, and Tobin's laugh dies as the name survives only in four heads.",
-      "Kass ran Tobin through the requisition drum by weight, palm, blank plate and pencil margin, and the machine read nothing and printed no card while the robbed stock drawer came out empty and Voss kept the last blank in his coat.",
-      "Coombs's horn sounds the live hold, Bale cards everyone he can at the drum while Tobin, Beck, Amil and Voss come up uncarded, and Coombs makes Tobin his offer of a warm logged bunk — then Bale calls Amil to the glass and the drum begins to read the hand of a person with no name left."
+      "Amil fails a roster reader check while Bale writes them and Tobin down as unlisted, Coombs counts five bodies against nine bunks, and Amil warns that Tobin's chest wound has only an hour before the tallow fails."
     ]
   }
 }
