@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "in his cab on Relay Twelve's apron, slate reading the ticking rig green as resupply inbound (0829), unafraid, reaching to wave it in."
+      "status": "on Relay Twelve's apron, waving in the unmanned rig, slate still showing green resupply, beginning to doubt"
     },
     {
       "name": "Marshal Coffey",
@@ -248,7 +248,7 @@
       "role": "Relay Twelve's tender and board-keeper",
       "wants": "keep her node fed and off the printed network the way she always has, by never answering the line",
       "flaw": "treats silence as safety, so her standing order not to answer is the very thing that marks Relay Twelve as an open slot and keeps the rig coming",
-      "status": "at the board inside dark Relay Twelve, hands kept off the receiver and the requisition reader, refusing to answer the channel."
+      "status": "at the board inside Relay Twelve, hands off receiver and reader, maintaining silence"
     },
     {
       "name": "Simona \"Sim\" Ardagh",
@@ -890,7 +890,8 @@
     ],
     "events": [
       "Teague backs his empty hauler onto Relay Twelve's dark apron at oh-eight-hundred, gets no crew box light and no answer on the channel, and hears something ticking up the ore spur behind him.",
-      "Ondine refuses to key the receiver and holds Sim back from answering the clean question, while Teague reads his slate turn the dark approaching rig green as scheduled resupply and stays calm, hand on the door to wave it in."
+      "Ondine refuses to key the receiver and holds Sim back from answering the clean question, while Teague reads his slate turn the dark approaching rig green as scheduled resupply and stays calm, hand on the door to wave it in.",
+      "Teague steps out to wave in the approaching rig, calling to the empty node and the unseen driver, but the rig has no headlamp, no crew box light, no visible driver, and its sealed cooler ticks faster as it rolls straight onto the apron while Relay Twelve stays dark and silent."
     ]
   }
 }
