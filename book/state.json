@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "inside stalled cooler with four warm bodies, slate burned to ash, marshal Coffey now inside demanding a count"
+      "status": "holding cup of ash (chalk slate), four warm bodies logged, roster uncleared"
     },
     {
       "name": "Adisa Bale",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "still caged at the cooler, gray-shirted and coatless, flagged on Coffey's roster as an unprovable discrepancy, his only record reduced to ash"
+      "status": "in the cage, gray shirt, no coat, calm, record burned"
     },
     {
       "name": "Silt",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "logged Culvert Nine kept and pulled his rig north up the ore stub."
+      "status": "at rear door with stylus over red thermal slip, cold-sweep rig idling behind him"
     },
     {
       "name": "Rell",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "fire-striker lowered, standing by sealed door watching the exterior threat"
+      "status": "standing between Coffey and cage door, fire-striker in pocket, logged oh-five-forty"
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "breathing and shivering, alive against Coombs's chest"
+      "status": "breathing warm on lower bunk under Ferry's coat"
     },
     {
       "name": "Ferry",
@@ -240,7 +240,7 @@
       "role": "old man in the cooler",
       "wants": "a bunk and to be left alone about the name he gave",
       "flaw": "gives a false name to anyone with a slate, then can't remember which false one he used",
-      "status": "breathing steady on upper bunk"
+      "status": "steady on upper bunk"
     }
   ],
   "threads": [
@@ -828,7 +828,8 @@
     ],
     "events": [
       "Marshal Coffey arrives at the stalled cooler and Coombs reveals his count slate has been burned to ash.",
-      "Coffey rebuilds the count from the roster beacon's slip—four provable warm bodies, but Voss logs red as a discrepancy with no record behind him, the coat that could have proven him now ash in Coombs's fist, and Coffey's stylus stalls over the blank."
+      "Coffey rebuilds the count from the roster beacon's slip—four provable warm bodies, but Voss logs red as a discrepancy with no record behind him, the coat that could have proven him now ash in Coombs's fist, and Coffey's stylus stalls over the blank.",
+      "Coffey states the consolidation rule — an unprovable body can't ride a clean roster, and a roster with a red discrepancy can't be cleared — orders Voss into the cage as the discrepancy, and declares there is no record to resolve it; Neve puts herself between Coffey and the cage, arguing four provable names make a clean roster; Voss agrees he's a blank that stops the line, steps into the cage, and challenges the rule's purpose when it would freeze a breathing boy."
     ]
   }
 }
