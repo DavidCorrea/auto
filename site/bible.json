@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "(off-page) ten good canisters locked in Culvert Nine's jaw till spring with the die gone"
+      "status": "at the clamp, confirms Ospina's ring is dead at Relay Nine"
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "Culvert Nine storeroom door, having ordered the manual release hauled"
+      "status": "at the jaw board, tried the crank and failed, Joss Hallen still cold in the shed"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine apron, hand flat on the nails of his hold flimsy, refusing all trades"
+      "status": "hand still on the hold flimsy's nails, claim stands, queue holds"
     },
     {
       "name": "Saul",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "Culvert Nine shed, ordered to the jaw's manual release"
+      "status": "at the jaw's emergency drive nut, crank handle snapped back, rejection flimsy in hand"
     },
     {
       "name": "Wren",
@@ -681,7 +681,8 @@
     ],
     "events": [
       "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it.",
-      "Odessa Brill came out and refused to release a canister without a trade, showed Fenn her stripped storeroom and Joss Hallen going cold on a bunk with plate 4217, then rejected his oh-eight-hundred priority number as a promise with no hands and ordered Saul to haul the jaw's manual release, while Fenn put his hand flat on the nails of his hold."
+      "Odessa Brill came out and refused to release a canister without a trade, showed Fenn her stripped storeroom and Joss Hallen going cold on a bunk with plate 4217, then rejected his oh-eight-hundred priority number as a promise with no hands and ordered Saul to haul the jaw's manual release, while Fenn put his hand flat on the nails of his hold.",
+      "Saul hauled the jaw's manual release crank and turned it, but the dead reader woke and printed a rejection — the clamp override requires a matched seal authority, which Culvert Nine does not have, so the ten good canisters remain locked in the rig."
     ]
   }
 }
