@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on dispatcher's ground at siding, margin sheet in hand, pencil ready, Ospina approaching"
+      "status": "on dispatcher's ground at the siding, pencil ready on fresh margin line, witness line blank"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "climbing ties toward siding, crowbar in hand, ring dead red, pine block with true name buttoned in coat"
+      "status": "on the siding at Tobin's tender, seal ring dead red but File 2244 reader live, crowbar in hand, offering Tobin cargo entry"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "gray-lipped, wired in dead cab, plate 4409 at sternum, crank unused"
+      "status": "gray-lipped and wired in the dead cab, plate 4409 at sternum, offered cargo entry but has not spoken"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on tender step with cell-less lamp base (4409), knows sheet is blank/false, warns about Amil's knife rule"
+      "status": "on tender step with cell-less lamp base (4409), holding Amil's pine block with Ansel Rusk's name cut in it"
     }
   ],
   "threads": [
@@ -577,7 +577,8 @@
       "Ospina's voice goes up with the crowbar, and Beck, who folds the instant a voice rises, breaks — blurting that there's a name cut in the block and the receive-only set is already reading it into the cab — as Kass's pencil hits the sheet, one breath left to write Tobin down as crew before the loose name becomes cargo."
     ],
     "events": [
-      "Kass reaches the siding, reclaims dispatcher's ground by chalking the rail, finds Tobin dying in the cold cab with plate 4409 wired to his chest, and learns from Beck that her margin sheet's witness line is blank with only a false name entered — while Ospina climbs the ties behind her carrying the pine block with Tobin's true name."
+      "Kass reaches the siding, reclaims dispatcher's ground by chalking the rail, finds Tobin dying in the cold cab with plate 4409 wired to his chest, and learns from Beck that her margin sheet's witness line is blank with only a false name entered — while Ospina climbs the ties behind her carrying the pine block with Tobin's true name.",
+      "Ospina reaches Tobin's stalled tender on the siding, reads him the cargo clause from File 2244, and offers him a warm cage at Kettering if he speaks his true name into her live reader — otherwise he freezes as unclaimed derelict cargo."
     ]
   }
 }
