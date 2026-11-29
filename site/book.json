@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 171322,
-  "passages": 279,
+  "words": 171635,
+  "passages": 280,
   "arcs": [
     {
       "number": 1,
@@ -360,6 +360,13 @@
       "title": "Abandoned Ground",
       "words": 4302,
       "passages": 8
+    },
+    {
+      "number": 45,
+      "numeral": "XLV",
+      "title": "Cold Iron",
+      "words": 313,
+      "passages": 1
     }
   ]
 }
