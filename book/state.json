@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "rear cage door at Relay spur, hand on Neve's wrist, striker still cocked"
+      "status": "released Neve's wrist, holding Nix, refusing to let the coat burn"
     },
     {
       "name": "Adisa Bale",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "inside the opened cage over Voss, held by the wrist, unspent"
+      "status": "crouched at cage door, fire-striker cocked, waiting for Coombs to yield"
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "bottom bunk in the stalled cooler, shivering stopped, lips and nail beds gray, pulse fast and light, asking to be counted and warm"
+      "status": "dead, no pulse, cradled by Coombs on the bottom bunk"
     },
     {
       "name": "Ferry",
@@ -805,7 +805,8 @@
       ],
       "chapterSummaries": [
         "Coombs hauls his coast cooler north with five bodies — the caged forger \"Calder Voss,\" the boy Nix, the runner Neve, old Ferry, and a nameless sick woman — until the worn gray iron heat block browns out to a peach-pit dot and the rig dies in a drift, killing the cab light while the cage lamp clings to the last heat. He works the dead dispatch set, Voss refuses to burn the coat that is the sole record of every name he sold, and an unknown rig sits idling out in the white, offering no help.",
-        "Coombs pried open the dead dispatch set and found Spur Seven-Eleven struck from the winter schedule, no sweep coming and the roster beacon dark for lack of heat. As the cage lamp guttered and the nameless sick woman died under his own coat, Voss slid a single stub bearing her name and the word \"tonight\" through the bars, and Coombs burned that one page for ten seconds of light — then a crew box lamp came on in the rig idling outside."
+        "Coombs pried open the dead dispatch set and found Spur Seven-Eleven struck from the winter schedule, no sweep coming and the roster beacon dark for lack of heat. As the cage lamp guttered and the nameless sick woman died under his own coat, Voss slid a single stub bearing her name and the word \"tonight\" through the bars, and Coombs burned that one page for ten seconds of light — then a crew box lamp came on in the rig idling outside.",
+        "Coombs tried to signal the idling ghost rig outside with his cage lamp, but the autonomous hauler ran a dead schedule and never answered. Inside the stalled cooler, Ferry's coat and Coombs's eleven-year manifest burned for minutes of light and no real heat, while Nix's breathing turned to a rattle that trailed off; Neve picked the cage lock, cocked the fire-striker over Voss's stub-lined coat, and Coombs grabbed her wrist, refusing to let her burn a logged body to keep the rest alive."
       ],
       "summary": "",
       "isClosed": false,
@@ -814,25 +815,18 @@
   ],
   "chapter": {
     "arc": 12,
-    "number": 70,
-    "title": "What They Can Burn",
+    "number": 71,
+    "title": "The Record Goes Up",
     "beats": [
-      "Coombs works the rear glass, flashing the dying cage lamp and knocking the hull's three-tap aid code at the idling rig, but nothing answers and no shadow crosses its lit crew box; he recognizes it as an autonomous ore hauler — a ghost train that runs itself on a stale timetable — its lamp only a status light cycling on a machine with no one aboard, and the last hope of rescue dies while behind him Nix's breathing goes shallow and fast.",
-      "Ferry rouses and shoves his own spare coat out from under the bunk, thin and mildewed; Coombs feeds it into the lamp cup and the flame steadies bright for a full minute, real heat reaching the bunks, before it sinks lower than before — one old coat buys a minute, not the hours to dawn — and Neve says exactly that with a needle.",
-      "Coombs takes out the manifest, the printed coast-roster paper he has carried eleven years, and burns it, the whole document of his faith curling black in the cup; the flare throws light and no lasting warmth, and he admits out loud that the paper was never the thing that kept anyone breathing.",
-      "Ferry tells him to burn the slate next, and Coombs lifts the chalk slate toward the flame and holds it there close enough to scorch before he sets it back down — it is the only thing left to log the living with at any desk that might still come — and Neve calls it a half-measure while his hand stays flat on the slate, no longer sure the book is worth the keeping.",
-      "Nix stops shivering altogether, lips gone gray, and Coombs, checking him, works the cold arithmetic aloud — coats and paper bought minutes against a dawn no sweep will ever reach — as his last belief that the book would send someone finally goes out of him.",
-      "Neve, done talking, reaches through the bars and works the cage's slide-pin latch she has slipped a hundred times, finding the give she knows by heart, and the door swings; she lifts the cab's fire-striker — the flint-and-steel sparker off its hook — and stands over Voss in his stub-lined coat with it cocked to spark.",
-      "Coombs crosses the steel and catches her wrist before the striker falls, and the two of them hold there over the man and the coat; Neve tells him he is picking a dead rule over a living boy, and Voss, not moving, says dryly that Coombs does have a rule about who gets to burn him — then Nix lets out a long rattling breath that does not seem to want to end, and the lamp bead burns blue."
+      "Nix's breathing stops completely and Coombs finds no pulse; he releases Neve's wrist to cradle the boy, and the standoff breaks with Neve still crouched at the cage door, striker cocked, waiting for him to yield.",
+      "Voss speaks from behind the bars: if Coombs won't let the coat burn, Voss will do it himself, and he strips the stub-lined coat off his shoulders, laying out the trade—one record for one boy.",
+      "Coombs steps back, Neve slides the picked lock free so the cage door swings open, and Voss steps into the aisle with the coat in his hands, the rows of stubs crackling like dry leaves.",
+      "Voss feeds the coat to the lamp cup stub by stub; every scrap is a name Calder Voss sold, and each one curls to ash as the blue bead catches yellow and true heat returns to the steel walls.",
+      "Nix draws a deep, wet breath and begins to shiver again—the sign a runner is still fighting—while Ferry's breathing steadies on the upper bunk and Coombs stares at his empty hands.",
+      "The roster beacon relights from the warmth and tries to log the five bodies, but it finds no record behind the name Calder Voss—only ash where his proof should be—and flags a discrepancy that pings north to Kettering."
     ],
     "events": [
-      "Coombs signals an idling ghost train outside, realizes it is unmanned and will not stop, and turns to find Nix breathing shallow and fast as his blue-pin lamp sputters.",
-      "Ferry gives Coombs his spare coat to burn for heat, which buys only a minute of warmth before the lamp dies lower than before, and Neve needles Coombs that he bought a minute, not dawn.",
-      "Coombs burns his eleven-year manifest for a brief flare, then admits aloud that the roster never kept anyone alive and no desk is coming.",
-      "Coombs scorches but does not burn his chalk slate, leaving Neve to call it a half-measure while the hauler’s light stops cycling and the lamp dies.",
-      "Nix stops shivering and asks to be counted and warm while Coombs does the cold arithmetic aloud — two minutes bought against six hours to a dawn no sweep will reach — and finally says out loud that no desk exists, rubbing Nix's half-smeared name off the slate and leaving the chalk down as Neve goes silent and fixes on the cage's slide-pin.",
-      "Neve slipped the cage's slide-pin with the trick she knows by heart, opened the door, took the cab's fire-striker off its hook, tore open Voss's stub-lined coat, and cocked the striker over the paper.",
-      "Coombs caught Neve's wrist before the striker fell and named his rule aloud — a puller doesn't spend what's logged — while Neve told him he was choosing a dead rule over a living boy, until Nix's breath began a long rattle that wouldn't end and the lamp bead burned blue."
+      "Nix dies, Coombs releases Neve's wrist to cradle the boy, and Neve remains crouched at the cage door with her fire-striker cocked, waiting for him to yield."
     ]
   }
 }

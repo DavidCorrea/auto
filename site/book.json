@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 267310,
-  "passages": 444,
+  "words": 267768,
+  "passages": 445,
   "arcs": [
     {
       "number": 1,
@@ -566,6 +566,13 @@
       "title": "What They Can Burn",
       "words": 4013,
       "passages": 7
+    },
+    {
+      "number": 71,
+      "numeral": "LXXI",
+      "title": "The Record Goes Up",
+      "words": 458,
+      "passages": 1
     }
   ]
 }
