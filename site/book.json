@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 181001,
-  "passages": 299,
+  "words": 181717,
+  "passages": 300,
   "arcs": [
     {
       "number": 1,
@@ -386,8 +386,8 @@
       "number": 48,
       "numeral": "XLVIII",
       "title": "The Last Heat",
-      "words": 596,
-      "passages": 1
+      "words": 1312,
+      "passages": 2
     }
   ]
 }
