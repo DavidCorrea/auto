@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 200248,
-  "passages": 332,
+  "words": 200945,
+  "passages": 333,
   "arcs": [
     {
       "number": 1,
@@ -427,8 +427,8 @@
       "number": 53,
       "numeral": "LIII",
       "title": "Soft Steel",
-      "words": 387,
-      "passages": 1
+      "words": 1084,
+      "passages": 2
     }
   ]
 }

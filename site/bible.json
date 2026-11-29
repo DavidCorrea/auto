@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on print-room table, plate still wired through sternum, Ospina levering crowbar under green yard-lacing, Beck and Wren witnessing"
+      "status": "on the print-room table, plate 4409 still wired by the old strand, sternum packed with tallow and a can-stock shim"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "waiting in shadows with wrapped plate-knife, own plate reads only L"
+      "status": "print-room table at Relay Nine, plate reads L, knife half-unwrapped, owing one cut for the name Joss Hallen"
     },
     {
       "name": "Halla Sim",
@@ -633,7 +633,8 @@
       "The cage-tender horn sounds from the apron: Bale's oh-eight-hundred hold is live, anyone uncarded rides north in Coombs's cage, and Tobin stands on the cold grate with an empty sternum and no record the board can see."
     ],
     "events": [
-      "Kass positions the lamp, Ospina seats the crowbar under Tobin's yard-lacing, Beck and Wren step in as witnesses, and Tobin throws out a string of false names until Ospina begins to lever and he chokes it off."
+      "Kass positions the lamp, Ospina seats the crowbar under Tobin's yard-lacing, Beck and Wren step in as witnesses, and Tobin throws out a string of false names until Ospina begins to lever and he chokes it off.",
+      "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there."
     ]
   }
 }
