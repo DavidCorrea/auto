@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "northbound on the ore stub in the coast cooler, five bodies in nine bunks, cage latched, heat block reading full"
+      "status": "driving north on ore stub, cab light off, heat block failing, five hours to Anza with two hours block life remaining"
     },
     {
       "name": "Adisa Bale",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "caged by Coombs under the stub name Calder Voss and riding north, stripped of blanks and authority."
+      "status": "caged, coatless, calm, watching Coombs with patience"
     },
     {
       "name": "Silt",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": ""
+      "status": "in cage, aware of situation, holds implicit agreement to free others if needed"
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": ""
+      "status": "in bottom bunk, stopped crying, cold setting in"
     },
     {
       "name": "Ferry",
@@ -821,7 +821,8 @@
       "Voss, dry behind the bars, says his coat is the only burnable bulk aboard — hundreds of paper stubs, the sole record of every name he ever sold — and refuses to feed a single page to the fire as the cage lamp is the only light left in the white."
     ],
     "events": [
-      "Coombs chalked his five onto his slate at Relay Nine's warm apron, caged Voss under the stub name and locked Nix in with him, took Neve's first name and the sick woman's silence, and pulled the loaded cooler north onto the ore stub ahead of Coffey's consolidation sweep."
+      "Coombs chalked his five onto his slate at Relay Nine's warm apron, caged Voss under the stub name and locked Nix in with him, took Neve's first name and the sick woman's silence, and pulled the loaded cooler north onto the ore stub ahead of Coffey's consolidation sweep.",
+      "The gray iron heat block degrades to a peach-pit dot, forcing Coombs to cut the cab light and rely solely on the cage lamp's piped heat as the rig continues north with five hours to Anza and only two hours of block life remaining."
     ]
   }
 }
