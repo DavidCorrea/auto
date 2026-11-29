@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 171635,
-  "passages": 280,
+  "words": 171885,
+  "passages": 281,
   "arcs": [
     {
       "number": 1,
@@ -365,8 +365,8 @@
       "number": 45,
       "numeral": "XLV",
       "title": "Cold Iron",
-      "words": 313,
-      "passages": 1
+      "words": 563,
+      "passages": 2
     }
   ]
 }
