@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine storeroom table, first non-slate entry written in the node's book, awaiting the desk"
+      "status": "broke spotless record by logging living crew at Culvert Nine, book closed with node clean"
     },
     {
       "name": "Saul",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "storeroom apron, bag emptied, claimed Rell as their sister before witnesses, keeping the grease jar off Coffey's page"
+      "status": "identified as Sela Kade, Rell's sister, standing witness on the apron"
     },
     {
       "name": "Teague",
@@ -208,15 +208,14 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "off the bus, hand ruined, feed now grounded to the rail and reading accounted, to be brought down to Culvert Nine as living crew"
+      "status": "severely burned hand, unconscious, now logged as living crew Rell Kade at Culvert Nine sump junction"
     }
   ],
   "threads": [
     "Fenn filed compressor priority from Culvert Nine's reader without the trade Rhea refused — she says whoever did it explains it at the desk",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "somebody cut a bright stripe in the jaw's drive screw and packed it with sealed-tube grease that is neither Rhea's nor Brill's — Silt recognized the mark on Rhea's glove and said nothing",
-    "The jaw reader has fed a blank inch of tape and is waiting to print a second name — Coffey's slate has room for one too",
-    "a headlight that just learned Culvert Nine's name swings onto the now-legible grade from the north"
+    "The jaw reader has fed a blank inch of tape and is waiting to print a second name — Coffey's slate has room for one too"
   ],
   "facts": [
     "Miko Keres wrote her real name on Culvert Nine’s storeroom board and is its station loader, badge C9-047, after burning her last two coast tickets in the stove.",
@@ -751,6 +750,8 @@
       "A plate-less headlight swings onto the now-legible grade from the north and stops at the storeroom door; a figure climbs down into the light with no crew box behind them and demands the node's book.",
       "Rhea forces Silt to explain the sealed-tube grease jar that matches her own glove, exposing that Silt filed the compressor priority without Rhea's trade, while the figure at the door opens the blank-stock drawer and takes the printed Ansel Rusk card — the cost of being named is that the node's secrets can now be read, and its record stolen."
     ],
-    "events": []
+    "events": [
+      "Rell is pulled from the copper bus with a bonding jumper, her hand severely burned, and carried to the hatch where Fenn enters her as living crew with Silt providing her full name Rell Kade, countersigned by Saul and Miko, changing the sump feed status from unaccounted to accounted — Rell loses consciousness under the weight of a name she never chose."
+    ]
   }
 }
