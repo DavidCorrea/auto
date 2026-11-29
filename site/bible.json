@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "inside the dead relay hut, no ring, File 2244 squared on the reader crate and the chipped crescent die in their coat"
+      "status": "at the dead relay, witness mark (crescent die) on Kass's margin sheet"
     },
     {
       "name": "Pell",
@@ -184,16 +184,15 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "at the boost box, hand off the wall lockout switch and back on it, asking to hear the precedent again"
+      "status": "at the signal trunk pedestal at the foot of the dead relay grade, feed cut, named author of record in Kass's margin"
     }
   ],
   "threads": [
     "Fenn filed compressor priority from Culvert Nine's reader without the trade Rhea refused — she says whoever did it explains it at the desk",
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
-    "Who is sitting at the other end of the wire that keeps pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
     "Who is at the other end of the wire pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
-    "Who is the figure standing in Relay Nine's open door with the hand lamp, and why won't they come out?"
+    "iron came onto iron down the grade — a switch thrown and wheels climbing toward the dead relay"
   ],
   "facts": [
     "Kass matched the chipped crescent die to V. Ospina and linked it to the eleven short seals Nour struck full at the Anza jaw to pay Culvert Nine's resupply; Nour confessed to the arrangement.",
@@ -689,7 +688,8 @@
       "Miko takes over bagging Ivo and counts his breaths aloud while Rhea stands empty-handed; the apron reader keeps printing oh-eight-hundred queue strips and Fenn crimps a fourth transport seal on the blank rig's load latch.",
       "Fenn enters the rig in transit and takes it off Culvert Nine's resupply line while Brill refuses to mark it, Brill states the loader's rule that only a dead reader frees the hand crank, and Rhea proves the live reader is fed from up the signal trunk, putting the jaw's lock forty miles up the line.",
       "Kass reads the blank author line on the false requisition strip and demands Silt countersign it, but Silt refuses to put a name in the queue while Saul warns that cutting the feed would cost the scavenger their only winter heat and light—just as a lone lamp climbs the grade toward the hut with no engine behind it.",
-      "Ospina pumped a line trolley up the dead grade, surrendered nothing but their dead authority, and put Kettering's own rule on the crate — a record with no person behind it is false paper — so Silt starts listening."
+      "Ospina pumped a line trolley up the dead grade, surrendered nothing but their dead authority, and put Kettering's own rule on the crate — a record with no person behind it is false paper — so Silt starts listening.",
+      "Ospina repeats the pod precedent, Kass writes Silt into her dispatcher margin as relay keeper and author of record with Saul's and Ospina's witness marks, and Silt opens the signal trunk and pulls the three copper pairs, killing the feed on the condition that Kass names them to the reclaimer's face."
     ]
   }
 }
