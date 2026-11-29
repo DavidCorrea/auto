@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "in storeroom, burned hand cradled against ribs, standing before the chalk slate"
+      "status": "burned hand twitching, watching the two empty marks on the right"
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "in storeroom doorway, arms folded, ten notches on door plate, not moving to the slate"
+      "status": "doorway, arms folded, silent, watching her crew drift to the chalk"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "at table's far end, pencil capped, record cracking"
+      "status": "pencil capped, record cracking, watching"
     },
     {
       "name": "Saul",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "now named Sela Kade, author of record for Culvert Nine's feed, standing on apron with canvas bag"
+      "status": "canvas bag, jaw working, not speaking"
     },
     {
       "name": "Teague",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "roster binder and chalk slate deployed on storeroom table, nine marks left / two marks right, offering warm bunks at Relay Nine by dark"
+      "status": "slate nine left / two right, chalk uncapped, waiting"
     },
     {
       "name": "Rell",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "marched from sump to storeroom, still uncounted and unlogged, source clip in fist, standing between Coffey's tally men"
+      "status": "uncounted, between tally men, source clip in fist"
     }
   ],
   "threads": [
@@ -751,7 +751,8 @@
       "Cornered, all three doors closing at once — named, traded, or scattered — Rell refuses the count one last time and bolts from the storeroom up the line toward the dead junction where her current keeps the switches warm, and behind her the far junction that lights Coffey's own rig begins to cool."
     ],
     "events": [
-      "Coffey ends the sump standoff without a name, moves the entire confrontation to the storeroom, and sets up a chalk slate offering nine warm bunks at Relay Nine by dark — the rest to the derelict queue — with Rell standing uncounted among them."
+      "Coffey ends the sump standoff without a name, moves the entire confrontation to the storeroom, and sets up a chalk slate offering nine warm bunks at Relay Nine by dark — the rest to the derelict queue — with Rell standing uncounted among them.",
+      "Coffey reads the deep-cold forecast and nine crew sign for the warm bunks at Relay Nine, filling the left side of the slate; five more of Brill's hungriest crew drift toward the two remaining marks on the right without speaking; Brill stays silent in the doorway, arms folded, not stopping them; Coffey waits with chalk in hand."
     ]
   }
 }
