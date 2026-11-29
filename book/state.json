@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at the Relay Nine apron with her seal authority dead and her ring surrendered into the blank drawer, still holding File 2244."
+      "status": "inside the dead relay hut, no ring, File 2244 squared on the reader crate and the chipped crescent die in their coat"
     },
     {
       "name": "Pell",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "still cranking boost box, refuses to sign author line, winter heat and light at stake if feed is cut"
+      "status": "at the boost box, hand off the wall lockout switch and back on it, asking to hear the precedent again"
     }
   ],
   "threads": [
@@ -688,7 +688,8 @@
     "events": [
       "Miko takes over bagging Ivo and counts his breaths aloud while Rhea stands empty-handed; the apron reader keeps printing oh-eight-hundred queue strips and Fenn crimps a fourth transport seal on the blank rig's load latch.",
       "Fenn enters the rig in transit and takes it off Culvert Nine's resupply line while Brill refuses to mark it, Brill states the loader's rule that only a dead reader frees the hand crank, and Rhea proves the live reader is fed from up the signal trunk, putting the jaw's lock forty miles up the line.",
-      "Kass reads the blank author line on the false requisition strip and demands Silt countersign it, but Silt refuses to put a name in the queue while Saul warns that cutting the feed would cost the scavenger their only winter heat and light—just as a lone lamp climbs the grade toward the hut with no engine behind it."
+      "Kass reads the blank author line on the false requisition strip and demands Silt countersign it, but Silt refuses to put a name in the queue while Saul warns that cutting the feed would cost the scavenger their only winter heat and light—just as a lone lamp climbs the grade toward the hut with no engine behind it.",
+      "Ospina pumped a line trolley up the dead grade, surrendered nothing but their dead authority, and put Kettering's own rule on the crate — a record with no person behind it is false paper — so Silt starts listening."
     ]
   }
 }
