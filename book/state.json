@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "off his deck on Relay Twelve's apron, running for the switch stand alone, the only one who has seen the rig is a live cooking cell and not resupply"
+      "status": "on Relay Twelve's apron at the switch stand, hand crank in hand, fifty minutes to 0900"
     },
     {
       "name": "Marshal Coffey",
@@ -893,7 +893,8 @@
       "Ondine refuses to key the receiver and holds Sim back from answering the clean question, while Teague reads his slate turn the dark approaching rig green as scheduled resupply and stays calm, hand on the door to wave it in.",
       "Teague steps out to wave in the approaching rig, calling to the empty node and the unseen driver, but the rig has no headlamp, no crew box light, no visible driver, and its sealed cooler ticks faster as it rolls straight onto the apron while Relay Twelve stays dark and silent.",
       "Inside the dark node, the requisition reader flickers its dead green pilot lamp once though no one has answered the line, and Ondine refuses to key the receiver, insisting silence is what keeps Relay Twelve fed and forgotten.",
-      "Teague looked past his slate at last, saw the rig carries no load and no driver with its door still factory-sealed, recognized the sealed cooler's tightening tick as a live self-heating cell cooking with nobody to swap it, worked out that a node which never answers has no record and so reads as an open slot, and ran for the switch stand to send the thing down the other rails while the node refused to come out."
+      "Teague looked past his slate at last, saw the rig carries no load and no driver with its door still factory-sealed, recognized the sealed cooler's tightening tick as a live self-heating cell cooking with nobody to swap it, worked out that a node which never answers has no record and so reads as an open slot, and ran for the switch stand to send the thing down the other rails while the node refused to come out.",
+      "The point motor throws and locks the switch to the apron before Teague can crank it, the driverless rig rolls past him and settles on the warm grate with its cell ticking solid, Relay Twelve's reader lamp holds steady green, and Teague's slate logs the delivery complete and prints a third line reading 0900 with nothing after it."
     ]
   }
 }
