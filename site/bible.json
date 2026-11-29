@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "off her ground, margin grayed, no chalk or ring, climbing the ties toward Tobin's siding with about sixty-eight minutes on the survival clock"
+      "status": "one tie short of the culvert mouth, climbing, off ground, margin gray, no chalk or ring, no way back down"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "holds the ground at the foot of the grade, File 2244 hung on Kass's spike, desk-paper claim active"
+      "status": "holds the foot of the grade on Kass's spike with File 2244 hung through its eye; cut the pedal-rail loose into the dark"
     },
     {
       "name": "Pell",
@@ -160,7 +160,7 @@
       "role": "old Marrow Cut yard rider, one of the forty parked",
       "wants": "the boy on the spur written down before the ring or the cold takes him",
       "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
-      "status": "in the tool shed, one witness only, unable to trigger Amil's rule."
+      "status": "on the grade at the foot of the ties, arms folded, staying to watch after saying the number aloud"
     },
     {
       "name": "Beck",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "standing in headlamp spill at spur mouth, hands lowered, pine block taken, gray-lipped and cold"
+      "status": "in the headlamp spill, gray-lipped and empty-handed; the Ansel Rusk pine block buttoned inside Ospina's coat"
     }
   ],
   "threads": [
@@ -583,7 +583,8 @@
       "Beck emerges from the dark carrying the pine block with Ansel Rusk's name cut into it, and when Ospina raises her voice at him he folds instantly and holds the block out with both hands.",
       "Ospina refused to read the name on Kass's ground, took the pine block off Beck when he flinched at her raised voice, sealed it inside her coat to keep the letters from swelling shut with frost, and started up the ties toward Tobin's siding with the crowbar on her shoulder.",
       "Kass steps off her dispatcher's ground to intercept Ospina, causing her margin to gray out and lose legal authority; Ospina immediately claims the spike and ground, while Kass begins climbing the ties toward the siding to reach Tobin.",
-      "Ospina hangs File 2244 on Kass's abandoned spike and claims the ground for Kettering's desk under the rule that desk paper on a dispatch mark belongs to whoever hung it, and Kass's chalk mark flakes off the rail web, leaving her with no ground for the climb to Tobin."
+      "Ospina hangs File 2244 on Kass's abandoned spike and claims the ground for Kettering's desk under the rule that desk paper on a dispatch mark belongs to whoever hung it, and Kass's chalk mark flakes off the rail web, leaving her with no ground for the climb to Tobin.",
+      "Cira emerged from the dark, spoke the hard number about the boy on the siding, and stayed to watch; Ospina kicked the chocks out and the pedal-rail rolled backward into the dark with its bearing ticking, and the count resumed at sixty-one."
     ]
   }
 }
