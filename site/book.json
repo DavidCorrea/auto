@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 207933,
-  "passages": 344,
+  "words": 208373,
+  "passages": 345,
   "arcs": [
     {
       "number": 1,
@@ -436,6 +436,13 @@
       "title": "The Hour",
       "words": 4186,
       "passages": 7
+    },
+    {
+      "number": 55,
+      "numeral": "LV",
+      "title": "Blank Stock",
+      "words": 440,
+      "passages": 1
     }
   ]
 }
