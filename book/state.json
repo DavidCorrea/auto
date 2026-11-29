@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "in the dead cab, crank seated and cocked for the last flywheel start, plate 4409 wired, named Ansel Rusk as living crew"
+      "status": "rolling north off the siding on the tender, no heat or start left, engine fading"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on tender step with lamp base, waiting"
+      "status": "on the tender step, holding the cold lamp base"
     }
   ],
   "threads": [
@@ -582,7 +582,8 @@
     "events": [
       "Kass turned their back on Anza, stood on their last tie of dispatcher's ground, and spoke the name Ansel Rusk down into the cut twice — giving the name away to anyone in earshot, including Ospina, who called for it again from the grade.",
       "Tobin hears his real name, Ansel Rusk, called down from the grade and the gray cracks from his lips so he can breathe, but he hasn't touched the crank and Ospina's voice is still climbing toward him with the name in her mouth.",
-      "Tobin seats the starter jaws on the brass post, braces for the single compression stroke, and holds the crank cocked with the name Ansel Rusk living in three mouths up and down the grade."
+      "Tobin seats the starter jaws on the brass post, braces for the single compression stroke, and holds the crank cocked with the name Ansel Rusk living in three mouths up and down the grade.",
+      "On the last heat Tobin cranks the cold engine, it catches missing, and the flywheel spends its final speed to throw the tender off the siding onto the north line — with no second start left and the engine already fading."
     ]
   }
 }
