@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "apron between the ramp and the storeroom, winch bar in hand, witness to the name, saw the gray-green sealed-tube grease in Silt's bag and matched it to her own glove"
+      "status": "at storeroom threshold, recognizes the gray-green grease on the hinges, silent about Silt's mark"
     },
     {
       "name": "Kass",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "at Culvert Nine storeroom table, arms uncrossed, node logged fed and staffed on her terms, invisibility broken"
+      "status": "at storeroom door, invisibility broken, node's secrets now on record"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "broke spotless record by logging living crew at Culvert Nine, book closed with node clean"
+      "status": "book closed, report ready to file at oh-eight-hundred, spotless record knowingly broken"
     },
     {
       "name": "Saul",
@@ -751,7 +751,8 @@
       "Rhea forces Silt to explain the sealed-tube grease jar that matches her own glove, exposing that Silt filed the compressor priority without Rhea's trade, while the figure at the door opens the blank-stock drawer and takes the printed Ansel Rusk card — the cost of being named is that the node's secrets can now be read, and its record stolen."
     ],
     "events": [
-      "Rell is pulled from the copper bus with a bonding jumper, her hand severely burned, and carried to the hatch where Fenn enters her as living crew with Silt providing her full name Rell Kade, countersigned by Saul and Miko, changing the sump feed status from unaccounted to accounted — Rell loses consciousness under the weight of a name she never chose."
+      "Rell is pulled from the copper bus with a bonding jumper, her hand severely burned, and carried to the hatch where Fenn enters her as living crew with Silt providing her full name Rell Kade, countersigned by Saul and Miko, changing the sump feed status from unaccounted to accounted — Rell loses consciousness under the weight of a name she never chose.",
+      "Brill opens the storeroom and lets Fenn write the full stockpile — including hidden protein, fuel, and a stolen medical kit — into the node's book, trading Culvert Nine's invisibility for a fed, staffed record; Fenn closes the book, report ready to file."
     ]
   }
 }
