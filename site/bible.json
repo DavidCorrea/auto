@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "inside stalled cooler on Spur Seven-Eleven; outside ghost train is unmanned and will not help."
+      "status": "manifest destroyed; belief that the roster will summon rescue is broken."
     },
     {
       "name": "Adisa Bale",
@@ -827,7 +827,8 @@
     ],
     "events": [
       "Coombs signals an idling ghost train outside, realizes it is unmanned and will not stop, and turns to find Nix breathing shallow and fast as his blue-pin lamp sputters.",
-      "Ferry gives Coombs his spare coat to burn for heat, which buys only a minute of warmth before the lamp dies lower than before, and Neve needles Coombs that he bought a minute, not dawn."
+      "Ferry gives Coombs his spare coat to burn for heat, which buys only a minute of warmth before the lamp dies lower than before, and Neve needles Coombs that he bought a minute, not dawn.",
+      "Coombs burns his eleven-year manifest for a brief flare, then admits aloud that the roster never kept anyone alive and no desk is coming."
     ]
   }
 }
