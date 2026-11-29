@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "tender step at the Marrow Cut siding, name down, witness box blank"
+      "status": "at tender toolbox with margin sheet showing complete crew entry \"Ansel Rusk\" but empty witness box, pencil in teeth, shift bell striking three"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at the cab step, crowbar set, hands off a reader that is filing on its own"
+      "status": "at the tender step, holding printed File 2244 cargo recovery strip for Ansel Rusk/plate 4409, crowbar in hand, seal ring dead steady red"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "wired in the dead cab, breath a gray thread"
+      "status": "in cab, breathing gray thread, plate 4409 wired, cylinders cold iron"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "tender step, broke his silence, blurted that the receive-only set holds the cut name"
+      "status": "on tender step with cell-less lamp base, unmoving"
     }
   ],
   "threads": [
@@ -578,7 +578,8 @@
       "The board holds it: Tobin listed living crew, plate 4409 in service, the rig not derelict, and Ospina left with a dead ring and a File 2244 that has no cargo left to serve — but crew doesn't breathe warmth, the heat block is a dead pinhead, the cylinders are cold iron, and Tobin is still freezing in the chair with one start left in the tender and no fire in it."
     ],
     "events": [
-      "Kass copied R-u-s-k off the receive-only set's wheels in silence to finish \"Ansel Rusk\" on the crew line with the witness box still empty, Ospina took the crowbar a quarter turn that left Tobin breathing a gray thread, and Ospina's belt reader woke and began keying a cargo entry into File 2244 with no thumb on it and no wire out of the siding."
+      "Kass copied R-u-s-k off the receive-only set's wheels in silence to finish \"Ansel Rusk\" on the crew line with the witness box still empty, Ospina took the crowbar a quarter turn that left Tobin breathing a gray thread, and Ospina's belt reader woke and began keying a cargo entry into File 2244 with no thumb on it and no wire out of the siding.",
+      "Ospina invokes clause twelve on her belt reader, filing Tobin as unwitnessed cargo under File 2244 using the name read from the cab's receive-only set, and tears off the printed recovery strip while moving toward the tender with her crowbar."
     ]
   }
 }
