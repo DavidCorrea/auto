@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "walking up grade toward Anza relay node, margin sheet secured"
+      "status": "on the grade above the siding, one tie of dispatcher's ground, margin sheet in hand, name spoken aloud"
     },
     {
       "name": "Miko",
@@ -558,7 +558,8 @@
         "At the foot of the grade Kass proved Ospina's seal ring dead and its File 2244 void, refused the crescent die offered for her margin sheet, and wrote Tobin into the margin as crew with the witness line blank. Ospina took up a crowbar and started up the ties toward the siding, quoting ninety minutes for a wired man, while a voice down the line told Kass the book takes whatever name she gives it. Then a blank-plated rig with no transponder stopped level with her spike and held, and she chalked it holding the main.",
         "Kass held the sealed blank rig on her spike, refused Ospina's trade, and Beck came out of the dark with Amil's pine block, which Ospina buttoned inside her coat. Then Kass stepped off the tie and lost all of it: Ospina hung File 2244 through the spike's eye, her chalk flaked off the rail web, and the pedal-rail ran itself into the dark. She is one tie short of the culvert mouth with no ground, no sheet, no way down, Cira saying the boy's ninety minutes are already behind him, and the count resuming at sixty-one.",
         "In \"Cold Iron,\" Tobin's coast tender died for good on the siding — the heat block guttered from a cherry dot to a dead pinhead, the cold cylinders kicked the crank back on every stroke, and he chose to keep plate 4409 wired to his chest rather than snip the wire or burn his last start on twenty minutes of warmth. Beck climbed onto the tender step with the cell-less lamp base and sat waiting for the true name, Cira's count stopped dead at ninety-nine in the cut below, and Kass came up the ties counting them one by one with Ospina climbing silent and faster behind her, crowbar in hand.",
-        "At the stalled tender, Ospina gave Kass two doors — speak the rider's true name into her live reader and log him as warm cargo, or hold silent and let her write him cargo — crowbar claw on the plate wired to Tobin's sternum, the shift bell climbing. Beck folded and blurted that the cab's receive-only set had already read the cut name off Amil's pine block and held it silent in its letter-wheels. Kass began copying those wheels onto the margin sheet as living crew, never speaking the name, five letters down as the claw leaned."
+        "At the stalled tender, Ospina gave Kass two doors — speak the rider's true name into her live reader and log him as warm cargo, or hold silent and let her write him cargo — crowbar claw on the plate wired to Tobin's sternum, the shift bell climbing. Beck folded and blurted that the cab's receive-only set had already read the cut name off Amil's pine block and held it silent in its letter-wheels. Kass began copying those wheels onto the margin sheet as living crew, never speaking the name, five letters down as the claw leaned.",
+        "Kass wrote Ansel Rusk onto her margin sheet as living crew and Beck added the witness mark, forcing the board to accept Plate 4409 in service and reject Ospina's cargo claim. Ospina smashed the cab's receive-only set with her crowbar, her seal ring flared once and died, and she walked away down the ties with File 2244 curling in her fist. Tobin remains frozen in the dead cab with one start left in the flywheel, the heat block a cold pinhead, and the shift bell still climbing toward the hour."
       ],
       "summary": "",
       "isClosed": false,
@@ -567,23 +568,19 @@
   ],
   "chapter": {
     "arc": 8,
-    "number": 47,
-    "title": "Margin Hold",
+    "number": 48,
+    "title": "The Last Heat",
     "beats": [
-      "Kass sets the last wheels — R, u, s, k — copying them glass-to-paper without a sound to finish \"Ansel Rusk\" on the crew line; as the final letter lands the claw turns another quarter and Tobin's breath goes to a gray thread, but the witness column beside the name is still blank and Ospina's belt reader wakes, already keying.",
-      "Ospina does the sum and finds the block in her coat is just pine now — a written name never woke the knife, her dead ring proves it — so she quits chasing the name and starts her own cargo entry under clause twelve, thumbing the wired body into File 2244 the soft way, done her way.",
-      "The crew entry needs a mark in the witness column and Beck is the only hand left on the siding; Ospina tells him to sign what's nearest, the boy who folds on a raised voice, and Beck takes the offered pencil and looks from the blank crew line to the glowing cargo file.",
-      "Beck signs the crew line because it's the nearest line, the one under Kass's point — Ospina's own rule turned endwise — and the margin entry goes live, active dispatch on active ground; the reader on Ospina's belt chimes the board's answer and she brings the crowbar down.",
-      "Ospina swings not to log cargo, the reader's already told her the rig's in service, but to kill the loose name at its source, and the crowbar bursts the receive-only set's glass as her dead ring flares once and dies against an active entry it has no authority to override; the name is already safe on paper and Tobin's gone gray to the lips.",
-      "The board holds it: Tobin listed living crew, plate 4409 in service, the rig not derelict, and Ospina left with a dead ring and a File 2244 that has no cargo left to serve — but crew doesn't breathe warmth, the heat block is a dead pinhead, the cylinders are cold iron, and Tobin is still freezing in the chair with one start left in the tender and no fire in it."
+      "Kass stops on the grade above the siding, turns away from Anza, and speaks the name on her sheet—Ansel Rusk—down into the dark where the tender sits stalled.",
+      "Tobin hears his real name called from above, not the false name he drove under, and the gray in his lips cracks enough for him to breathe.",
+      "Tobin lifts the wooden crank from the floorboards, seats the starter jaws on the brass post, and braces for the single compression stroke left in the dead flywheel.",
+      "Tobin turns the crank once on cold iron, the engine coughs and catches missing, and the flywheel spends its last speed to throw the tender onto the rail.",
+      "The tender rolls under its own power, engine knocking and oil thick, Tobin steering by the cold lamp base on the step as Kass hurries back down the ties with her margin sheet.",
+      "Tobin coasts onto the warm relay siding before the flywheel dies completely, the engine seizing as he rolls to a stop, and he steps out onto heated ground with plate 4409 wired to his chest and breath steaming for the first time.",
+      "Ospina halts on the grade with File 2244 fading in her fist and her ring steady red, hears the tender stop on the relay siding, and accepts she has no live authority to serve and no cargo left to claim."
     ],
     "events": [
-      "Kass copied R-u-s-k off the receive-only set's wheels in silence to finish \"Ansel Rusk\" on the crew line with the witness box still empty, Ospina took the crowbar a quarter turn that left Tobin breathing a gray thread, and Ospina's belt reader woke and began keying a cargo entry into File 2244 with no thumb on it and no wire out of the siding.",
-      "Ospina invokes clause twelve on her belt reader, filing Tobin as unwitnessed cargo under File 2244 using the name read from the cab's receive-only set, and tears off the printed recovery strip while moving toward the tender with her crowbar.",
-      "Ospina invoked the desk's nearest-line rule and held out her pencil to Beck, offering him her glowing clause-twelve cargo strip held close against Kass's silently advanced crew line, and Beck took the pencil and looked between the two.",
-      "Beck signs the witness box, making Kass's margin entry live; the board accepts it, and Ospina strikes the toolbox lid with the crowbar before rising toward the cab.",
-      "Ospina destroys the receive-only set with her crowbar, her dead ring flaring once before dying against the active dispatch entry; she walks away with her voided File 2244 while Tobin freezes in the cab, the rig legally in service but the heat block dead and no fire left to start it.",
-      "Ospina retreats, the board confirms Tobin as living crew, but the tender remains dead cold with one unspent start and Tobin freezing in the chair, not shivering, while Kass walks back toward Anza and Beck stays on the step."
+      "Kass turned their back on Anza, stood on their last tie of dispatcher's ground, and spoke the name Ansel Rusk down into the cut twice — giving the name away to anyone in earshot, including Ospina, who called for it again from the grade."
     ]
   }
 }
