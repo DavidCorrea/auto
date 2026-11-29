@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "at foot of grade on dispatcher's ground (spike, chocks, margin active), holding dispatch entry for Tobin with witness blank, ghost rig stopped on main line at her position"
+      "status": "on dispatcher's ground at foot of grade, margin active, spike holding, blank rig chalked held on main line"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "thirty yards up grade, moving toward Tobin's siding with crowbar, seal authority ring dead steady red, File 2244 void"
+      "status": "thirty yards up grade on ties, crowbar in hand, seal authority ring steady red, File 2244 void, moving toward Tobin's siding"
     },
     {
       "name": "Pell",
@@ -554,7 +554,8 @@
         }
       ],
       "chapterSummaries": [
-        "Tobin's coast tender coughed itself down to a crawl on the north grade, so he took the rusted siding off the main, shut the engine jaw by jaw to hoard the last of the heat block, and sat freezing with plate 4409 wired to his chest and the canvas collar frozen to the steel. He swore off the third start, then heard a rail tick behind him and unclipped the wooden crank anyway. A headlamp came up the main line behind the spur switch, white and fast, while the cherry dot at the block's center guttered."
+        "Tobin's coast tender coughed itself down to a crawl on the north grade, so he took the rusted siding off the main, shut the engine jaw by jaw to hoard the last of the heat block, and sat freezing with plate 4409 wired to his chest and the canvas collar frozen to the steel. He swore off the third start, then heard a rail tick behind him and unclipped the wooden crank anyway. A headlamp came up the main line behind the spur switch, white and fast, while the cherry dot at the block's center guttered.",
+        "At the foot of the grade Kass proved Ospina's seal ring dead and its File 2244 void, refused the crescent die offered for her margin sheet, and wrote Tobin into the margin as crew with the witness line blank. Ospina took up a crowbar and started up the ties toward the siding, quoting ninety minutes for a wired man, while a voice down the line told Kass the book takes whatever name she gives it. Then a blank-plated rig with no transponder stopped level with her spike and held, and she chalked it holding the main."
       ],
       "summary": "",
       "isClosed": false,
@@ -563,25 +564,20 @@
   ],
   "chapter": {
     "arc": 8,
-    "number": 43,
-    "title": "The Ring Stops",
+    "number": 44,
+    "title": "Abandoned Ground",
     "beats": [
-      "At the foot of the grade Kass chocks PR-ANZA-03 — the pedal-rail she rode down the ore line, its brass tag stamped PR-ANZA-03 — puts her palm on the hub and finds it hot enough to smell, exactly the cooked bearing Miko promised would go past the second culvert; she drives a spike into a tie, chalks her dispatch mark, and writes Tobin into her margin as crew in service, saying out loud that the entry lives only where her boots are on her own ground.",
-      "Ospina comes down the ballast with a crowbar in one fist, holds her seal authority ring into Kass's hand lamp and asks it for a countersign; the light stays one steady red, so Kass explains a seal authority ring is what lets a loader break or set a rig's seal, that a blink means a hold is live and a steady light means the desk read the file and the authority died with it.",
-      "Ospina sets the chipped crescent die on the tie between them and offers to trade it, stamped mark and all, for the sheet, and Kass turns it down because the margin is loose paper that holds nothing once her boots leave the ground while the die is the only object left that ties Anza's eleven short seals to a hand, and the two of them stand there in the cold agreeing on the arithmetic and hating it.",
-      "Ospina reads File 2244 out of her own coat, a physical recovery order with a badge number and a node and no boy's name anywhere in it, and says the hold is void, oh-eight-hundred came and went, and the only authority left standing on this grade is a crowbar and her.",
-      "Ospina tells Kass the white-spur tender is stopped dead a mile up with no lamp in the crew box and gives the number from her own hauls — a wired plate kills a sitting man in about ninety minutes at this temperature — then walks a few yards up the grade to show she is already moving.",
-      "From up the grade a man's voice reads a manifest aloud: eleven off-board rigs, forty riders, plate 4409, derelict, and asks whether the dispatcher will amend; Ospina, who was done talking, says the count never stops and the fastest way to shut it up is to give it a name to read.",
-      "Kass writes one more line under Tobin's false entry — dispatch at the foot of the grade, witness blank — and leaves the blank standing while, above her on the grade, a headlamp with no board, no crew box light and no engine noise comes over the crest and stops level with the tie without opening a door."
+      "Kass reads the stopped rig from the ballast and finds its brake pawl pinned under a lead-and-wire seal she has no ring to cut — a dispatcher's chalk moves a rig's schedule but never its seal — so she chalks it held on her own ground and leaves it standing.",
+      "The crimp on that seal is bright and unweathered, the wire twisted left-handed the way neither Anza nor Marrow Cut twists it, and the hand lamp hung in the empty crew box is still warm against the back of her hand.",
+      "Ospina comes back down the ties and does the arithmetic out loud: a desk un-fouls a blocked main at its next bell and everything standing on the block goes into the queue as unclaimed, riders included, so write the boy as cargo and go home warm.",
+      "Beck comes down out of the dark off the spur with the pine block clamped to his chest and his lips gone gray, and the moment Ospina raises his voice at him he holds the block out with both hands.",
+      "Ospina doesn't read it. He slides the block inside his coat, the only warm place on the grade, says he'll read it where there's ground under him, and turns up the ties toward the siding.",
+      "Kass steps off her ground to put herself between Ospina and the boy, and the margin grays out line by line as her boot leaves the tie, fresh ink going the color of ash, Ospina's heel already finding the spike.",
+      "Ospina hangs File 2244 on the head of her spike through its punched hole and reads her the rule that makes it hold: desk paper on a dispatch mark belongs to the desk that issued it, and only the hand that hung it takes it down. Her chalk mark flakes off the rail web under the paper.",
+      "Cira comes up out of the dark and says the hard number to people who can do nothing with it — ninety minutes for a sitting man, and the boy has been sitting longer — then stays to watch; Ospina kicks the chocks out and the pedal-rail rolls backward into the dark with its bearing ticking, and the voice comes down from up the line: \"Dispatcher off ground. Ground held. Count resumes. Sixty-one.\""
     ],
     "events": [
-      "Kass chocks the pedal-rail PR-ANZA-03 at the foot of the grade, confirms its bearing is cooked blue-black, drives a spike to claim dispatch ground, chalks her mark, rewrites her margin entry with Tobin's real name as living crew northbound Anza with witness blank, and adds a dispatcher's standing note that the entry holds while she stands her ground.",
-      "Ospina came down the grade with a crowbar and demanded a countersign from a seal authority ring gone steady red, and Kass explained that a steady light means Kettering closed the file and the authority died with it, leaving Ospina holding nothing but a crowbar and something metal in their coat.",
-      "Ospina sets the chipped crescent die on the tie and offers it in trade for Kass's margin sheet; Kass refuses because the margin only holds while she stands on dispatcher's ground, while taking the die would make her answerable for the entire seal chain and its consequences, so they remain deadlocked in the cold.",
-      "Ospina reads File 2244 aloud — a Kettering physical recovery order naming badge 2244 and Anza, no boy's name — and Kass shows the oh-eight-hundred stamp voiding it, leaving Ospina with only the crowbar.",
-      "Ospina tells Kass that Tobin's tender is stalled a mile up with no lamp in the crew box, quotes the ninety-minute kill time for a wired plate at this temperature, and walks up the grade to claim the ground between Kass and the siding.",
-      "A voice from up the grade reads the manifest from Dray's book — eleven off-board rigs, forty riders, plate 4409 derelict — and asks the dispatcher to amend; Ospina refuses to engage, says the count never stops and the only way to silence it is to give it a name, then continues walking toward Tobin's siding; Kass uncaps her pen to write on the blank line beneath the crossed-out false name.",
-      "Kass finalizes her dispatch margin with a witness-blank entry and a note on the ghost rig that has appeared on the main line, stopping level with her position without engine noise or crew."
+      "Kass inspects the blank-plated ghost rig stopped on her chalk mark from the ballast, finds its brake pawl sealed with a lead-and-wire seal she has no authority to cut, and chalks it held on her ground without boarding it."
     ]
   }
 }
