@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "stranded at Culvert Nine's jaw with an empty flatbed"
+      "status": "Culvert Nine apron beside her empty flatbed, refused Brill's trade for the bed"
     },
     {
       "name": "Kass",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "Culvert Nine storeroom bare, crew winter spent, Joss Hallen wired to Plate 4217"
+      "status": "Culvert Nine storeroom door, having ordered the manual release hauled"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine apron, hold flimsy nailed to the jaw board, waiting out the hours in the station office"
+      "status": "Culvert Nine apron, hand flat on the nails of his hold flimsy, refusing all trades"
     },
     {
       "name": "Saul",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "Marrow Cut shed, holding manifest sheet with Miko Keres in pencil for Culvert Nine"
+      "status": "Culvert Nine shed, ordered to the jaw's manual release"
     },
     {
       "name": "Wren",
@@ -680,7 +680,8 @@
       "Ivo's respirator drags toward its last breath while Rhea stands at a locked jaw with an empty flatbed and a diagnostic she can't argue with, Brill's crew staring at ten good cans they can't reach, and Fenn waiting on a desk that's really just a wire with nobody at the far end; out at the dead relay the reader prints the next line into Kettering's queue, and the hand lamp in the rig's crew box is still burning."
     ],
     "events": [
-      "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it."
+      "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it.",
+      "Odessa Brill came out and refused to release a canister without a trade, showed Fenn her stripped storeroom and Joss Hallen going cold on a bunk with plate 4217, then rejected his oh-eight-hundred priority number as a promise with no hands and ordered Saul to haul the jaw's manual release, while Fenn put his hand flat on the nails of his hold."
     ]
   }
 }

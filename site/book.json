@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 212154,
-  "passages": 352,
+  "words": 212828,
+  "passages": 353,
   "arcs": [
     {
       "number": 1,
@@ -454,8 +454,8 @@
       "number": 56,
       "numeral": "LVI",
       "title": "The Desk's Claim",
-      "words": 666,
-      "passages": 1
+      "words": 1340,
+      "passages": 2
     }
   ]
 }
