@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on Relay Nine's apron at the requisition drum, having read the tallies and found Tobin's tender and crew unlogged"
+      "status": "crouched at the drum's stock drawer with the crowbar claw in the gap, drawer open a quarter inch, seal unbroken"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "holding chipped crescent die, crowbar set aside, demanding Voss name a price"
+      "status": "on the apron, chipped crescent die back in their coat pocket, fist closed over it"
     },
     {
       "name": "Pell",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "unable to clear the drum, Ospina holding the chipped crescent die in her pocket"
+      "status": "on Relay Nine's apron at the requisition drum, two blanks short, coat seam slit and stitched with lacing wire, hand over the seam"
     }
   ],
   "threads": [
@@ -635,7 +635,8 @@
       "Amil read the green lacing through Tobin's sternum before Kass and Ospina as witnesses, ruled it must come out tonight or take the bone, and laid their rule flat — one cut left on their own plate, and any name spoken before the knife with two witnesses must be cut.",
       "Voss reads Ansel Rusk from the pine block with Beck and Kass as witnesses, and Amil cuts the name from the wood, losing the A from their plate and leaving only L.",
       "Amil declared Ansel Rusk erased from the pine and from every book on the line, alive only in the six heads on the grate and named Voss the sixth carrier, while Voss insisted an unprinted name is no record, tapped the drum, and Ospina laid the chipped crescent die on the housing beside the stalled card.",
-      "Voss revealed the sealed blank-stock drawer under the drum and named his price for it — plate 4409 cut off Tobin's chest and delivered against an eleven-month-old sale stub — but Amil, Ospina, and Tobin each refused, and Tobin declared he is keeping the number, which only made Voss smile."
+      "Voss revealed the sealed blank-stock drawer under the drum and named his price for it — plate 4409 cut off Tobin's chest and delivered against an eleven-month-old sale stub — but Amil, Ospina, and Tobin each refused, and Tobin declared he is keeping the number, which only made Voss smile.",
+      "Voss counts his coat stock two blanks short and finds his coat seam slit and restitched with a crescent-crimped yard wire, and Kass pries light into the sealed stock drawer to find the felt bed empty and the nap still pressed flat — the drawer has been leaking blanks through a quarter-inch gap from the drum's blind side while all six of them stood in the red light."
     ]
   }
 }
