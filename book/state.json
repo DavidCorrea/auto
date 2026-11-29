@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "held back by Miko, knows the junction is dying"
+      "status": "apron between the ramp and the storeroom, winch bar in hand, witness to the name, saw the gray-green sealed-tube grease in Silt's bag and matched it to her own glove"
     },
     {
       "name": "Kass",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "pencil finally moving, writing in log"
+      "status": "Culvert Nine storeroom table, Sela Kade written in the node's book"
     },
     {
       "name": "Saul",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "canvas bag, jaw working, not speaking"
+      "status": "Culvert Nine storeroom apron, at Coffey's table, bag emptied and folded, named Sela Kade and answerable for the feed until thaw"
     },
     {
       "name": "Teague",
@@ -754,7 +754,8 @@
     ],
     "events": [
       "Rell reaches the dead relay junction box and grounds the source clip with her bare palm to keep Coffey's rig powered, burning her hand and lighting the junction's status green as an unknown headlight swings onto the grade.",
-      "Coffey ordered the last two slate marks filled with Rhea and the unnamed wire-hand and called the transport wagon to the storeroom ramp, but Culvert Nine's eleven stood between the cages and the door and Miko refused to sign her badge away, leaving Coffey with one mark struck and the second still blank."
+      "Coffey ordered the last two slate marks filled with Rhea and the unnamed wire-hand and called the transport wagon to the storeroom ramp, but Culvert Nine's eleven stood between the cages and the door and Miko refused to sign her badge away, leaving Coffey with one mark struck and the second still blank.",
+      "Silt emptied their salvage bag onto Coffey's table, spoke \"Sela Kade\" before Fenn and two witnesses, and claimed the stolen current as their own accountable account until thaw, so the node's reader printed a person onto the line instead of a leak."
     ]
   }
 }
