@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 219677,
-  "passages": 364,
+  "words": 220365,
+  "passages": 365,
   "arcs": [
     {
       "number": 1,
@@ -468,8 +468,8 @@
       "number": 58,
       "numeral": "LVIII",
       "title": "The Dead Relay",
-      "words": 569,
-      "passages": 1
+      "words": 1257,
+      "passages": 2
     }
   ]
 }

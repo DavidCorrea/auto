@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "at the jaw's emergency drive nut, crank handle snapped back, rejection flimsy in hand"
+      "status": "inside the dead relay hut with the jaw's rejection flimsy and a reclamation flimsy, no crank, no authority Silt recognizes"
     },
     {
       "name": "Wren",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "dead relay hut, lamp in hand, boost box clamped to the trunk, refusing to surrender the cans or the crank"
+      "status": "dead relay hut on the ore line, lamp set on the shelf, owns the boost box and the jaw's remote lockout switch, has read Culvert Nine's and Relay Nine's traffic both ways"
     }
   ],
   "threads": [
@@ -683,7 +683,8 @@
       "Silt turns the boost box crank one slow revolution to prove the current still answers to their arm alone, then settles back in the dark with the lamp between Kass, Saul, and the door; Rhea's respirator keeps running down, the lockout stays live, and no paper from Kettering or Culvert Nine can move a person who will not be moved. A headlight appears up the ore line, heading toward the hut."
     ],
     "events": [
-      "Silt held the lamp on Kass in silence while the reader kept printing, and when Kass asked for the hand on the crank, Silt named the stacked cans as their winter stock and refused to give up a single one."
+      "Silt held the lamp on Kass in silence while the reader kept printing, and when Kass asked for the hand on the crank, Silt named the stacked cans as their winter stock and refused to give up a single one.",
+      "Saul arrived on a pedal-rail and read Silt as a discrepancy to be closed; Silt admitted they never cut the wire but claimed the boost box and the jaw's remote lockout switch as theirs alone, and revealed they have read every strip the reader prints in both directions."
     ]
   }
 }
