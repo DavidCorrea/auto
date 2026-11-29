@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 177377,
-  "passages": 292,
+  "words": 178054,
+  "passages": 293,
   "arcs": [
     {
       "number": 1,
@@ -374,6 +374,13 @@
       "title": "The Name on the Sheet",
       "words": 2848,
       "passages": 6
+    },
+    {
+      "number": 47,
+      "numeral": "XLVII",
+      "title": "Margin Hold",
+      "words": 677,
+      "passages": 1
     }
   ]
 }
