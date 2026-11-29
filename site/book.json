@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 269330,
-  "passages": 448,
+  "words": 269959,
+  "passages": 449,
   "arcs": [
     {
       "number": 1,
@@ -571,8 +571,8 @@
       "number": 71,
       "numeral": "LXXI",
       "title": "The Record Goes Up",
-      "words": 2020,
-      "passages": 4
+      "words": 2649,
+      "passages": 5
     }
   ]
 }
