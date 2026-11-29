@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine apron beside her empty flatbed, refused Brill's trade for the bed"
+      "status": "Culvert Nine apron, at the blank rig's door with her reader, Ivo in her flatbed cab on the last respirator cell"
     },
     {
       "name": "Kass",
@@ -682,7 +682,8 @@
     "events": [
       "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it.",
       "Odessa Brill came out and refused to release a canister without a trade, showed Fenn her stripped storeroom and Joss Hallen going cold on a bunk with plate 4217, then rejected his oh-eight-hundred priority number as a promise with no hands and ordered Saul to haul the jaw's manual release, while Fenn put his hand flat on the nails of his hold.",
-      "Saul hauled the jaw's manual release crank and turned it, but the dead reader woke and printed a rejection — the clamp override requires a matched seal authority, which Culvert Nine does not have, so the ten good canisters remain locked in the rig."
+      "Saul hauled the jaw's manual release crank and turned it, but the dead reader woke and printed a rejection — the clamp override requires a matched seal authority, which Culvert Nine does not have, so the ten good canisters remain locked in the rig.",
+      "Rhea finds the blank rig's spring brakes locked and its driveline inhibited across Culvert Nine's only lane, refuses Brill's offer to cage the brake chambers because her reader says the rig cannot move, and the reader's buffer shows the brakes were dumped by hand from the crew box at 04:19 with no key in the ignition."
     ]
   }
 }
