@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "kneeling at the sump board, meter clipped to the source clip, her trusted gauge now betraying Rell's position to the tally beam"
+      "status": "sump room, standing between the tally beam and Rell, meter set face-down on the bench"
     },
     {
       "name": "Kass",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "cornered spine-to-board in Culvert Nine's dry sump room, fist on the source clip, refuses to give a name and would rather freeze than be counted"
+      "status": "cornered at the sump board in Culvert Nine's dry sump room, source clip in fist, recognized aloud by her sister Silt but still unnamed"
     }
   ],
   "threads": [
@@ -754,7 +754,8 @@
       "Rhea and Miko enter a dry sump room powered by stolen grid-quality current; Miko grabs a live busbar and gets held by current, Rhea pulls her free and reads the draw — two hundred milliamps clean sine, thin enough to read as \"unaccounted\" on desk meters — then a voice from the dark says \"You're standing in my water\" and the only light dies.",
       "Rell reveals herself as the wire-hand who filed the compressor priority and keeps the reader, jaw, and far junction alive on stolen current; Rhea verifies the entire feed runs through this room, and Coffey's men descend the catwalk.",
       "Miko throws the sump drain breaker, waking a dead pump that surges the stolen feed; Rell frantically bridges the reader and jaw segments to protect the far junction, and Coffey's tally hand pins Rhea at the board with a beam and declares the feed located.",
-      "Coffey's man traces the drained leak and reads Rhea's live meter needle to corner Rell against the board, learns she'll freeze before giving a name, and sends a runner up to fetch Silt/Sela Kade, the author of record, to identify the source aloud — while Rell goes strangely still at the name."
+      "Coffey's man traces the drained leak and reads Rhea's live meter needle to corner Rell against the board, learns she'll freeze before giving a name, and sends a runner up to fetch Silt/Sela Kade, the author of record, to identify the source aloud — while Rell goes strangely still at the name.",
+      "Silt was brought down to the sump and recognized Rell as her estranged sister and the true keeper of the feed, but refused to speak the name that would make Rell cargo, while Rhea laid her meter face-down and Coffey's pencil waited upstairs over the blank tape."
     ]
   }
 }
