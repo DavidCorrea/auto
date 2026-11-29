@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "at the jaw board, tried the crank and failed, Joss Hallen still cold in the shed"
+      "status": "Culvert Nine apron, wrench back on her belt, standing down rather than risk C9's receiving standing"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "hand still on the hold flimsy's nails, claim stands, queue holds"
+      "status": "Culvert Nine apron, three numbered transport seals crimped (C9-4471), holding the office-to-jaw standoff won"
     },
     {
       "name": "Saul",
@@ -683,7 +683,8 @@
       "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it.",
       "Odessa Brill came out and refused to release a canister without a trade, showed Fenn her stripped storeroom and Joss Hallen going cold on a bunk with plate 4217, then rejected his oh-eight-hundred priority number as a promise with no hands and ordered Saul to haul the jaw's manual release, while Fenn put his hand flat on the nails of his hold.",
       "Saul hauled the jaw's manual release crank and turned it, but the dead reader woke and printed a rejection — the clamp override requires a matched seal authority, which Culvert Nine does not have, so the ten good canisters remain locked in the rig.",
-      "Rhea finds the blank rig's spring brakes locked and its driveline inhibited across Culvert Nine's only lane, refuses Brill's offer to cage the brake chambers because her reader says the rig cannot move, and the reader's buffer shows the brakes were dumped by hand from the crew box at 04:19 with no key in the ignition."
+      "Rhea finds the blank rig's spring brakes locked and its driveline inhibited across Culvert Nine's only lane, refuses Brill's offer to cage the brake chambers because her reader says the rig cannot move, and the reader's buffer shows the brakes were dumped by hand from the crew box at 04:19 with no key in the ignition.",
+      "Fenn seals the blank rig with three numbered line-trust transport seals that put Culvert Nine's receiving standing at risk, so Brill backs down and Rhea is shut out of the kingpin entirely — then the dead reader logs the seal and Kettering's queue accepts it two hours and fifty minutes early."
     ]
   }
 }
