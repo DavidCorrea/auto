@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine apron, coat wrapped around Ivo's breather, caging bolt hung back on the rack, cell gauge dark"
+      "status": "flatbed cab at Culvert Nine, coatless, Ivo’s breather gauge black and cell draining"
     },
     {
       "name": "Kass",
@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "Culvert Nine apron, brake locked, Dray's book buttoned inside their coat"
+      "status": "Culvert Nine apron, mapping the paper and steel locks, with Ospina’s dead ring named as the only matched authority"
     },
     {
       "name": "Miko",
@@ -682,7 +682,8 @@
       "In the lamplight a gray-thumbed scavenger works the crank, warm off stacked and diverted cans, holding the whole queue alive by hand and clearly not expecting anyone to walk in off the line. Kass sees that the thread they've chased for weeks has been a person the entire time, sitting at the far end of the wire. Hook: the reader spits a fresh strip, the figure's head comes up, and the hand lamp swings toward the shape in the doorway."
     ],
     "events": [
-      "Kass coasts down the ore line into Culvert Nine, finds the blank rig crimped and frozen in the jaw with Ivo's respirator gauge dead in the flatbed cab, and Miko tells them the requisition reader is still printing cards with nobody at the keys."
+      "Kass coasts down the ore line into Culvert Nine, finds the blank rig crimped and frozen in the jaw with Ivo's respirator gauge dead in the flatbed cab, and Miko tells them the requisition reader is still printing cards with nobody at the keys.",
+      "Kass determined the jaw was locked by both Fenn’s nailed claim and a clamp requiring a dead Bay Four ring, while Rhea demanded action before Ivo’s respirator cell died."
     ]
   }
 }
