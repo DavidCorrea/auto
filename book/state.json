@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "print-room table at Relay Nine, plate reads L, knife half-unwrapped, owing one cut for the name Joss Hallen"
+      "status": "Relay Nine print room, plate blank, knife wrapped and set down on grease box, no letters left to cut"
     },
     {
       "name": "Halla Sim",
@@ -184,7 +184,6 @@
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "Who is sitting at the other end of the wire that keeps pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
-    "Amil Sorge's own plate reads only A and L and the knife lies flat and unpicked: what is left of them after the next cut?",
     "Ospina's seal authority is still flagged for Kettering's morning desk review — will the desk make the ring live or leave it a bracelet?"
   ],
   "facts": [
@@ -635,7 +634,8 @@
     "events": [
       "Kass positions the lamp, Ospina seats the crowbar under Tobin's yard-lacing, Beck and Wren step in as witnesses, and Tobin throws out a string of false names until Ospina begins to lever and he chokes it off.",
       "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there.",
-      "Ospina cut the old lacing and lifted plate 4409 off Tobin's chest and handed it to Voss, who pocketed it as delivery taken on his closed sale; then Tobin shouted his own chosen name, \"Vossler Kray,\" in front of Beck and Wren, binding Amil to a second cut with only one letter left on their plate."
+      "Ospina cut the old lacing and lifted plate 4409 off Tobin's chest and handed it to Voss, who pocketed it as delivery taken on his closed sale; then Tobin shouted his own chosen name, \"Vossler Kray,\" in front of Beck and Wren, binding Amil to a second cut with only one letter left on their plate.",
+      "Amil cuts the last letter L off their own plate, wraps the knife, sets it down, and Tobin's laugh dies as the name survives only in four heads."
     ]
   }
 }
