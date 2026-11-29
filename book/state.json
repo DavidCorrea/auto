@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "climbed from sump to storeroom, meter left face-down on sump bench, badge ANZ-MECH-112 visible"
+      "status": "standing between Miko and the slate, her meter still face-down on the sump bench"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "burned hand twitching, watching the two empty marks on the right"
+      "status": "Culvert Nine storeroom, at the table, uncounted and unsigned, chalk back in front of Coffey"
     },
     {
       "name": "the man in the pod",
@@ -752,7 +752,8 @@
     ],
     "events": [
       "Coffey ends the sump standoff without a name, moves the entire confrontation to the storeroom, and sets up a chalk slate offering nine warm bunks at Relay Nine by dark — the rest to the derelict queue — with Rell standing uncounted among them.",
-      "Coffey reads the deep-cold forecast and nine crew sign for the warm bunks at Relay Nine, filling the left side of the slate; five more of Brill's hungriest crew drift toward the two remaining marks on the right without speaking; Brill stays silent in the doorway, arms folded, not stopping them; Coffey waits with chalk in hand."
+      "Coffey reads the deep-cold forecast and nine crew sign for the warm bunks at Relay Nine, filling the left side of the slate; five more of Brill's hungriest crew drift toward the two remaining marks on the right without speaking; Brill stays silent in the doorway, arms folded, not stopping them; Coffey waits with chalk in hand.",
+      "Miko picked up Coffey's chalk and started signing herself onto an empty bunk line, and Rhea knocked her knuckles off the slate and argued her off it before the mark became a name."
     ]
   }
 }
