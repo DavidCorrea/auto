@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on the dead tender over the culvert cut, jaws of side-cutters set on the first brass twist of the plate wire, about to cut, wrenched right hand."
+      "status": "on dead tender at siding, plate 4409 wired, heat block dead, right hand wrenched, cutters on first brass twist, refusing to cut, gave false name Vossler Kray to Beck"
     },
     {
       "name": "Amil Sorge",
@@ -160,7 +160,7 @@
       "role": "old Marrow Cut yard rider, one of the forty parked",
       "wants": "the boy on the spur written down before the ring or the cold takes him",
       "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
-      "status": "on the grade at the foot of the ties, arms folded, staying to watch after saying the number aloud"
+      "status": "at foot of grade counting aloud, currently at ninety, watching"
     },
     {
       "name": "Beck",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "in the headlamp spill, gray-lipped and empty-handed; the Ansel Rusk pine block buttoned inside Ospina's coat"
+      "status": "on tender step with cell-less lamp base 4409, waiting for Tobin's true name, Amil's knife at shed with two letters left (A, L)"
     }
   ],
   "threads": [
@@ -580,7 +580,8 @@
       "Tobin inventories his dying tender on the dead siding — heat block nearly spent, plate drinking his chest heat, receive-only set activating on its own to broadcast his plate number with a clean signal that shouldn't be possible.",
       "Tobin hand-cranks the dead tender's engine but the cold cylinders won't catch; the missed stroke jars his collar loose and reveals ice beading on the wire's fourth eyelet, confirming the plate is drinking heat from his chest through the dead cell.",
       "Tobin attempts a momentum start down the short siding grade, but the cold engine fails to catch; he jumps clear and chocks the tender before it plunges into the washed-out culvert, wrenching his hand, and discovers a woman counting aloud from the bottom of the cut beside an unlit hand lamp scratched with plate 4409.",
-      "Tobin heard Ospina's arithmetic relayed over the receive-only set, reasoned that a plate can be logged and sold while a nameless man can't be logged at all, and set the side-cutters' jaws on the first brass twist of his plate wire, on the edge of cutting."
+      "Tobin heard Ospina's arithmetic relayed over the receive-only set, reasoned that a plate can be logged and sold while a nameless man can't be logged at all, and set the side-cutters' jaws on the first brass twist of his plate wire, on the edge of cutting.",
+      "A rider from the ditch — Beck — climbs onto Tobin's tender step with the cell-less lamp base scratched 4409, demanding Tobin speak his true name aloud before two witnesses so Amil's knife can cut it from the plate; Tobin gives his false name Vossler Kray instead, and Beck sits to wait for the real one as Cira counts from below and a second climber approaches."
     ]
   }
 }
