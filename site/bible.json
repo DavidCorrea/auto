@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on the print-room table, plate 4409 still wired by the old strand, sternum packed with tallow and a can-stock shim"
+      "status": "Relay Nine print room, plate off, chest packed and taped, no card, no name any machine will read"
     },
     {
       "name": "Amil Sorge",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "print room at Relay Nine, plate 4409 in his coat pocket beside the closed-sale stub and the last blank card"
+      "status": "print room, plate 4409 and stub and the last blank card in his coat, refused to spend it"
     }
   ],
   "threads": [
@@ -184,7 +184,8 @@
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "Who is sitting at the other end of the wire that keeps pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
-    "Ospina's seal authority is still flagged for Kettering's morning desk review — will the desk make the ring live or leave it a bracelet?"
+    "Ospina's seal authority is still flagged for Kettering's morning desk review — will the desk make the ring live or leave it a bracelet?",
+    "whoever swept the drum's stock drawer left a crescent pressed in the runner and never came in out of the cold — the last blank on the line is in Voss's coat, and the thief is still in the doorway"
   ],
   "facts": [
     "V. Ospina holds the chipped crescent die from Kettering's tool void; their live seal authority remains flagged for Kettering morning desk review.",
@@ -635,7 +636,8 @@
       "Kass positions the lamp, Ospina seats the crowbar under Tobin's yard-lacing, Beck and Wren step in as witnesses, and Tobin throws out a string of false names until Ospina begins to lever and he chokes it off.",
       "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there.",
       "Ospina cut the old lacing and lifted plate 4409 off Tobin's chest and handed it to Voss, who pocketed it as delivery taken on his closed sale; then Tobin shouted his own chosen name, \"Vossler Kray,\" in front of Beck and Wren, binding Amil to a second cut with only one letter left on their plate.",
-      "Amil cuts the last letter L off their own plate, wraps the knife, sets it down, and Tobin's laugh dies as the name survives only in four heads."
+      "Amil cuts the last letter L off their own plate, wraps the knife, sets it down, and Tobin's laugh dies as the name survives only in four heads.",
+      "Kass ran Tobin through the requisition drum by weight, palm, blank plate and pencil margin, and the machine read nothing and printed no card while the robbed stock drawer came out empty and Voss kept the last blank in his coat."
     ]
   }
 }
