@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 228001,
-  "passages": 377,
+  "words": 228506,
+  "passages": 378,
   "arcs": [
     {
       "number": 1,
@@ -482,8 +482,8 @@
       "number": 60,
       "numeral": "LX",
       "title": "The Blind Feed",
-      "words": 1107,
-      "passages": 2
+      "words": 1612,
+      "passages": 3
     }
   ]
 }

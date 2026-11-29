@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "dead relay hut on the ore line, facing Silt, holding the deferred respirator-cell strip"
+      "status": "at dead relay hut with Saul and Silt, holding a blank-author requisition strip"
     },
     {
       "name": "Miko",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "dead relay hut, reclamation and hands claims both refused, flimsy pocketed unread, no authority Silt recognizes"
+      "status": "at dead relay doorway, watching the grade, unread flimsy in pocket"
     },
     {
       "name": "Wren",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "dead relay hut on the ore line, palm flat on the wall-mounted lockout switch, crank handle released, jaw left shut"
+      "status": "still cranking boost box, refuses to sign author line, winter heat and light at stake if feed is cut"
     }
   ],
   "threads": [
@@ -687,7 +687,8 @@
     ],
     "events": [
       "Miko takes over bagging Ivo and counts his breaths aloud while Rhea stands empty-handed; the apron reader keeps printing oh-eight-hundred queue strips and Fenn crimps a fourth transport seal on the blank rig's load latch.",
-      "Fenn enters the rig in transit and takes it off Culvert Nine's resupply line while Brill refuses to mark it, Brill states the loader's rule that only a dead reader frees the hand crank, and Rhea proves the live reader is fed from up the signal trunk, putting the jaw's lock forty miles up the line."
+      "Fenn enters the rig in transit and takes it off Culvert Nine's resupply line while Brill refuses to mark it, Brill states the loader's rule that only a dead reader frees the hand crank, and Rhea proves the live reader is fed from up the signal trunk, putting the jaw's lock forty miles up the line.",
+      "Kass reads the blank author line on the false requisition strip and demands Silt countersign it, but Silt refuses to put a name in the queue while Saul warns that cutting the feed would cost the scavenger their only winter heat and light—just as a lone lamp climbs the grade toward the hut with no engine behind it."
     ]
   }
 }
