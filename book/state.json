@@ -120,7 +120,7 @@
       "role": "Kettering desk remand officer",
       "wants": "to confirm the lid-hand record and execute the coast-roster hold before the hour",
       "flaw": "treats a confirmed record as a true one",
-      "status": "confirmed Plate 4409 as freight at oh-seven-forty, now writing Sorge and Tobin as unlisted ahead of coast-roster hold"
+      "status": "standing at Relay Nine's requisition drum, flimsy inside his coat, hand out to Voss"
     },
     {
       "name": "Orlin Dray",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "at cage-tender step, barefoot, unlisted, about to ride north unless stopped"
+      "status": "held at the cage step by Coombs, tape lifted off the shim, roughly twenty-eight minutes of tallow left"
     },
     {
       "name": "Amil Sorge",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "Relay Nine apron, fraud-flagged not carded, last blank still in his coat"
+      "status": "Relay Nine apron at the drum, both hands going into separate coat pockets"
     }
   ],
   "threads": [
@@ -639,7 +639,8 @@
       "The hour hold goes live, Bale reads it from his flimsy, Coombs takes Tobin by the arm, and Tobin walks three barefoot steps to the cage-tender's threshold without a fight.",
       "Beck shouts for the first time in his life and refuses to move or hand over the gouged pine block, holding the warm grate against Coombs's raised voice, until Wren steps off the grate onto the cold steel.",
       "Wren offered herself into the cage under her existing Kettering summons without speaking her name aloud, Coombs refused the swap because the hold counts one body to one bunk, Wren stayed and took Tobin's other arm, and the stove's heat lifted the tape and started Tobin's tallow pack leaking.",
-      "Ospina, empty-handed and with nothing left to trade, put down File 2244 and made Bale look at four pieces of physical evidence — the L-stamped curl on Tobin's tape, the 61 KG ribbon, four feet of dropped blank card, and the swept drawer runner with the chipped crescent pressed in the wood — and pointed out the card is still roller-warm, so someone fed the drum inside the hour while all six of them watched the boy's chest."
+      "Ospina, empty-handed and with nothing left to trade, put down File 2244 and made Bale look at four pieces of physical evidence — the L-stamped curl on Tobin's tape, the 61 KG ribbon, four feet of dropped blank card, and the swept drawer runner with the chipped crescent pressed in the wood — and pointed out the card is still roller-warm, so someone fed the drum inside the hour while all six of them watched the boy's chest.",
+      "Bale opened the drum's feed wheel and found one sheet fed with none printed, read his own flimsy and admitted he'd written the hauler's name in the box for the party in possession, folded the paper away, and demanded Voss produce Plate 4409 or declare the confirmed record a lie about a person."
     ]
   }
 }
