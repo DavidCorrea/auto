@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine jaw apron, no clearance, respirator cell seated, glove marked with another hand's grease"
+      "status": "Culvert Nine apron, sitting on the flatbed step, Ivo breathing on his own, no clearance, tool roll spent"
     },
     {
       "name": "Kass",
@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "at dead relay hut with Saul and Silt, holding a blank-author requisition strip"
+      "status": "Culvert Nine apron, Dray's book and the margin sheet under one arm"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at the dead relay, witness mark (crescent die) on Kass's margin sheet"
+      "status": "Culvert Nine apron, carrying File 2244, no ring, pale band on the hand"
     },
     {
       "name": "Pell",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine jaw board, hold flimsy pulled, line-trust book clean, logged as air"
+      "status": "Culvert Nine jaw board, holding for oh-eight-thirty, pencil in hand over a blank line"
     },
     {
       "name": "Saul",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "at the signal trunk pedestal at the foot of the dead relay grade, feed cut, named author of record in Kass's margin"
+      "status": "Culvert Nine apron, off the trolley with a canvas bag, offering name and two witnesses"
     },
     {
       "name": "Teague",
@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": ""
+      "status": "northbound on the ore stub, empty deck, Rhea's brother logged nowhere"
     }
   ],
   "threads": [
@@ -200,7 +200,8 @@
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "iron came onto iron down the grade — a switch thrown and wheels climbing toward the dead relay",
-    "Fenn has offered to countersign a line-trust crimp break if Rhea gives her name and badge for the book — breaking it costs her the last of her standing as a mechanic, and Miko's squeeze count is running out of arm."
+    "Fenn has offered to countersign a line-trust crimp break if Rhea gives her name and badge for the book — breaking it costs her the last of her standing as a mechanic, and Miko's squeeze count is running out of arm.",
+    "somebody cut a bright stripe in the jaw's drive screw and packed it with sealed-tube grease that is neither Rhea's nor Brill's — Silt recognized the mark on Rhea's glove and said nothing"
   ],
   "facts": [
     "Kass matched the chipped crescent die to V. Ospina and linked it to the eleven short seals Nour struck full at the Anza jaw to pay Culvert Nine's resupply; Nour confessed to the arrangement.",
@@ -699,7 +700,8 @@
       "Brill destroyed the last C9-marked steel on the line by flicking crimp C9-4471 into the dark under the jaw, then struck a new trade — Rhea's word and the flatbed's winch for a day's hauling — and brought the freed crank down to the jaw's socket.",
       "Rhea gave up the tallow and graphite she was saving for the flatbed's rear bearing to pack the dry drive screw, the jaw cracked a hand's width with eleven cans shifting behind it, and Rhea found bright fresh tool marks and someone else's grease on the thread showing the screw had been turned before without Brill's leave.",
       "Rhea winched the ten good canisters out of the cracked jaw one at a time, left the runaway eleventh hissing in the pit, cut the deferred respirator cell out of the seventh can and seated it in Ivo's housing so he breathed on his own, and Culvert Nine's crew ate on the apron as a hauler came onto the ore stub switch.",
-      "The oh-eight-hundred hauler arrives with an empty deck, Fenn voids Kettering's claim as released to hands with no author of record and pulls his flimsy off the jaw board, and Teague logs him as air just as dispatch calls a second eleven-can entry with a blank author."
+      "The oh-eight-hundred hauler arrives with an empty deck, Fenn voids Kettering's claim as released to hands with no author of record and pulls his flimsy off the jaw board, and Teague logs him as air just as dispatch calls a second eleven-can entry with a blank author.",
+      "Teague hauls out empty and Rhea sits with nothing left in her roll while Brill's crew carry the ten cans into the culvert, until Kass, Ospina, and Silt coast down the grade on a pedal-rail trolley and Silt tells Fenn he has a name to say out loud."
     ]
   }
 }
