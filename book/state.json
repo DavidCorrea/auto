@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "leaving Culvert Nine's apron on the pedal-rail, climbing the ore line with Dray's book buttoned inside their coat"
+      "status": "pedal-rail PR-ANZA-03's rear bearing running hot past the second culvert, return downhill not guaranteed"
     },
     {
       "name": "Miko",
@@ -685,7 +685,8 @@
       "Kass coasts down the ore line into Culvert Nine, finds the blank rig crimped and frozen in the jaw with Ivo's respirator gauge dead in the flatbed cab, and Miko tells them the requisition reader is still printing cards with nobody at the keys.",
       "Kass determined the jaw was locked by both Fenn’s nailed claim and a clamp requiring a dead Bay Four ring, while Rhea demanded action before Ivo’s respirator cell died.",
       "Kass traced the reader’s live feed to the signal trunk and found current flowing down the ore line from the top of the grade.",
-      "Brill offered the torch and caging bolts and Fenn named the cost of C9's standing, so Kass refused to cut anything, turned Fenn's own void rule against the queue, and left for the top of the line while Ivo's breather cycled slower."
+      "Brill offered the torch and caging bolts and Fenn named the cost of C9's standing, so Kass refused to cut anything, turned Fenn's own void rule against the queue, and left for the top of the line while Ivo's breather cycled slower.",
+      "Kass pedaled forty miles up the ore line, confirmed with the test clip that the current feeding Culvert Nine's phantom queue came from above, and reached a dead relay hut that was warm, lit by a hand lamp, and running a reader and a hand-cranked boost box with nobody visible at either — where the shelf of unanswered strips held a cold-weather priority for a single respirator cell deferred to the oh-eight-hundred queue."
     ]
   }
 }
