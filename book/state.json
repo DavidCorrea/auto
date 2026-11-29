@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "storeroom floor, arms uncrossed, stockpile offered and refused, nothing left to hold the node with"
+      "status": "Culvert Nine storeroom apron, arms uncrossed, refused to name anyone to Coffey's face"
     },
     {
       "name": "Fenn",
@@ -753,7 +753,8 @@
       "Coffey closes his binder and logs Culvert Nine kept and staffed, Sela Kade and Rell entered as living crew, then pulls out onto the grade as his headlight swings onto the now-legible station and the node exists on its own terms."
     ],
     "events": [
-      "Rell reaches the dead relay junction box and grounds the source clip with her bare palm to keep Coffey's rig powered, burning her hand and lighting the junction's status green as an unknown headlight swings onto the grade."
+      "Rell reaches the dead relay junction box and grounds the source clip with her bare palm to keep Coffey's rig powered, burning her hand and lighting the junction's status green as an unknown headlight swings onto the grade.",
+      "Coffey ordered the last two slate marks filled with Rhea and the unnamed wire-hand and called the transport wagon to the storeroom ramp, but Culvert Nine's eleven stood between the cages and the door and Miko refused to sign her badge away, leaving Coffey with one mark struck and the second still blank."
     ]
   }
 }
