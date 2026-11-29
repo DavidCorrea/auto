@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "planted on grate with crowbar, dead red ring, File 2244 and chipped crescent die, refusing to leave"
+      "status": "remains on the grate with crowbar raised, her seal ring dead red and her hold voided by the drum's authority"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "shivering on grate, plate 4409 wired to sternum, wire turning green, breathing thinning"
+      "status": "shivering on the warm half of the grate, plate 4409 wired to his sternum, as the last heat card ticks toward zero"
     },
     {
       "name": "Amil Sorge",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "on Relay Nine warm grate with hand lamp and blank stock"
+      "status": "stands at Relay Nine's requisition drum on the apron, holding the last live blank cards and control of the floor's heat"
     }
   ],
   "threads": [
@@ -628,7 +628,8 @@
       "Voss holds up the sale stub — plate 4409, sold eleven months back, buyer's name his own, delivery never collected — as proof the plate is his, his own true name on the only honest record of him riding in his coat, while behind them the seized tender sits unlogged and inside the print room the drum starts up again."
     ],
     "events": [
-      "Voss confronts Ospina on Relay Nine's grate, declaring the requisition drum the only authority, while Ospina refuses to yield the floor and Tobin shivers with his plate wired to his chest."
+      "Voss confronts Ospina on Relay Nine's grate, declaring the requisition drum the only authority, while Ospina refuses to yield the floor and Tobin shivers with his plate wired to his chest.",
+      "Voss shows Ospina the requisition drum and reveals that Relay Nine's last live heat card is about to expire, taking the grate's warmth with it."
     ]
   }
 }
