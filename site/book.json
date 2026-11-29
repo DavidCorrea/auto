@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 223362,
-  "passages": 369,
+  "words": 223690,
+  "passages": 370,
   "arcs": [
     {
       "number": 1,
@@ -470,6 +470,13 @@
       "title": "The Dead Relay",
       "words": 4254,
       "passages": 6
+    },
+    {
+      "number": 59,
+      "numeral": "LIX",
+      "title": "The Brother's Breath",
+      "words": 328,
+      "passages": 1
     }
   ]
 }
