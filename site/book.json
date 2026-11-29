@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 278451,
-  "passages": 463,
+  "words": 279143,
+  "passages": 464,
   "arcs": [
     {
       "number": 1,
@@ -598,8 +598,8 @@
       "number": 74,
       "numeral": "LXXIV",
       "title": "Eleven Cans and an Empty Apron",
-      "words": 590,
-      "passages": 1
+      "words": 1282,
+      "passages": 2
     }
   ]
 }
