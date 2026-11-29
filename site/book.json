@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 161292,
-  "passages": 261,
+  "words": 161537,
+  "passages": 262,
   "arcs": [
     {
       "number": 1,
@@ -344,8 +344,8 @@
       "number": 42,
       "numeral": "XLII",
       "title": "Peach-Pit Dot",
-      "words": 1247,
-      "passages": 2
+      "words": 1492,
+      "passages": 3
     }
   ]
 }
