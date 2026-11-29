@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "climbing grade toward siding, counting ties from sixty-one, margin sheet with false name Vossler Kray, dispatcher's ground active while on ties"
+      "status": "on dispatcher's ground at siding, margin sheet in hand, pencil ready, Ospina approaching"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "climbing grade behind Kass, faster, silent, carrying crowbar and File 2244, ring steady red, File live on reader"
+      "status": "climbing ties toward siding, crowbar in hand, ring dead red, pine block with true name buttoned in coat"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on dead coast tender at siding, plate 4409 wired, heat block dead, crank across knees, refusing to cut wire, waiting for true name"
+      "status": "gray-lipped, wired in dead cab, plate 4409 at sternum, crank unused"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on tender step with cell-less lamp base 4409, waiting for Tobin's true name, Amil's knife at shed with two letters left (A, L)"
+      "status": "on tender step with cell-less lamp base (4409), knows sheet is blank/false, warns about Amil's knife rule"
     }
   ],
   "threads": [
@@ -556,7 +556,8 @@
       "chapterSummaries": [
         "Tobin's coast tender coughed itself down to a crawl on the north grade, so he took the rusted siding off the main, shut the engine jaw by jaw to hoard the last of the heat block, and sat freezing with plate 4409 wired to his chest and the canvas collar frozen to the steel. He swore off the third start, then heard a rail tick behind him and unclipped the wooden crank anyway. A headlamp came up the main line behind the spur switch, white and fast, while the cherry dot at the block's center guttered.",
         "At the foot of the grade Kass proved Ospina's seal ring dead and its File 2244 void, refused the crescent die offered for her margin sheet, and wrote Tobin into the margin as crew with the witness line blank. Ospina took up a crowbar and started up the ties toward the siding, quoting ninety minutes for a wired man, while a voice down the line told Kass the book takes whatever name she gives it. Then a blank-plated rig with no transponder stopped level with her spike and held, and she chalked it holding the main.",
-        "Kass held the sealed blank rig on her spike, refused Ospina's trade, and Beck came out of the dark with Amil's pine block, which Ospina buttoned inside her coat. Then Kass stepped off the tie and lost all of it: Ospina hung File 2244 through the spike's eye, her chalk flaked off the rail web, and the pedal-rail ran itself into the dark. She is one tie short of the culvert mouth with no ground, no sheet, no way down, Cira saying the boy's ninety minutes are already behind him, and the count resuming at sixty-one."
+        "Kass held the sealed blank rig on her spike, refused Ospina's trade, and Beck came out of the dark with Amil's pine block, which Ospina buttoned inside her coat. Then Kass stepped off the tie and lost all of it: Ospina hung File 2244 through the spike's eye, her chalk flaked off the rail web, and the pedal-rail ran itself into the dark. She is one tie short of the culvert mouth with no ground, no sheet, no way down, Cira saying the boy's ninety minutes are already behind him, and the count resuming at sixty-one.",
+        "In \"Cold Iron,\" Tobin's coast tender died for good on the siding — the heat block guttered from a cherry dot to a dead pinhead, the cold cylinders kicked the crank back on every stroke, and he chose to keep plate 4409 wired to his chest rather than snip the wire or burn his last start on twenty minutes of warmth. Beck climbed onto the tender step with the cell-less lamp base and sat waiting for the true name, Cira's count stopped dead at ninety-nine in the cut below, and Kass came up the ties counting them one by one with Ospina climbing silent and faster behind her, crowbar in hand."
       ],
       "summary": "",
       "isClosed": false,
@@ -565,25 +566,18 @@
   ],
   "chapter": {
     "arc": 8,
-    "number": 45,
-    "title": "Cold Iron",
+    "number": 46,
+    "title": "The Name on the Sheet",
     "beats": [
-      "Tobin takes stock in the dead tender's cab on the siding: the heat block down to a peach-pit dot, the cell sewn in his coat lining spent (a cell holds a rider's plate warm; when it dies the plate starts drinking heat out of the chest it's wired to), a day and a half of water, a wooden hand crank, and a set that only receives. He says the rule out loud like a litany — three starts in a block, two spent, and a start only counts when it catches — and the set clicks on with nobody keying it and a flat voice reads him a number that isn't on any schedule.",
-      "He hand-cranks: wooden crank on the brass post, flywheel spun up, two strokes and a miss, because cold cylinders are cold iron and the iron takes its share before any fuel catches. Nothing spent, nothing caught, and the dot shrinks to a pinhead for his trouble; he tells the engine precisely what he thinks of it. The miss jars his collar loose and shows ice beaded on the fourth eyelet of the wire — the wire is the leak, and it's leaking him.",
-      "He tries to cheat the block with the grade — a momentum start, letting the wheels turn the engine instead of the iron — and finds the siding's fall is thirty feet of rail ending over a washed-out culvert, with the switch frozen in the position he threw it. He rolls the tender down anyway, gets no speed worth the name, jumps and chocks it before it drops into the cut, and wrenches his hand doing it. From the bottom of the cut the counting is closer, and there's a hand lamp down there with nothing burning in it.",
-      "Ospina's arithmetic reaches him secondhand over the receive-only set: at the bell everything standing on the block goes into the queue as unclaimed, riders included, and cargo at least gets a bunk with a name on a board. Tobin, who has been a line item before, works out the real rule and says it flat — no plate, no log, and nobody writes down a man they can't write, so no bunk, no margin, no door with his name on it; a plate can be entered, and an entered plate can be sold. He takes the side-cutters out of the tool roll and sets the jaws on the first twist of brass.",
-      "The rider from the ditch comes up out of the dark carrying the cell-less lamp base with 4409 scratched into it, counting under their breath, and asks for the name wired to Tobin's chest — not to log it, to hear it said out loud, because a name spoken in front of two witnesses can be cut off the chest it sits on, and Amil's knife is down the line with two letters left on it. Tobin gives them Vossler Kray, which is already spent and worthless to everybody, and the rider sits down on the tender's step to wait for the real one.",
-      "Tobin weighs the cut out loud with the rider as his straight man: nameless and free to freeze in a ditch, or wired and haulable and maybe warm. He names the third option he isn't taking — lay the plate flat on the iron and let it drink the last of the block's heat for twenty more minutes, paid for with the one start he hasn't spent — then puts the cutters away, cuts the frozen canvas at his throat instead so he can breathe, and says a hook in the chest beats a warm bunk with no name on the door.",
-      "He keeps the plate and waits: crank across his knees, the pinhead left in the iron as the turn he hasn't spent, the rider told to count all it likes. The counting stops mid-number — then starts over at sixty-one in a woman's voice coming up the ties, counting out loud what matters, with a second set of boots climbing faster somewhere below her."
+      "Kass counts her last tie onto the siding and plants her boots on the dispatcher's ground — the stretch of rail a dispatcher holds only while standing on it — chalking the web to claim it; she reaches the chocked tender to find Tobin gray-lipped and wired in the dead cab and Beck on the step, who tells her before she asks that her margin sheet's witness line is still blank and the only name on it is a false one.",
+      "Ospina comes up the final ties onto the siding, seal ring glowing a steady dead red (no legal hold left), File 2244 live on the reader, crowbar loose in one fist; she doesn't swing yet — she reads Tobin the clause off her own file, that at the bell a body wired to a plate and unclaimed is entered as cargo, and cargo at least draws a bunk, so she's offering him the warm version of the ditch one last time.",
+      "From the cab Tobin throws Ospina the false name, Vossler Kray, and dares her to write it; she won't, because a false name won't match the brass plate keyed to his sternum and won't hold an entry, and she says only a true name moves a wired man — then turns her flat gaze on Kass, the only one there who can put down a name that stays put.",
+      "Kass works the squeeze out loud, sharp even as her fingers go numb: her live dispatch can list the rider as living crew and a dead red ring can't override it, but she needs his true name to do it, and the only true name in reach is cut into the pine block Ospina has buttoned inside her coat — and any true name spoken before two witnesses wakes Amil's knife, so she can't just make the kid say it either.",
+      "Ospina stops waiting; she sets the crowbar's claw against the brass twist at Tobin's sternum, where the wire drinks the last of his heat, and gives Kass the choice plain — speak the rider's true name into the open and let her live reader catch it as cargo, or hold her tongue and watch Ospina write him into the book herself — with the bell somewhere under the wind and Beck the only witness near enough to sign either line.",
+      "Ospina's voice goes up with the crowbar, and Beck, who folds the instant a voice rises, breaks — blurting that there's a name cut in the block and the receive-only set is already reading it into the cab — as Kass's pencil hits the sheet, one breath left to write Tobin down as crew before the loose name becomes cargo."
     ],
     "events": [
-      "Tobin inventories his dying tender on the dead siding — heat block nearly spent, plate drinking his chest heat, receive-only set activating on its own to broadcast his plate number with a clean signal that shouldn't be possible.",
-      "Tobin hand-cranks the dead tender's engine but the cold cylinders won't catch; the missed stroke jars his collar loose and reveals ice beading on the wire's fourth eyelet, confirming the plate is drinking heat from his chest through the dead cell.",
-      "Tobin attempts a momentum start down the short siding grade, but the cold engine fails to catch; he jumps clear and chocks the tender before it plunges into the washed-out culvert, wrenching his hand, and discovers a woman counting aloud from the bottom of the cut beside an unlit hand lamp scratched with plate 4409.",
-      "Tobin heard Ospina's arithmetic relayed over the receive-only set, reasoned that a plate can be logged and sold while a nameless man can't be logged at all, and set the side-cutters' jaws on the first brass twist of his plate wire, on the edge of cutting.",
-      "A rider from the ditch — Beck — climbs onto Tobin's tender step with the cell-less lamp base scratched 4409, demanding Tobin speak his true name aloud before two witnesses so Amil's knife can cut it from the plate; Tobin gives his false name Vossler Kray instead, and Beck sits to wait for the real one as Cira counts from below and a second climber approaches.",
-      "Tobin refuses to cut his plate wire, rejects the third option of burning his last start for twenty minutes of heat, cuts his frozen collar open to breathe, and declares he'd rather keep the plate wired to his chest than be nameless in a warm bunk.",
-      "Tobin keeps plate 4409 and waits in the dead tender while Cira's counting stops at ninety-nine in the cut below, and Kass begins climbing the grade counting ties from sixty-one, with Ospina climbing faster and silent behind her, ring steady red and File 2244 live."
+      "Kass reaches the siding, reclaims dispatcher's ground by chalking the rail, finds Tobin dying in the cold cab with plate 4409 wired to his chest, and learns from Beck that her margin sheet's witness line is blank with only a false name entered — while Ospina climbs the ties behind her carrying the pine block with Tobin's true name."
     ]
   }
 }
