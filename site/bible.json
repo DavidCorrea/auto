@@ -209,6 +209,14 @@
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
       "status": "severely burned hand, unconscious, now logged as living crew Rell Kade at Culvert Nine sump junction"
+    },
+    {
+      "name": "Coast Puller",
+      "pronouns": "she/her",
+      "role": "coast roster division clerk sent by Adisa Bale",
+      "wants": "pull Culvert Nine's book to Kettering desk to resolve the Ansel Rusk discrepancy",
+      "flaw": "treats nodes as paperwork problems and people as lines on a clipboard",
+      "status": ""
     }
   ],
   "threads": [
@@ -756,7 +764,8 @@
       "Rell is pulled from the copper bus with a bonding jumper, her hand severely burned, and carried to the hatch where Fenn enters her as living crew with Silt providing her full name Rell Kade, countersigned by Saul and Miko, changing the sump feed status from unaccounted to accounted — Rell loses consciousness under the weight of a name she never chose.",
       "Brill opens the storeroom and lets Fenn write the full stockpile — including hidden protein, fuel, and a stolen medical kit — into the node's book, trading Culvert Nine's invisibility for a fed, staffed record; Fenn closes the book, report ready to file.",
       "Fenn transmits the full Culvert Nine report to Kettering — eleven crew names, both Kades, the complete storeroom inventory, and Marshal Coffey's ruling — knowingly ending their seven-year spotless record to make the node legible and fed.",
-      "The sump hatch reader prints a second name — Ansel Rusk, plate 4409, northbound Anza, oh-eight-hundred queue entry, sourced from Relay Nine's requisition drum with Adisa Bale's voided hold noted — while an unknown white headlight approaches fast from the north up the ore stub."
+      "The sump hatch reader prints a second name — Ansel Rusk, plate 4409, northbound Anza, oh-eight-hundred queue entry, sourced from Relay Nine's requisition drum with Adisa Bale's voided hold noted — while an unknown white headlight approaches fast from the north up the ore stub.",
+      "A coast puller sent by Adisa Bale arrives at Culvert Nine in a plate-less rig and demands the node's book for Kettering desk confirmation, threatening to leave the node erased if the book isn't surrendered by oh-eight-thirty."
     ]
   }
 }

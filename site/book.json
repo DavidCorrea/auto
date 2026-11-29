@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 255668,
-  "passages": 425,
+  "words": 256574,
+  "passages": 426,
   "arcs": [
     {
       "number": 1,
@@ -537,8 +537,8 @@
       "number": 67,
       "numeral": "LXVII",
       "title": "Fed, and Named",
-      "words": 2175,
-      "passages": 4
+      "words": 3081,
+      "passages": 5
     }
   ]
 }
