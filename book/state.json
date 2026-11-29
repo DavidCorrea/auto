@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on dispatcher's ground at foot of grade, margin active, spike holding, blank rig chalked held on main line"
+      "status": "on dispatcher's ground at spike, margin live, holding radio mic unkeyed, refusing to step down"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "thirty yards up grade on ties, crowbar in hand, seal authority ring steady red, File 2244 void, moving toward Tobin's siding"
+      "status": "on the blank rig's walkway at ground nine, holding a Kettering manifest form and a crowbar, seal ring steady red, offering Kass a trade"
     },
     {
       "name": "Pell",
@@ -578,7 +578,8 @@
     ],
     "events": [
       "Kass inspects the blank-plated ghost rig stopped on her chalk mark from the ballast, finds its brake pawl sealed with a lead-and-wire seal she has no authority to cut, and chalks it held on her ground without boarding it.",
-      "Kass examines the sealed rig from ballast level, discovering a fresh left-handed seal twist (not standard for any yard on the line) and a warm hand lamp in the empty crew box, while an unknown voice on the radio claims desk authority and demands she release the rig."
+      "Kass examines the sealed rig from ballast level, discovering a fresh left-handed seal twist (not standard for any yard on the line) and a warm hand lamp in the empty crew box, while an unknown voice on the radio claims desk authority and demands she release the rig.",
+      "Ospina returns from the switch stand and offers Kass a Kettering manifest form to write Tobin as cargo, explaining the desk's arithmetic: at the next bell the blocked main clears and everything on it becomes unclaimed salvage, so writing the boy as cargo gets him a bunk and Kass a warm ride south."
     ]
   }
 }

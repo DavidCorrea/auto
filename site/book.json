@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 167865,
-  "passages": 273,
+  "words": 168465,
+  "passages": 274,
   "arcs": [
     {
       "number": 1,
@@ -358,8 +358,8 @@
       "number": 44,
       "numeral": "XLIV",
       "title": "Abandoned Ground",
-      "words": 845,
-      "passages": 2
+      "words": 1445,
+      "passages": 3
     }
   ]
 }
