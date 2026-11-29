@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "manifest destroyed; belief that the roster will summon rescue is broken."
+      "status": "hand flat on unburned slate, manifest ash, faith in desk/sweep broken, cooler now dark"
     },
     {
       "name": "Adisa Bale",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "sitting by Voss’s cage, having delivered her needle"
+      "status": "on floor by Voss’s cage, rejecting half-measures, fire-striker still on cab hook"
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "briefly warmed, still breathing shallow and fast"
+      "status": "breathing shallow and fast, lips gray, still on bottom bunk"
     },
     {
       "name": "Ferry",
@@ -240,7 +240,7 @@
       "role": "old man in the cooler",
       "wants": "a bunk and to be left alone about the name he gave",
       "flaw": "gives a false name to anyone with a slate, then can't remember which false one he used",
-      "status": "gave up his spare coat, shivering without it"
+      "status": "gave spare coat, now colder without it, on upper bunk"
     }
   ],
   "threads": [
@@ -828,7 +828,8 @@
     "events": [
       "Coombs signals an idling ghost train outside, realizes it is unmanned and will not stop, and turns to find Nix breathing shallow and fast as his blue-pin lamp sputters.",
       "Ferry gives Coombs his spare coat to burn for heat, which buys only a minute of warmth before the lamp dies lower than before, and Neve needles Coombs that he bought a minute, not dawn.",
-      "Coombs burns his eleven-year manifest for a brief flare, then admits aloud that the roster never kept anyone alive and no desk is coming."
+      "Coombs burns his eleven-year manifest for a brief flare, then admits aloud that the roster never kept anyone alive and no desk is coming.",
+      "Coombs scorches but does not burn his chalk slate, leaving Neve to call it a half-measure while the hauler’s light stops cycling and the lamp dies."
     ]
   }
 }

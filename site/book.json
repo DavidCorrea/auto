@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 264760,
-  "passages": 440,
+  "words": 265234,
+  "passages": 441,
   "arcs": [
     {
       "number": 1,
@@ -564,8 +564,8 @@
       "number": 70,
       "numeral": "LXX",
       "title": "What They Can Burn",
-      "words": 1463,
-      "passages": 3
+      "words": 1937,
+      "passages": 4
     }
   ]
 }
