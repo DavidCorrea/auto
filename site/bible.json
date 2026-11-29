@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "standing in the cooler's rear doorway, hand skinned, four names written and filed"
+      "status": "inside the stalled cooler on Spur Seven-Eleven, door wedged from the inside, an unburned stub with his own given name and a plate number in his shirt pocket"
     },
     {
       "name": "Adisa Bale",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "coatless on the half-lowered ramp between the cold-sweep rig and the cooler, off all rosters"
+      "status": "gone north into the open drift past the unknown rig, nameless, boarded nothing"
     },
     {
       "name": "Silt",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "taking the lower bunk beside Nix, logged warm, not resisting"
+      "status": "lower bunk beside Nix, logged warm, wedge within reach and left alone"
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "breathing warm on lower bunk under Ferry's coat"
+      "status": "lower bunk under Ferry's coat, breathing easy, four marks scratched in the window frost"
     },
     {
       "name": "Ferry",
@@ -240,7 +240,7 @@
       "role": "old man in the cooler",
       "wants": "a bunk and to be left alone about the name he gave",
       "flaw": "gives a false name to anyone with a slate, then can't remember which false one he used",
-      "status": "steady on upper bunk"
+      "status": "upper bunk, steady, answering to Ferry"
     }
   ],
   "threads": [
@@ -830,7 +830,8 @@
     "events": [
       "The unlit ghost rig bridged the gap between Coffey's rig and the cooler with its ramp while Coffey ordered Coombs to seal the door on Voss; an amber status lamp snapped on inside the dark crew box, the ramp jammed halfway, and something inside moved without coming out.",
       "Coombs refused both to seal Voss out and to re-cage him, cited Coffey's own consolidation rule that an unprovable man off roster is a departure and not a discrepancy, and Coffey conceded, taking the four names on the thermal slip and clipping the curl into the roster housing as Nix asked whether Voss was on it.",
-      "Voss walked past the unknown rig into the open drift without boarding, and Coffey's cold-sweep rig pulled away, leaving Coombs alone at the cooler door."
+      "Voss walked past the unknown rig into the open drift without boarding, and Coffey's cold-sweep rig pulled away, leaving Coombs alone at the cooler door.",
+      "Coombs shuts and wedges the cooler from the inside with the four logged, watches Voss and the unknown rig vanish north, and finds one unburned stub in the ash cup bearing his own given name and a plate number, which he pockets instead of burning."
     ]
   }
 }

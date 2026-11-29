@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 275867,
-  "passages": 459,
+  "words": 276717,
+  "passages": 460,
   "arcs": [
     {
       "number": 1,
@@ -585,8 +585,8 @@
       "number": 73,
       "numeral": "LXXIII",
       "title": "One More Night",
-      "words": 1692,
-      "passages": 3
+      "words": 2542,
+      "passages": 4
     }
   ]
 }
