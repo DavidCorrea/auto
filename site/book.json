@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 233996,
-  "passages": 386,
+  "words": 234738,
+  "passages": 387,
   "arcs": [
     {
       "number": 1,
@@ -489,8 +489,8 @@
       "number": 61,
       "numeral": "LXI",
       "title": "The Unload",
-      "words": 2368,
-      "passages": 4
+      "words": 3110,
+      "passages": 5
     }
   ]
 }
