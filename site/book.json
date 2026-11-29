@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 196270,
-  "passages": 324,
+  "words": 196519,
+  "passages": 325,
   "arcs": [
     {
       "number": 1,
@@ -415,6 +415,13 @@
       "title": "The Cage at the Door",
       "words": 2910,
       "passages": 6
+    },
+    {
+      "number": 52,
+      "numeral": "LII",
+      "title": "Brass Has Never Asked",
+      "words": 249,
+      "passages": 1
     }
   ]
 }
