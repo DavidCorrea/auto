@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "sump room, standing between the tally beam and Rell, meter set face-down on the bench"
+      "status": "climbed from sump to storeroom, meter left face-down on sump bench, badge ANZ-MECH-112 visible"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "in the dry sump room, drained the flooded hall on the SUMP DRAIN pump, burned hand won't fully close"
+      "status": "in storeroom, burned hand cradled against ribs, standing before the chalk slate"
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "in storeroom doorway, arms folded, ten full notches, refused trade"
+      "status": "in storeroom doorway, arms folded, ten notches on door plate, not moving to the slate"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine storeroom, pencil capped, spoken the hard number aloud (eleven mouths, nine bunks), spotless-record creed cracked"
+      "status": "at table's far end, pencil capped, record cracking"
     },
     {
       "name": "Saul",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "on Culvert Nine apron, scatter order declared, nine bunks at Relay Nine offered, two remainder unassigned"
+      "status": "roster binder and chalk slate deployed on storeroom table, nine marks left / two marks right, offering warm bunks at Relay Nine by dark"
     },
     {
       "name": "Rell",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "cornered at the sump board in Culvert Nine's dry sump room, source clip in fist, recognized aloud by her sister Silt but still unnamed"
+      "status": "marched from sump to storeroom, still uncounted and unlogged, source clip in fist, standing between Coffey's tally men"
     }
   ],
   "threads": [
@@ -730,7 +730,8 @@
       ],
       "chapterSummaries": [
         "Dawn: Silt said \"Sela Kade\" aloud before Fenn and two witnesses, and Culvert Nine's dead reader woke on twelve volts of clean sine off a line Rhea had cut, printed the name, and pushed it down the stub until every node answered. Marshal Coffey's runner parked on air brakes: nine bunks on a warm roster at Relay Nine, or a derelict-leaning ruling. Brill named nobody, Fenn wrote their first name on a node they meant to keep, and the jaw fed out a blank inch of tape.",
-        "Coffey ruled Culvert Nine a consolidation candidate — scatter the crew onto Relay Nine's nine warm bunks by dark or the stock rides the derelict queue — and Brill named nobody, so Fenn broke a career of silence to say the hard number aloud: eleven mouths, nine bunks, two left on the grade. Rhea, paying her winch debt in the jaw, found fresh hand-warm sealed-tube grease on the drive screw and the ladder rung and watched a point of light wink out in the flooded pump hall as the runner's air brakes sighed down to silence."
+        "Coffey ruled Culvert Nine a consolidation candidate — scatter the crew onto Relay Nine's nine warm bunks by dark or the stock rides the derelict queue — and Brill named nobody, so Fenn broke a career of silence to say the hard number aloud: eleven mouths, nine bunks, two left on the grade. Rhea, paying her winch debt in the jaw, found fresh hand-warm sealed-tube grease on the drive screw and the ladder rung and watched a point of light wink out in the flooded pump hall as the runner's air brakes sighed down to silence.",
+        "In Culvert Nine's drained sump, Rhea and Miko rousted Rell, the wire-hand keeping the node's reader, jaw, and the line's far junction alive on two hundred milliamps of stolen current, but Coffey's tally men traced the leak down and cornered her against the board. Silt was hauled in to name the source's author and refused, so Rhea laid her meter face-down and put herself between the tally beam and Rell while the marshal's pencil hung capped above a blank inch of tape."
       ],
       "summary": "",
       "isClosed": false,
@@ -739,23 +740,18 @@
   ],
   "chapter": {
     "arc": 11,
-    "number": 64,
-    "title": "The Sump",
+    "number": 65,
+    "title": "The Chalk Slate",
     "beats": [
-      "Rhea lowers off the ladder into thigh-deep black water to find who packed the grease before Coffey's men trace it; bored, rib-broken Miko follows against her advice. The grease trail runs hand-warm bracket to bracket, Rhea's meter catches a phantom draw on a conduit she taped dead, and the trail ends at a bulkhead ajar, warm air humming behind it — Miko already through.",
-      "Inside a dry sump room kept pumped — a cot, tallow, cells racked like eggs, a can of the bright-striped grease — Miko grabs a live busbar to prove it's real and Rhea hauls her back as current bites. Rhea works the rule: the room steals current drawn so thin no desk meter reads past \"unaccounted.\" A voice: \"You're standing in my water.\" The single LED dies.",
-      "Rell the wire-hand kills their lamp by tripping a splice only she owns, then shows on the live board that she keeps the reader, the jaw, and the far junction running — Rhea knows her as the hand that filed the compressor priority she never traded for. But Rell won't be a line item: \"count me and I'm cargo.\" Rhea trusts the gauge, clips her meter to the source, needle confirms the whole feed is this room — boots hit the catwalk.",
-      "Rhea grasps Rell's current reaches the far junction that moves ghost rigs the length of the line, and Rell moves to kill every light and be a ghost. But Miko, hurting and bored, pulls a jumper to see what it runs — a dead pump roars awake, bulbs blaze, and Rell's frantic reroute to bury the surge lights Rhea's clipped meter like a flare. The tally hand's beam pins Rhea: \"the feed ends here.\"",
-      "Coffey's men follow the current into the sump; Rell kills all light to vanish, but Rhea's live meter and the raw current in the water give her up, and they corner her against the board. The turn lands — the thief is a woman living in the dark who keeps the node alive and will take the cold before a name. The marshal's man, seeing a name would make her scatterable, sends up for the author of record to ID her source.",
-      "Silt is dragged to the flooded lip with the canvas bag to name the feed's source, and the earlier silence pays off — Silt knew the bright-striped grease was her sister's and held her tongue to shield her. Rell and Sela Kade, estranged sisters, see each other in the dark. The wire-hand who'd rather be no one is seen; upstairs Coffey's pencil hovers over the blank inch of tape, a name one word away."
+      "The sump standoff ends without the name — Silt still won't say it — and Coffey, done bargaining with one stubborn woman, has his tally men bring the whole sump up to the storeroom, where he lays his rosters and a chalk slate on the table: nine warm bunks at Relay Nine by dark, the rest to the derelict queue, Rell marched up among them and still uncounted.",
+      "Coffey reads the deep-cold forecast aloud and works the room — the bunks are warm, fed by the clock, a name on a board nobody can sell — and Brill's coldest, hungriest crew begin drifting toward the chalk.",
+      "Miko, burned hand won't close and ribs screaming, picks up the chalk and hovers over an empty bunk line — three meals and off this rock before winter — nearly signing just to feel something, until Rhea knocks her knuckles off the slate.",
+      "Coffey turns to Silt and names his price: give up the feed-thief as cargo and he logs the node staffed instead of derelict, sparing the crew the grade — hold your tongue and the two without bunks freeze out on it; Silt, nine years from the sister she only just found, won't spend her.",
+      "Brill cracks — watching her own people reach for the cages, she breaks the rule she built her whole invisible life on and moves to trade the skimmed storeroom, ten full notches, to keep Culvert Nine off every book, and Saul plants himself between her and the stock.",
+      "Cornered, all three doors closing at once — named, traded, or scattered — Rell refuses the count one last time and bolts from the storeroom up the line toward the dead junction where her current keeps the switches warm, and behind her the far junction that lights Coffey's own rig begins to cool."
     ],
     "events": [
-      "Rhea and Miko descend into the flooded pump hall following a trail of fresh sealed-tube grease and a phantom current draw, discovering an unmarked bulkhead door standing open with warm, grid-quality air spilling out, and Miko slips inside ahead of her.",
-      "Rhea and Miko enter a dry sump room powered by stolen grid-quality current; Miko grabs a live busbar and gets held by current, Rhea pulls her free and reads the draw — two hundred milliamps clean sine, thin enough to read as \"unaccounted\" on desk meters — then a voice from the dark says \"You're standing in my water\" and the only light dies.",
-      "Rell reveals herself as the wire-hand who filed the compressor priority and keeps the reader, jaw, and far junction alive on stolen current; Rhea verifies the entire feed runs through this room, and Coffey's men descend the catwalk.",
-      "Miko throws the sump drain breaker, waking a dead pump that surges the stolen feed; Rell frantically bridges the reader and jaw segments to protect the far junction, and Coffey's tally hand pins Rhea at the board with a beam and declares the feed located.",
-      "Coffey's man traces the drained leak and reads Rhea's live meter needle to corner Rell against the board, learns she'll freeze before giving a name, and sends a runner up to fetch Silt/Sela Kade, the author of record, to identify the source aloud — while Rell goes strangely still at the name.",
-      "Silt was brought down to the sump and recognized Rell as her estranged sister and the true keeper of the feed, but refused to speak the name that would make Rell cargo, while Rhea laid her meter face-down and Coffey's pencil waited upstairs over the blank tape."
+      "Coffey ends the sump standoff without a name, moves the entire confrontation to the storeroom, and sets up a chalk slate offering nine warm bunks at Relay Nine by dark — the rest to the derelict queue — with Rell standing uncounted among them."
     ]
   }
 }
