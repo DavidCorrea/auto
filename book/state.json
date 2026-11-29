@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at storeroom threshold, recognizes the gray-green grease on the hinges, silent about Silt's mark"
+      "status": "winch debt paid, still barred from relay work under Paragraph nine, recognized Silt's grease on her glove."
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Culvert Nine storeroom, at the table, uncounted and unsigned, chalk back in front of Coffey"
+      "status": "remained Culvert Nine's provisional loader, refused the warm cage, chalk dust on her cuffs."
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "at storeroom door, invisibility broken, node's secrets now on record"
+      "status": "stockpile inventoried and legible, invisibility broken, node kept but seen."
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "clearance and spotless record forfeit; report filed, desk will pull badge by supper"
+      "status": "report filed to Kettering, spotless record broken, badge to be pulled by supper."
     },
     {
       "name": "Saul",
@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "cage tender at the Relay Nine apron with Voss inside, nine bunks and five bodies, Tobin and Beck logged on his chalk slate."
+      "status": "northbound on the ore stub in the coast cooler, five bodies in nine bunks, cage latched, heat block reading full"
     },
     {
       "name": "Adisa Bale",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "logged Culvert Nine kept and staffed and pulled out north up the ore stub"
+      "status": "logged Culvert Nine kept and pulled his rig north up the ore stub."
     },
     {
       "name": "Rell",
@@ -217,23 +217,41 @@
       "wants": "pull Culvert Nine's book to Kettering desk to resolve the Ansel Rusk discrepancy",
       "flaw": "treats nodes as paperwork problems and people as lines on a clipboard",
       "status": "took Culvert Nine's printed Ansel Rusk card (plate 4409) from the blank-stock drawer and rode north to Kettering at oh-eight-oh-nine, leaving Fenn's book behind"
+    },
+    {
+      "name": "Neve",
+      "pronouns": "she/her",
+      "role": "runner who has slipped every cage Coombs ever built",
+      "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
+      "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
+      "status": ""
+    },
+    {
+      "name": "Nix",
+      "pronouns": "he/him",
+      "role": "boy runner, twelve, coast-roster property",
+      "wants": "a warm bunk with his count chalked on a slate",
+      "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
+      "status": ""
+    },
+    {
+      "name": "Ferry",
+      "pronouns": "he/him",
+      "role": "old man in the cooler",
+      "wants": "a bunk and to be left alone about the name he gave",
+      "flaw": "gives a false name to anyone with a slate, then can't remember which false one he used",
+      "status": ""
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
-    "somebody cut a bright stripe in the jaw's drive screw and packed it with sealed-tube grease that is neither Rhea's nor Brill's — Silt recognized the mark on Rhea's glove and said nothing",
-    "Kettering desk receives Culvert Nine's irregular file — medical kit serial KTR-MED-7744, Marrow Cut condensate trade, Rhea's Paragraph nine surrender, two Kades on one current — and must decide what to flag, pursue, or bury",
     "The line has printed Ansel Rusk's name at two nodes (Relay Nine and Culvert Nine) with conflicting statuses — claimed as living crew at Relay Nine, flagged contested with File 2244 active at Culvert Nine — and an unknown rig approaches from the north on the ore stub.",
-    "the Ansel Rusk card rides north under the coast puller's clip to be matched against Tobin's body at Relay Nine, and Culvert Nine's now-legible records can be pulled from the open blank-stock drawer by anyone"
+    "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
+    "The name Ansel Rusk, printed as living crew at Relay Nine and flagged contested at Culvert Nine, its single printed card now riding north to Kettering in a coast puller's clip.",
+    "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
+    "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on"
   ],
   "facts": [
-    "Miko Keres wrote her real name on Culvert Nine’s storeroom board and is its station loader, badge C9-047, after burning her last two coast tickets in the stove.",
-    "Odessa Brill cut C9 into Culvert Nine’s door plate and tally steel, matching Nour’s eleven short seals and notching all eleven strikes full at Culvert Nine.",
-    "Ten canisters were received good and one spoiled; the blank rig remains locked in Culvert Nine’s jaw as unclaimed Anza salvage with its hand lamp burning.",
-    "Culvert Nine’s dead reader woke and logged the blank rig, eleven canisters received C9, and Anza salvage into Kettering’s oh-eight-hundred queue on a wire no one at Culvert Nine had cut.",
-    "Saul erased “M. Varel” and rewrote “Miko Keres” on the manifest sheet, leaving it clipped to the board.",
-    "Kass repaired PR-ANZA-03’s bearing with graphite, tallow, and a C9-047 washer; Miko says it will cook again past the second culvert.",
-    "Kass wrote herself into Dray's book as Marrow Cut's dispatcher; the book rides with the dispatcher and the dispatcher rides with the book.",
     "Halla Sim is wired to plate 4412 and ran north to Anza with ten cans and a yard seal under Kass's run entry.",
     "Tobin walked onto the white spur with two days' water and no plate; Kass entered him in the margin as south, white spur, two days' water, no return.",
     "Miko Keres is written on Culvert Nine's storeroom board in pencil by Saul's manifest sheet; she is provisional, not sold, with no badge and no plate.",
@@ -266,7 +284,14 @@
     "Odessa Brill opened Culvert Nine's receiving jaw by hand after Rhea lubricated its wallowed drive screw with tallow and graphite; the jaw remains cracked and unsealed.",
     "Ten canisters were unloaded from the blank rig to Culvert Nine; the eleventh, a runaway self-heating cell marked ANZ R-11 CELL, remains in the jaw pit cooking itself empty.",
     "Rhea installed the deferred respirator cell from that canister into Ivo's housing; Ivo now breathes on his own and the housing ticks.",
-    "Kass wrote Silt into the dispatcher's margin as author of record for the dead relay feed, witnessed by Saul and Ospina's chipped die; Silt stands on Culvert Nine's apron with a canvas bag and two witnesses, ready to name themselves."
+    "Kass wrote Silt into the dispatcher's margin as author of record for the dead relay feed, witnessed by Saul and Ospina's chipped die; Silt stands on Culvert Nine's apron with a canvas bag and two witnesses, ready to name themselves.",
+    "Culvert Nine is logged as kept and staffed; Marshal Coffey's consolidation ruling is denied.",
+    "Rell Kade is recorded as living crew at Culvert Nine sump junction feed, badly burned and unconscious.",
+    "Silt is Sela Kade, Rell's sister, and admits to keeping the Culvert Nine reader alive and filing the respirator compressor priority.",
+    "Odessa Brill surrendered her storeroom invisibility; Fenn inventoried protein bricks, condensate drums, medical kit KTR-MED-7744, and canisters.",
+    "Fenn's line-trust clearance and spotless record are forfeit; her badge will be pulled by Kettering.",
+    "A printed Ansel Rusk card for plate 4409 rides north with Adisa Bale's coast puller to Kettering.",
+    "The blank rig remains locked in Culvert Nine's jaw as unclaimed Anza salvage with its hand lamp burning."
   ],
   "arcs": [
     {
@@ -740,32 +765,63 @@
         "Coffey ruled Culvert Nine a consolidation candidate — scatter the crew onto Relay Nine's nine warm bunks by dark or the stock rides the derelict queue — and Brill named nobody, so Fenn broke a career of silence to say the hard number aloud: eleven mouths, nine bunks, two left on the grade. Rhea, paying her winch debt in the jaw, found fresh hand-warm sealed-tube grease on the drive screw and the ladder rung and watched a point of light wink out in the flooded pump hall as the runner's air brakes sighed down to silence.",
         "In Culvert Nine's drained sump, Rhea and Miko rousted Rell, the wire-hand keeping the node's reader, jaw, and the line's far junction alive on two hundred milliamps of stolen current, but Coffey's tally men traced the leak down and cornered her against the board. Silt was hauled in to name the source's author and refused, so Rhea laid her meter face-down and put herself between the tally beam and Rell while the marshal's pencil hung capped above a blank inch of tape.",
         "Coffey forced Culvert Nine's crew to choose between nine warm bunks at Relay Nine or two left on the grade; Rhea talked Miko off the slate, then Rell fled north with the source clip while Coffey's rig began losing power on the grade and Fenn finally put pencil to paper.",
-        "Coffey ruled Culvert Nine for consolidation, but the crew stood the grade and Rell wired herself into the junction bus to keep his rig's heat plant alive. Silt named herself Sela Kade and named Rell as living crew; Brill broke her silence and wrote every name on the apron into the binder. Coffey logged the node kept and staffed, his rig pulled out, and an unknown headlight swung onto the legible grade from the north."
+        "Coffey ruled Culvert Nine for consolidation, but the crew stood the grade and Rell wired herself into the junction bus to keep his rig's heat plant alive. Silt named herself Sela Kade and named Rell as living crew; Brill broke her silence and wrote every name on the apron into the binder. Coffey logged the node kept and staffed, his rig pulled out, and an unknown headlight swung onto the legible grade from the north.",
+        "Rell Kade is carried from the sump with a burned hand and named living crew by Silt before Fenn, Saul, and Miko, while Fenn inventories Brill's storeroom and telephones Kettering to log Culvert Nine as kept, staffed, and legible. A coast puller sent by Adisa Bale arrives to seize the node's book, takes the printed Ansel Rusk card from the blank-stock drawer, and rides north at oh-eight-thirty. Rhea confronts Silt, who admits the gray-green grease on Rhea's glove is hers from keeping the reader alive and filing the compressor priority."
       ],
+      "summary": "Marshal Coffey moves to dissolve Culvert Nine, but the crew stands the grade and refuses the warm cages, forcing Coffey to log the node kept and staffed rather than derelict. Rell Kade is finally named and accounted as the wire-hand feeding the junction, Silt reveals herself as Sela Kade, and Odessa Brill breaks her life of invisibility by opening her stockpile to inventory. Fenn files a complete report to Kettering and sacrifices her spotless record, while an unknown rig approaches from the north and the Ansel Rusk name prints at a second node.",
+      "isClosed": true,
+      "firstChapter": 62
+    },
+    {
+      "title": "One More Night",
+      "question": "When the only warm place left is a locked cage, is it worth being saved — and what will a man burn to stay himself?",
+      "goal": "A coast cooler stalls in the first deep cold, and its five cargo — a caged forger, a runner who'd rather freeze free, and a boy who just wants warm — must decide whether to burn the only true record one of them carries to keep the rest breathing; it ends with that record ash, the boy logged and warm, the forger walking nameless into the snow by his own choice, and Coombs finally believing a person would pick the cold ditch over his cage.",
+      "author": "nvidia/nemotron-3.5-super-vl:free",
+      "plan": [
+        {
+          "title": "Five Bodies, Nine Bunks",
+          "summary": "Coombs hauls his cooler north and chalks his five — caged \"Calder Voss,\" the boy Nix weeping with relief at the warm bars, the runner Neve who walked in grinning, an old man, and a sick woman — until the gray iron heat block under the deck browns out to a peach-pit dot and the rig dies in a drift, killing the cab light while the cage lamp, piped on the last heat, stays lit."
+        },
+        {
+          "title": "Off the Book",
+          "summary": "Working the dead dispatch set, Coombs learns Coffey's consolidation has dropped this whole spur from the winter schedule, so no sweep is coming by the book; Voss, warm behind the bars, dryly names the only burnable bulk aboard — his own coat, hundreds of paper stubs, the sole record of every name he ever sold — and refuses, just as the sick woman stops shivering."
+        },
+        {
+          "title": "What They Can Burn",
+          "summary": "The crew burns the chalk slate, the manifest, an old man's spare coat — not enough — while Coombs's faith in the roster cracks and Neve needles him; she picks the cage lock she knows by heart and stands over Voss's coat with the cab's fire-striker until he catches her wrist."
+        },
+        {
+          "title": "The Record Goes Up",
+          "summary": "Nix collapses and stops shaking, and to save the boy he swore to keep alive Voss strips off the coat himself and feeds it to the fire stub by stub, the only proof Calder Voss existed curling to ash as warmth floods back — and the relit roster beacon, unable to reconcile a name with no record behind it, flags a discrepancy and pings north."
+        },
+        {
+          "title": "Provable",
+          "summary": "At dawn Coffey's off-schedule sweep rig answers the ping, and he can log four warm bodies off Coombs's slate but not the fifth, who is now ash on paper; when he rules the cooler a discrepancy that endangers the four, Coombs unlocks the cage and swings the rear door open onto the white."
+        },
+        {
+          "title": "One More Night",
+          "summary": "Coombs does the thing he swore no one would — believes Voss would choose the cold ditch and tells Coffey the fifth walked, logging the four instead — Voss steps into the snow alive and nameless, Neve surprises everyone by taking the warm logged bunk this once because she was asked and not dragged, and far south a coast puller's clip lays the printed Ansel Rusk card on Kettering's desk as a drum begins to print again with no hand at the keys."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 62
+      "firstChapter": 68
     }
   ],
   "chapter": {
-    "arc": 11,
-    "number": 67,
-    "title": "Fed, and Named",
+    "arc": 12,
+    "number": 68,
+    "title": "Five Bodies, Nine Bunks",
     "beats": [
-      "Rell is pulled off the copper bus with a bonding jumper, her hand ruined, and carried back where Fenn enters her as living crew; the wire-hand is counted and the sump feed is no longer unaccounted.",
-      "Brill opens the storeroom shelves and lets Fenn write the full stockpile into the node's book, trading the invisibility she built her life on for a fed, staffed record the desk cannot deny.",
-      "Fenn files the report to Kettering with all eleven names and both Kades as living crew, knowingly ending their own spotless record rather than leave a clean board that erases the node.",
-      "The reader at the sump hatch prints a second name on the blank tape that no one on the apron claims, leaving Coffey's one clean slate mark still waiting while the line holds an unanswered identity.",
-      "A plate-less headlight swings onto the now-legible grade from the north and stops at the storeroom door; a figure climbs down into the light with no crew box behind them and demands the node's book.",
-      "Rhea forces Silt to explain the sealed-tube grease jar that matches her own glove, exposing that Silt filed the compressor priority without Rhea's trade, while the figure at the door opens the blank-stock drawer and takes the printed Ansel Rusk card — the cost of being named is that the node's secrets can now be read, and its record stolen."
+      "Coombs chalks his five onto his slate at the Relay Nine apron — caged \"Calder Voss,\" Nix weeping at the warm bars, Neve walking in grinning, an old man and a sick woman — and pulls the cooler north onto the ore stub before Coffey's sweep.",
+      "Under the deck the gray iron heat block browns out to a peach-pit dot, so Coombs cuts the cab light to save the last current and leaves only the cage lamp piped on the final heat.",
+      "The cooler dies in a drift off the ore stub; the cab light dies, the cage lamp holds on its last heat, and cold floods the cab while Nix stops crying to start shaking and the sick woman goes quiet.",
+      "Coombs runs the dead dispatch set and reads Coffey's consolidation: this spur is off the winter schedule, so no sweep is coming by the book.",
+      "Voss, dry behind the bars, says his coat is the only burnable bulk aboard — hundreds of paper stubs, the sole record of every name he ever sold — and refuses to feed a single page to the fire as the cage lamp is the only light left in the white."
     ],
     "events": [
-      "Rell is pulled from the copper bus with a bonding jumper, her hand severely burned, and carried to the hatch where Fenn enters her as living crew with Silt providing her full name Rell Kade, countersigned by Saul and Miko, changing the sump feed status from unaccounted to accounted — Rell loses consciousness under the weight of a name she never chose.",
-      "Brill opens the storeroom and lets Fenn write the full stockpile — including hidden protein, fuel, and a stolen medical kit — into the node's book, trading Culvert Nine's invisibility for a fed, staffed record; Fenn closes the book, report ready to file.",
-      "Fenn transmits the full Culvert Nine report to Kettering — eleven crew names, both Kades, the complete storeroom inventory, and Marshal Coffey's ruling — knowingly ending their seven-year spotless record to make the node legible and fed.",
-      "The sump hatch reader prints a second name — Ansel Rusk, plate 4409, northbound Anza, oh-eight-hundred queue entry, sourced from Relay Nine's requisition drum with Adisa Bale's voided hold noted — while an unknown white headlight approaches fast from the north up the ore stub.",
-      "A coast puller sent by Adisa Bale arrives at Culvert Nine in a plate-less rig and demands the node's book for Kettering desk confirmation, threatening to leave the node erased if the book isn't surrendered by oh-eight-thirty.",
-      "Rhea forced Silt to admit the gray-green sealed-tube grease and bright jaw stripe were theirs and that they had filed Ivo's compressor priority off the reader without Rhea's trade, and in the confusion the coast puller lifted the reader's printed Ansel Rusk card from the blank-stock drawer and rode north with it, leaving the node legible and its records open to anyone."
+      "Coombs chalked his five onto his slate at Relay Nine's warm apron, caged Voss under the stub name and locked Nix in with him, took Neve's first name and the sick woman's silence, and pulled the loaded cooler north onto the ore stub ahead of Coffey's consolidation sweep."
     ]
   }
 }

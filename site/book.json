@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 257311,
-  "passages": 427,
+  "words": 258073,
+  "passages": 428,
   "arcs": [
     {
       "number": 1,
@@ -68,6 +68,12 @@
       "title": "A Name Anyone Can Read",
       "author": "nemotron-3-ultra-550b-a55b",
       "firstChapter": 62
+    },
+    {
+      "number": 12,
+      "title": "One More Night",
+      "author": "nemotron-3.5-super-vl",
+      "firstChapter": 68
     }
   ],
   "chapters": [
@@ -539,6 +545,13 @@
       "title": "Fed, and Named",
       "words": 3818,
       "passages": 6
+    },
+    {
+      "number": 68,
+      "numeral": "LXVIII",
+      "title": "Five Bodies, Nine Bunks",
+      "words": 762,
+      "passages": 1
     }
   ]
 }
