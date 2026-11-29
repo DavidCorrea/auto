@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 262832,
-  "passages": 436,
+  "words": 263297,
+  "passages": 437,
   "arcs": [
     {
       "number": 1,
@@ -557,8 +557,8 @@
       "number": 69,
       "numeral": "LXIX",
       "title": "Off the Book",
-      "words": 2370,
-      "passages": 4
+      "words": 2835,
+      "passages": 5
     }
   ]
 }
