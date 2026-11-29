@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "on dispatcher's ground at siding, margin sheet fresh-lined, pencil poised to write true name silently, realizing written names don't wake Amil's knife"
+      "status": "on the dispatcher's ground at the chocked tender, pencil over a blank crew line, holding silent, one breath from writing"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at cab ladder, crowbar ready, dead red ring, File 2244 live, pine block buttoned in coat, waiting for true name to be spoken into reader"
+      "status": "on the siding's dispatcher's ground, crowbar claw pressed to Tobin's sternum plate wire, File 2244 live, dead red ring, demanding Kass speak the true name"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "wired in cab, plate 4409, gray-lipped freezing, gave false name Vossler Kray"
+      "status": "wired in the dead cab, claw at his sternum, breath leaking gray, refusing to answer"
     },
     {
       "name": "Amil Sorge",
@@ -580,7 +580,8 @@
       "Kass reaches the siding, reclaims dispatcher's ground by chalking the rail, finds Tobin dying in the cold cab with plate 4409 wired to his chest, and learns from Beck that her margin sheet's witness line is blank with only a false name entered — while Ospina climbs the ties behind her carrying the pine block with Tobin's true name.",
       "Ospina reaches Tobin's stalled tender on the siding, reads him the cargo clause from File 2244, and offers him a warm cage at Kettering if he speaks his true name into her live reader — otherwise he freezes as unclaimed derelict cargo.",
       "Tobin defiantly gives Ospina the false name \"Vossler Kray,\" which she rejects because it won't match his wired plate; Ospina then turns to Kass, identifying her as the only one who can write a true name that will hold.",
-      "Kass works through the rules aloud, realizing they can write Tobin's true name from the pine block onto their margin sheet without speaking it, avoiding Amil's knife rule which only triggers on spoken names."
+      "Kass works through the rules aloud, realizing they can write Tobin's true name from the pine block onto their margin sheet without speaking it, avoiding Amil's knife rule which only triggers on spoken names.",
+      "Ospina set her crowbar's claw against the plate wire at Tobin's sternum and gave Kass a plain binary — speak the true name into her live reader and log the boy as cargo, or hold silent and let Ospina write him into the book herself — as the oh-eight-hundred bell climbed the line and Beck waited as the only witness left to sign."
     ]
   }
 }
