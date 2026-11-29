@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 248661,
-  "passages": 413,
+  "words": 249139,
+  "passages": 414,
   "arcs": [
     {
       "number": 1,
@@ -523,8 +523,8 @@
       "number": 65,
       "numeral": "LXV",
       "title": "The Chalk Slate",
-      "words": 3109,
-      "passages": 5
+      "words": 3587,
+      "passages": 6
     }
   ]
 }

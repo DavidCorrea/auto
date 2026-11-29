@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "standing between Miko and the slate, her meter still face-down on the sump bench"
+      "status": "held back by Miko, knows the junction is dying"
     },
     {
       "name": "Kass",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "pencil capped, record cracking, watching"
+      "status": "pencil finally moving, writing in log"
     },
     {
       "name": "Saul",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "slate nine left / two right, chalk uncapped, waiting"
+      "status": "at north hatch, has declared Culvert Nine derelict-leaning, rig on grade losing power"
     },
     {
       "name": "Rell",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "storeroom north end, uncounted, thumb on the source clip, weight shifting toward the door"
+      "status": "on the grade running north toward the dead junction, uncounted, source clip lead still warm in tally man's hand"
     }
   ],
   "threads": [
@@ -755,7 +755,8 @@
       "Coffey reads the deep-cold forecast and nine crew sign for the warm bunks at Relay Nine, filling the left side of the slate; five more of Brill's hungriest crew drift toward the two remaining marks on the right without speaking; Brill stays silent in the doorway, arms folded, not stopping them; Coffey waits with chalk in hand.",
       "Miko picked up Coffey's chalk and started signing herself onto an empty bunk line, and Rhea knocked her knuckles off the slate and argued her off it before the mark became a name.",
       "Coffey offered Silt a staffed node and a name on his board in exchange for giving up the second pair of hands in the sump grease; Silt named the current instead of the woman, refused, and the far junction's power began to fail.",
-      "Brill offered Coffey the entire ten-notch stockpile in trade for erasing Culvert Nine from every book, Saul blocked the storeroom, and Coffey refused — the station has been legible since dawn, and an unwritten consignor is a file on himself — leaving the two empty marks on the right of the slate to be filled."
+      "Brill offered Coffey the entire ten-notch stockpile in trade for erasing Culvert Nine from every book, Saul blocked the storeroom, and Coffey refused — the station has been legible since dawn, and an unwritten consignor is a file on himself — leaving the two empty marks on the right of the slate to be filled.",
+      "Rell bolts from the storeroom and runs north up the line toward the dead junction, the tally men chase but lose her in the dark, and the far junction's current fails — dimming Coffey's rig lights and freezing its points — while Fenn finally writes in their log."
     ]
   }
 }
