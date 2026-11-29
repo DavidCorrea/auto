@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "standing on the tie at the foot of the grade, still holding the margin sheet with the Dov Rennick entry."
+      "status": "foot of the grade, dispatch ground claimed via spike and chalk, margin sheet rewritten with Tobin as crew in service northbound Anza (witness blank), dispatcher's standing note added"
     },
     {
       "name": "Miko",
@@ -553,7 +553,9 @@
           "summary": "Tobin hears his real name called from the dark and uses the final flywheel speed to restart the tender one last time, riding it to a warm relay siding while Kass returns to the grade with her sheet and Ospina is left holding File 2244 with no one to serve."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Tobin's coast tender coughed itself down to a crawl on the north grade, so he took the rusted siding off the main, shut the engine jaw by jaw to hoard the last of the heat block, and sat freezing with plate 4409 wired to his chest and the canvas collar frozen to the steel. He swore off the third start, then heard a rail tick behind him and unclipped the wooden crank anyway. A headlamp came up the main line behind the spur switch, white and fast, while the cherry dot at the block's center guttered."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 42
@@ -561,21 +563,19 @@
   ],
   "chapter": {
     "arc": 8,
-    "number": 42,
-    "title": "Peach-Pit Dot",
+    "number": 43,
+    "title": "The Ring Stops",
     "beats": [
-      "Northbound in the dark, seventeen-year-old Tobin nurses the coast tender along the north line as its engine misses a stroke every few turns, the gray iron heat block clamped to the brass post by its starter jaws burned down to a single peach-pit dot of orange — the last of two starts, with no third left — and he tells the empty cab his false name, Vossler Kray, and tells the dot it's plenty to reach Anza's lamps, until the engine drops a stroke and the whole rig lurches.",
-      "The grade steals the tender's speed while more cylinders skip, and Tobin, working the throttle and doing the arithmetic out loud, admits the dot can't carry him the miles still left to Anza; he fixes on a dead siding he can just make out ahead — a rusted spur with no board, no lamp, no power — and steers the failing rig toward it before the engine quits for good.",
-      "He rolls the dying tender onto the dead siding on its last clean strokes, then shuts it down himself, jaw by jaw, to hoard the peach-pit dot and swear off the third start he never had; the engine sinks into a silence so total he can hear heat ticking out of the block, and the cold pours into the cab like water through a hull.",
-      "The plate wired shut at his sternum — 4409, the number that is legally him — turns to a bar of ice against his chest, the wire biting, the steel drinking the warmth straight out of his body, and Tobin, who can't cut it free without cutting loose the only name that keeps him a person and not cargo, sits pinned to the freezing metal with nowhere to put himself.",
-      "With the dot guttering to nothing and the cold already stiffening his fingers, Tobin looks from the wooden hand crank to the knife that could free the plate wire and knows that sitting still means freezing as a wired body — so in the freezing dark he reaches for the crank."
+      "At the foot of the grade Kass chocks PR-ANZA-03 — the pedal-rail she rode down the ore line, its brass tag stamped PR-ANZA-03 — puts her palm on the hub and finds it hot enough to smell, exactly the cooked bearing Miko promised would go past the second culvert; she drives a spike into a tie, chalks her dispatch mark, and writes Tobin into her margin as crew in service, saying out loud that the entry lives only where her boots are on her own ground.",
+      "Ospina comes down the ballast with a crowbar in one fist, holds her seal authority ring into Kass's hand lamp and asks it for a countersign; the light stays one steady red, so Kass explains a seal authority ring is what lets a loader break or set a rig's seal, that a blink means a hold is live and a steady light means the desk read the file and the authority died with it.",
+      "Ospina sets the chipped crescent die on the tie between them and offers to trade it, stamped mark and all, for the sheet, and Kass turns it down because the margin is loose paper that holds nothing once her boots leave the ground while the die is the only object left that ties Anza's eleven short seals to a hand, and the two of them stand there in the cold agreeing on the arithmetic and hating it.",
+      "Ospina reads File 2244 out of her own coat, a physical recovery order with a badge number and a node and no boy's name anywhere in it, and says the hold is void, oh-eight-hundred came and went, and the only authority left standing on this grade is a crowbar and her.",
+      "Ospina tells Kass the white-spur tender is stopped dead a mile up with no lamp in the crew box and gives the number from her own hauls — a wired plate kills a sitting man in about ninety minutes at this temperature — then walks a few yards up the grade to show she is already moving.",
+      "From up the grade a man's voice reads a manifest aloud: eleven off-board rigs, forty riders, plate 4409, derelict, and asks whether the dispatcher will amend; Ospina, who was done talking, says the count never stops and the fastest way to shut it up is to give it a name to read.",
+      "Kass writes one more line under Tobin's false entry — dispatch at the foot of the grade, witness blank — and leaves the blank standing while, above her on the grade, a headlamp with no board, no crew box light and no engine noise comes over the crest and stops level with the tie without opening a door."
     ],
     "events": [
-      "Tobin drives the failing coast tender northbound on the grade toward Anza, nursing a spent heat block down to its last peach-pit dot of orange, calling himself Vossler Kray while the engine misses strokes and the plate wired to his sternum freezes against his chest.",
-      "Tobin does the arithmetic out loud, admits the peach-pit dot can't carry him the remaining miles to Anza, and hauls the tender toward a nameless dead siding whose switch points he can't read in the dark.",
-      "Tobin rolls the coast tender onto a dead siding and shuts it down jaw by jaw to preserve the last heat in the peach-pit dot, then sits in total silence as cold pours into the cab and the dot gutters to a pinhead.",
-      "Tobin sits pinned on the dead siding with plate 4409 frozen into his coat and chest, the wire biting and his fingers refusing to close, unable to cut the plate free without becoming nameless cargo, as a rail ticks under weight behind him on the grade.",
-      "Tobin breaks his oath and reaches for the crank a third time as an unknown rig approaches on the main line behind him."
+      "Kass chocks the pedal-rail PR-ANZA-03 at the foot of the grade, confirms its bearing is cooked blue-black, drives a spike to claim dispatch ground, chalks her mark, rewrites her margin entry with Tobin's real name as living crew northbound Anza with witness blank, and adds a dispatcher's standing note that the entry holds while she stands her ground."
     ]
   }
 }

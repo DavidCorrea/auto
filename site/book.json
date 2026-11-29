@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 162639,
-  "passages": 264,
+  "words": 163082,
+  "passages": 265,
   "arcs": [
     {
       "number": 1,
@@ -346,6 +346,13 @@
       "title": "Peach-Pit Dot",
       "words": 2594,
       "passages": 5
+    },
+    {
+      "number": 43,
+      "numeral": "XLIII",
+      "title": "The Ring Stops",
+      "words": 443,
+      "passages": 1
     }
   ]
 }
