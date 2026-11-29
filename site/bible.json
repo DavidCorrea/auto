@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "cage-tender at apron mouth with nine bunks, counting five bodies, preparing to enforce hold at oh-eight-hundred"
+      "status": "at cage tender, hand on belt, preparing to enforce the hold despite Adisa"
     },
     {
       "name": "Adisa Bale",
@@ -120,7 +120,7 @@
       "role": "Kettering desk remand officer",
       "wants": "to confirm the lid-hand record and execute the coast-roster hold before the hour",
       "flaw": "treats a confirmed record as a true one",
-      "status": "standing at Relay Nine's requisition drum, flimsy inside his coat, hand out to Voss"
+      "status": "at Relay Nine requisition drum, hand on casing, hold voided, claiming the printer"
     },
     {
       "name": "Orlin Dray",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "Relay Nine apron between Coombs and Wren, plate out, roughly twenty minutes of tallow left, warm floor now behind a shut door"
+      "status": "on the warm grate, uncarded, neither cargo nor crew, tallow seeping at the sternum"
     },
     {
       "name": "Amil Sorge",
@@ -636,7 +636,8 @@
       "Ospina drops the dead red ring in among the blanks, the last of her authority gone into common stock, and Amil sets the plate-knife flat and lets Wren write the last letter of them onto a card. Then the drum, which nobody is feeding, rolls over once and prints a card with a name no one at Relay Nine gave it."
     ],
     "events": [
-      "Voss opens the print room and restores heat and light, and the lamp-rider reveals the drum has been returning blanks because no one will speak Tobin’s true name into it."
+      "Voss opens the print room and restores heat and light, and the lamp-rider reveals the drum has been returning blanks because no one will speak Tobin’s true name into it.",
+      "Adisa voided his own coast-roster hold by declaring the drum record authorless and false, seized the requisition printer, and left Tobin uncarded and in limbo while Coombs moved to take him anyway."
     ]
   }
 }
