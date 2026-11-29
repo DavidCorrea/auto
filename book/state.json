@@ -104,7 +104,7 @@
       "role": "Anza's unlisted second stowaway; former Bay 4 \"lid-hand\" who held crates shut and counted seals aloud",
       "wants": "to put down the count running in her head and stop being no one",
       "flaw": "certain she sealed a man to death, so she'd rather be nobody than be the person who did it",
-      "status": "Relay Nine, at the foot of the Anza tender's ladder, not yet on the grate"
+      "status": "still on tender ladder, not yet on grate"
     },
     {
       "name": "Coombs",
@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "Relay Nine apron, cage-tender parked across the mouth, blocking exit"
+      "status": "cage-tender parked across apron mouth, preparing to enforce hold at oh-eight-hundred"
     },
     {
       "name": "Adisa Bale",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "bare feet on grate at Relay Nine, plate 4409 wired to sternum, listed as freight by Kettering desk, refuses the cage."
+      "status": "standing on Relay Nine apron, refusing Coombs's cage, plate 4409 still wired to sternum"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "wedged against Tobin, boots planted, cell-less lamp base at his ribs"
+      "status": "wedged beside Tobin, boots planted, refusing to move for the first time"
     },
     {
       "name": "Calder Voss",
@@ -633,7 +633,8 @@
     "events": [
       "Coombs parks a cage-tender across the apron mouth, cutting off escape and bringing heat to Tobin's bare feet.",
       "Adisa Bale steps down off the Anza tender with his flimsies, reads the apron like a manifest, and announces he's there to confirm the lid-hand record and run the coast-roster hold before the hour, while Wren stops apart at the foot of the ladder.",
-      "Adisa Bale reads the drum's card loop and Tobin's chest plate, confirms 4409 as freight in bond, and writes down Tobin's objection without changing his status."
+      "Adisa Bale reads the drum's card loop and Tobin's chest plate, confirms 4409 as freight in bond, and writes down Tobin's objection without changing his status.",
+      "Coombs tries to pull Tobin into the cage before oh-eight-hundred, but Tobin sets his feet and Beck wedges in beside him for the first time, holding the line as another unclaimed card prints at Tobin's feet."
     ]
   }
 }
