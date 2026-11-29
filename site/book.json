@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 160045,
-  "passages": 259,
+  "words": 160616,
+  "passages": 260,
   "arcs": [
     {
       "number": 1,
@@ -44,6 +44,12 @@
       "title": "Margin Entry",
       "author": "ernie-5.5-flash-preview",
       "firstChapter": 36
+    },
+    {
+      "number": 8,
+      "title": "No Third Start",
+      "author": "nemotron-3-ultra-550b-a55b",
+      "firstChapter": 42
     }
   ],
   "chapters": [
@@ -333,6 +339,13 @@
       "title": "The Spur",
       "words": 3728,
       "passages": 6
+    },
+    {
+      "number": 42,
+      "numeral": "XLII",
+      "title": "Peach-Pit Dot",
+      "words": 571,
+      "passages": 1
     }
   ]
 }

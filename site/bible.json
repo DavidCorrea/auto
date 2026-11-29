@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "standing on the tie at the foot of the grade, dispatch sheet still in hand"
+      "status": "standing on the tie at the foot of the grade, still holding the margin sheet with the Dov Rennick entry."
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "bottom of the white spur grade, ring steady red, Kettering's decision in hand and undisclosed"
+      "status": "at the bottom of the spur grade, ring steady red, holding File 2244 and the chipped die, waiting for the tender to stop."
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "northbound on the Anza main line aboard the coast tender, engine missing, plate 4409 still wired to his chest"
+      "status": "northbound on coast tender on north line toward Anza, heat block faded to single peach-pit dot, engine missing strokes, plate 4409 wired at sternum, false name Vossler Kray active"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "tool-shed bench at Marrow Cut, knife set down flat, name ANSEL RUSK cut complete, free hand risen to the loosening M on their own plate"
+      "status": "at the tool-shed bench, plate reading A and L, knife flat, watching which way Beck turns."
     },
     {
       "name": "Halla Sim",
@@ -160,7 +160,7 @@
       "role": "old Marrow Cut yard rider, one of the forty parked",
       "wants": "the boy on the spur written down before the ring or the cold takes him",
       "flaw": "says the hard number out loud to people who can't do anything about it, then stays to watch",
-      "status": ""
+      "status": "in the tool shed, one witness only, unable to trigger Amil's rule."
     },
     {
       "name": "Beck",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "ten paces up the dark, block face turned north, going cold"
+      "status": "ten paces up the dark off the spur, pine block turned north against his chest, going cold, direction not yet chosen."
     }
   ],
   "threads": [
@@ -180,14 +180,6 @@
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?"
   ],
   "facts": [
-    "Ivo’s respirator diaphragm was patched with a disc of heavy glove rubber; he is breathing at Anza relay shop.",
-    "The pod’s databus was cut, so its repeater held a false “36.4 degrees” last-good reading while the box was cold.",
-    "Marlowe gave his name aloud and is entered on Anza's plate as living crew, countersigned by Ospina's live seal authority; Pell's claim is void but the separate \"hands\" claim remains active.",
-    "Calder Voss is the Bay 4 Shift 2 forger who resealed four rigs, counted Marlowe into the pod, and vanished from Kettering's master board at 06:14 with no alarm or scrub line.",
-    "Ospina holds the chipped seal die taken from the tool void and used their own live seal authority to countersign Marlowe; that authority is flagged for review at Kettering's morning desk.",
-    "Nour's tally card, face-out on Anza's board ledge, records eleven seals short across four down-line runs, all stamped Bay 4 Shift 2 with the same receiving mark.",
-    "Doan's overlap key is dead, their clearance was withdrawn, and they remain at the ore stub with wrist looped in locker cord.",
-    "Miko holds the overlap log and three coast tickets under different names.",
     "Teodoro logged Calder Voss into Anza's board notes as far-end contact, forger, resealer, and active hands claim.",
     "Anza's trust score is red; resupply is frozen and multiple shift clearances have been withdrawn.",
     "Teodoro re-listed Calder Voss as resealing authority at reader two, restoring Anza's green chain and resupply while snapping every fraud flag Voss had wiped back onto his own name at 08:00.",
@@ -219,7 +211,15 @@
     "Dray sold plate 4409 eleven months ago to a name still wired to a chest in Marrow Cut's shed.",
     "Ospina holds File 2244 and the chipped crescent die at Marrow Cut; her seal authority ring blinks red and she stamped her mark into Amil's bench.",
     "A plate-less ghost rig ran past Marrow Cut toward Culvert Nine and vanished down the spur with no crew box light.",
-    "The hand lamp left outside the shed has plate number 4409 scratched into its base; the rider who left it walked into the ditch and may return for the name wired to that plate."
+    "The hand lamp left outside the shed has plate number 4409 scratched into its base; the rider who left it walked into the ditch and may return for the name wired to that plate.",
+    "Tobin refused the false name \"Dov Rennick\" that Kass entered in her dispatcher's margin as crew in service, northbound Anza; Kass still holds that sheet.",
+    "Tobin cranked the coast tender to life off a gray iron heat block spent to a single peach-pit dot, starter jaws clipped to the brass post; there is no third start left in it.",
+    "Tobin broke Dray's padlock hasp off the white-spur switch stand with the wooden hand crank and threw the points onto the north line toward Anza.",
+    "Tobin spoke his own chosen false name, \"Vossler Kray,\" aloud on the grade and drove northbound, engine missing, plate 4409 still wired to his sternum.",
+    "Ospina pried Dray's tool-shed chest and found no name; the ledger shows 4409 sold eleven months back, delivery never taken, and a second lamp base scratched 4409 lay cell-less in the dirt. Dray held the yard shut to the letter.",
+    "Amil cut Ansel Rusk into a pine block before two witnesses and lost the M off their own plate, which reads only A and L; the knife lies flat and unpicked.",
+    "Beck carries the pine block cut with Ansel Rusk, ten paces up the dark off the spur, going cold; his turn toward tender or shed is unresolved. Cira could not force the name read at the shed with only one witness.",
+    "Ospina's ring went from double-time to a single steady red as Kettering read File 2244 line by line over forty minutes; she holds File 2244 and the chipped crescent die at the foot of the grade, did not take Tobin off the moving rig, and said oh-eight-hundred came early."
   ],
   "arcs": [
     {
@@ -511,32 +511,67 @@
         "Ospina pried Dray's tool-shed chest open with a red-ringed pry bar and found no name inside — only the yard ledger showing plate 4409 sold eleven months back with delivery never taken, and a second lamp base scratched 4409 lying cell-less in the dirt. Dray held the yard shut to the exact letter and would not move one rig, so Ospina logged a yard lamp, walked out the white spur, and at the switch stand threw the shutter wide on a hunched figure beside a low flame lamp, demanding the name wired to its chest.",
         "In Marrow Cut's tool shed, the plate-cutter Amil Sorge spoke the true name Ansel Rusk aloud before two witnesses, and their rule forced the hand — Amil cut the name into a block of pine, then peeled the M off their own chest plate, leaving only A and L. They handed the finished block to Beck, the coal-locker runner, with orders to walk it two klicks down the white spur and point it at the boy. As Beck stepped out, Ospina's red ring was already climbing the spur toward the shed — she'd make it in twelve minutes, and Beck needed forty.",
         "In \"The Offer,\" Kass hauled Tobin upright on the white spur and offered him a false name—Dov Rennick—plus the idling coast tender as his way north, but Tobin refused any name and started toward the cold ditch. The ink froze to a dent with no color, Beck arrived carrying Amil's pine block cut with the true name and under orders to point it at the boy, and Ospina's red ring climbed the last of the salt toward all three as Tobin reached for the wood.",
-        "Kass stepped between Ospina and Tobin on the white spur and wrote a margin entry naming Tobin “Dov Rennick,” crew in service, northbound to Anza, to block Ospina’s reclamation claim. Ospina countered that the pine block cut with Tobin’s true name is the more durable truth and read the grain while the tender’s heat block faded to a pinprick. Tobin stood at the lip of the ditch as Beck carried the block ten paces up the dark and Ospina’s red ring changed tone, signaling Kettering’s desk had taken up her authority."
+        "Kass stepped between Ospina and Tobin on the white spur and wrote a margin entry naming Tobin “Dov Rennick,” crew in service, northbound to Anza, to block Ospina’s reclamation claim. Ospina countered that the pine block cut with Tobin’s true name is the more durable truth and read the grain while the tender’s heat block faded to a pinprick. Tobin stood at the lip of the ditch as Beck carried the block ten paces up the dark and Ospina’s red ring changed tone, signaling Kettering’s desk had taken up her authority.",
+        "Tobin refused Kass's false margin name, cranked the coast tender alive off a heat block already spent to a peach-pit dot, tore Dray's padlock hasp off the switch stand and threw the points onto the north line toward Anza, then drove north calling himself \"Vossler Kray\" as the engine began to miss. Ospina, blocked by the margin entry and unwilling to lift a plate off a moving rig, listened to the grade swallow the tender's sound. Her ring stopped blinking and went steady red as the Kettering desk finished reading her file line by line, and she said oh-eight-hundred had come early."
       ],
+      "summary": "Kass left Marrow Cut for the white spur to reach Tobin while Ospina pried Dray's chest and found no name, only a ledger showing plate 4409 sold eleven months back, undelivered. Amil spoke Tobin's true name aloud before two witnesses, cut it into a pine block, lost the M off their own plate, and sent Beck down the spur with it. Kass wrote the false name Dov Rennick into her margin to block the claim; Tobin refused it, cranked the tender alive off a spent heat block, threw the switch and drove north under his own false name. Ospina's ring went steady red.",
+      "isClosed": true,
+      "firstChapter": 36
+    },
+    {
+      "title": "No Third Start",
+      "question": "Will Kass abandon the dispatcher’s ground to write Tobin’s real name into her margin before Ospina claims him as salvage, and will Tobin keep his plate rather than die nameless?",
+      "goal": "Kass leaves the foot of the grade to reach Tobin’s stalled tender on the line, speaks his real name into the margin to block Ospina’s claim, and gets the tender moving one last time on its last heat so Tobin reaches shelter as logged crew instead of derelict cargo.",
+      "author": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "plan": [
+        {
+          "title": "Peach-Pit Dot",
+          "summary": "Tobin’s coast tender misses strokes on the north line as the spent heat block fades to a single peach-pit dot, so he pulls onto a dead siding and watches the plate wired to his sternum freeze against his chest, leaving him stationary on the grade with a dying engine and no third start."
+        },
+        {
+          "title": "The Ring Stops",
+          "summary": "At the foot of the grade Kass holds the margin sheet with Tobin’s false entry while Ospina’s seal authority ring sits steady red, dead after Kettering read File 2244 line by line, meaning Ospina has no legal hold left but still carries a crowbar and a demand for Kass’s sheet."
+        },
+        {
+          "title": "Abandoned Ground",
+          "summary": "Kass steps off the tie to walk the grade toward Tobin’s siding, and the moment her boot leaves the dispatcher’s ground her margin expires and Ospina steps onto it to claim the line for Kettering’s desk, putting Ospina between Kass and Tobin."
+        },
+        {
+          "title": "Cold Iron",
+          "summary": "Tobin cranks the dead engine by hand, but the cylinders are cold iron and the flywheel spends its last speed on every missed stroke, so he weighs cutting the plate wire from his sternum to become nameless rather than freeze as a wired body, ultimately choosing to keep the plate and wait."
+        },
+        {
+          "title": "The Name on the Sheet",
+          "summary": "Kass reaches the siding ahead of Ospina, who raises her crowbar and demands Kass speak the rider’s name so Kettering can log him as cargo, forcing Kass to choose between speaking Tobin’s real name and letting Ospina write it herself."
+        },
+        {
+          "title": "Margin Hold",
+          "summary": "Kass writes Tobin’s real name into the margin as living crew under her own dispatch just as Ospina brings the crowbar down, but Ospina’s dead red ring cannot override an active dispatcher’s entry, so the rig is not derelict and Tobin is listed as crew."
+        },
+        {
+          "title": "The Last Heat",
+          "summary": "Tobin hears his real name called from the dark and uses the final flywheel speed to restart the tender one last time, riding it to a warm relay siding while Kass returns to the grade with her sheet and Ospina is left holding File 2244 with no one to serve."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 36
+      "firstChapter": 42
     }
   ],
   "chapter": {
-    "arc": 7,
-    "number": 41,
-    "title": "The Spur",
+    "arc": 8,
+    "number": 42,
+    "title": "Peach-Pit Dot",
     "beats": [
-      "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold.",
-      "Tobin strips the cab floor panel, finds the heat block below cranking temperature, and jumps its last heat to the starter motor; the engine turns over and catches, and the cab lamp dies completely.",
-      "Ospina steps toward the cab to read plate 4409 off Tobin’s chest and claim him as unclaimed ballast, but Kass holds the dispatch sheet between them and reads the margin entry, and Ospina stops because reclamation only takes what is at rest and nobody’s, and their own ringed authority is under desk review.",
-      "Tobin eases the tender onto the grade in total dark, driving by feel and the last coal glow, while Kass stays on the tie and Ospina does not follow.",
-      "Amil’s knife stays flat on the bench and A and L remain on their chest; Beck holds the pine block ten paces up the dark, but no new name is spoken before two witnesses, so the cutter’s rule does not fire and the last letters stay uncut.",
-      "Tobin throws the switch for the north line to Anza and the tender rolls onto the main; the engine begins to miss because the block spent its final heat on the start, and Ospina’s red ring stops blinking and goes steady, meaning Kettering’s desk has acted and she is no longer waiting for oh-eight-hundred."
+      "Northbound in the dark, seventeen-year-old Tobin nurses the coast tender along the north line as its engine misses a stroke every few turns, the gray iron heat block clamped to the brass post by its starter jaws burned down to a single peach-pit dot of orange — the last of two starts, with no third left — and he tells the empty cab his false name, Vossler Kray, and tells the dot it's plenty to reach Anza's lamps, until the engine drops a stroke and the whole rig lurches.",
+      "The grade steals the tender's speed while more cylinders skip, and Tobin, working the throttle and doing the arithmetic out loud, admits the dot can't carry him the miles still left to Anza; he fixes on a dead siding he can just make out ahead — a rusted spur with no board, no lamp, no power — and steers the failing rig toward it before the engine quits for good.",
+      "He rolls the dying tender onto the dead siding on its last clean strokes, then shuts it down himself, jaw by jaw, to hoard the peach-pit dot and swear off the third start he never had; the engine sinks into a silence so total he can hear heat ticking out of the block, and the cold pours into the cab like water through a hull.",
+      "The plate wired shut at his sternum — 4409, the number that is legally him — turns to a bar of ice against his chest, the wire biting, the steel drinking the warmth straight out of his body, and Tobin, who can't cut it free without cutting loose the only name that keeps him a person and not cargo, sits pinned to the freezing metal with nowhere to put himself.",
+      "With the dot guttering to nothing and the cold already stiffening his fingers, Tobin looks from the wooden hand crank to the knife that could free the plate wire and knows that sitting still means freezing as a wired body — so in the freezing dark he reaches for the crank."
     ],
     "events": [
-      "Tobin climbs into the coast tender cab, refuses the name Dov Rennick one last time, and shuts the door against the salt cold, leaving himself alone in the dark with the engine silent and his plate wired shut.",
-      "With the heat block below cranking temperature, Tobin jumps its last heat to the starter with a hand crank and a salvaged heat cable, and the engine catches as the cab lamp dies, leaving him in total dark with his hand on the throttle.",
-      "Ospina moved to pull Tobin out of the cab as unclaimed ballast, but Kass held the margin entry between them and pinned her with two limits — reclamation only takes what's at rest and nobody's, and a flagged ring can't carry a claim to the desk — so Ospina stopped, then said she'd simply wait for the engine to die.",
-      "Tobin drove the coast tender up the dark grade by feel and the yard's last coal glow while Kass held the tie at the foot of the rise and Ospina stayed at the bottom, refusing to follow, waiting for the engine to stop.",
-      "In Marrow Cut's tool shed, Amil keeps the knife flat and their last two letters A and L uncut because Beck has carried the second witness and the name-block up the dark, leaving only one witness so the rule stays disarmed, even as Cira wants the boy written and Beck's shape turns back toward the shed.",
-      "Tobin stops the tender with the parking dog, breaks the padlocked switch with the hand crank, throws the points for the Anza main by feel and sound, rolls onto the line as the engine starts missing, and gives Ospina a false name; below, Ospina's ring stops blinking and goes steady, and they will not say which way Kettering read the file."
+      "Tobin drives the failing coast tender northbound on the grade toward Anza, nursing a spent heat block down to its last peach-pit dot of orange, calling himself Vossler Kray while the engine misses strokes and the plate wired to his sternum freezes against his chest."
     ]
   }
 }
