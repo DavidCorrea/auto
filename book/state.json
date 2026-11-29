@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "standing at the cooler door with an unknown rig idling outside and no sweep coming."
+      "status": "stranded off-book on Spur Seven-Eleven with no sweep coming and a dead roster beacon"
     },
     {
       "name": "Adisa Bale",
@@ -803,7 +803,9 @@
           "summary": "Coombs does the thing he swore no one would — believes Voss would choose the cold ditch and tells Coffey the fifth walked, logging the four instead — Voss steps into the snow alive and nameless, Neve surprises everyone by taking the warm logged bunk this once because she was asked and not dragged, and far south a coast puller's clip lays the printed Ansel Rusk card on Kettering's desk as a drum begins to print again with no hand at the keys."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Coombs hauls his coast cooler north with five bodies — the caged forger \"Calder Voss,\" the boy Nix, the runner Neve, old Ferry, and a nameless sick woman — until the worn gray iron heat block browns out to a peach-pit dot and the rig dies in a drift, killing the cab light while the cage lamp clings to the last heat. He works the dead dispatch set, Voss refuses to burn the coat that is the sole record of every name he sold, and an unknown rig sits idling out in the white, offering no help."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 68
@@ -811,21 +813,17 @@
   ],
   "chapter": {
     "arc": 12,
-    "number": 68,
-    "title": "Five Bodies, Nine Bunks",
+    "number": 69,
+    "title": "Off the Book",
     "beats": [
-      "Coombs chalks his five onto his slate at the Relay Nine apron — caged \"Calder Voss,\" Nix weeping at the warm bars, Neve walking in grinning, an old man and a sick woman — and pulls the cooler north onto the ore stub before Coffey's sweep.",
-      "Under the deck the gray iron heat block browns out to a peach-pit dot, so Coombs cuts the cab light to save the last current and leaves only the cage lamp piped on the final heat.",
-      "The cooler dies in a drift off the ore stub; the cab light dies, the cage lamp holds on its last heat, and cold floods the cab while Nix stops crying to start shaking and the sick woman goes quiet.",
-      "Coombs runs the dead dispatch set and reads Coffey's consolidation: this spur is off the winter schedule, so no sweep is coming by the book.",
-      "Voss, dry behind the bars, says his coat is the only burnable bulk aboard — hundreds of paper stubs, the sole record of every name he ever sold — and refuses to feed a single page to the fire as the cage lamp is the only light left in the white."
+      "Coombs pries the dispatch set's manual board for a way out, not just news, and reads the winter schedule struck through: Spur Seven-Eleven dropped, node Anza the only lit stop, no sweep by the book. He learns the one thing that pulls help to a dropped spur — the roster beacon throwing an unreconciled-name ping north — but the beacon is dark and the block has no heat left to relight it; he signals the idling rig in the white and nothing answers, and he accepts that by the book they do not exist tonight.",
+      "With Voss's refusal now on the table, Coombs does the arithmetic it forces — lamp, two hours; bunk residual, four; which body goes first — and puts a number on the coat: it is hours of lamp heat, and hours of lamp heat is Nix breathing till dawn. He offers a trade, one page for the boy, or he takes the coat by right of the roster he keeps, and Voss calls it — the coat leaves over his dead body, because without those stubs he was never a man to any desk, only cargo that talked back. Impasse.",
+      "Coombs won't strip a living man, so he gives up his own coat to wrap the sick woman, beds Nix and Ferry in the two warm holes nearest the dying lamp, and takes the coldest bunk himself, making his body the sixth at risk. Neve watches from the cage and needles him for going soft.",
+      "Neve mocks the roster he keeps his faith in — \"filed is warm, tell that to a dropped spur\" — and for the first time Coombs stops defending the book, admitting out loud that it struck them and no one is coming by its rules. The belief that carried him his whole career cracks where the others can see it.",
+      "The sick woman, shivering in weak bursts since Culvert Nine, stops — no shiver, no cough, only stillness under Coombs's coat, the quiet that means the body has quit arguing. Coombs feels for a breath that isn't there while the lamp gutters yellow and the idling rig waits in the dark, and the coat Voss won't burn suddenly has a name and a time: hers, tonight."
     ],
     "events": [
-      "Coombs chalked his five onto his slate at Relay Nine's warm apron, caged Voss under the stub name and locked Nix in with him, took Neve's first name and the sick woman's silence, and pulled the loaded cooler north onto the ore stub ahead of Coffey's consolidation sweep.",
-      "The gray iron heat block degrades to a peach-pit dot, forcing Coombs to cut the cab light and rely solely on the cage lamp's piped heat as the rig continues north with five hours to Anza and only two hours of block life remaining.",
-      "Coombs's cooler stalls in a drift, the cab loses power, the sick woman goes quiet with no pulse, and unknown headlights appear on the horizon.",
-      "Coombs reads Coffey's consolidation order on the dead dispatch set and learns the spur is off the winter schedule with no sweep coming, just as an unknown rig's headlights fill the windshield.",
-      "Coombs and Voss argue over burning Voss's record-filled coat while an unknown rig idles outside and cuts its lights."
+      "Coombs discovers Spur Seven-Eleven has been dropped from the winter schedule, the roster beacon is dead with no heat to power it, and the idling rig outside answers no signal, leaving his crew stranded off the book."
     ]
   }
 }
