@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "inside the stalled cooler on Spur Seven-Eleven, door wedged from the inside, an unburned stub with his own given name and a plate number in his shirt pocket"
+      "status": "shut the cooler door with four warm bodies inside and carries an unburned stub with his true name and plate number in his shirt pocket."
     },
     {
       "name": "Adisa Bale",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "gone north into the open drift past the unknown rig, nameless, boarded nothing"
+      "status": "walking nameless into the white drift past the unknown rig on Spur Seven-Eleven, coatless, no plate, no card."
     },
     {
       "name": "Silt",
@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "northbound on the ore stub with an empty deck, oh-eight-thirty second entry pending, eleven cans still unclaimed."
+      "status": "on Relay Twelve's apron, engine off, no answer on the channel, an unidentified rig ticking up the spur behind him, eleven cans still on his slate"
     },
     {
       "name": "Marshal Coffey",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "at rear door with stylus over red thermal slip, cold-sweep rig idling behind him"
+      "status": "swept four lines off Spur Seven-Eleven and left Voss as an unlogged departure."
     },
     {
       "name": "Rell",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "lower bunk beside Nix, logged warm, wedge within reach and left alone"
+      "status": "took the warm logged bunk beside Nix because she was asked, not dragged."
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "lower bunk under Ferry's coat, breathing easy, four marks scratched in the window frost"
+      "status": "warm and breathing easy, four marks scratched into the frost on the cooler’s window."
     },
     {
       "name": "Ferry",
@@ -240,23 +240,42 @@
       "role": "old man in the cooler",
       "wants": "a bunk and to be left alone about the name he gave",
       "flaw": "gives a false name to anyone with a slate, then can't remember which false one he used",
-      "status": "upper bunk, steady, answering to Ferry"
+      "status": "upper bunk, steady, answering to Ferry."
+    },
+    {
+      "name": "Ondine Ferris",
+      "pronouns": "she/her",
+      "role": "Relay Twelve's tender and board-keeper",
+      "wants": "keep her node fed and off the printed network the way she always has, by never answering the line",
+      "flaw": "treats silence as safety, so her standing order not to answer is the very thing that marks Relay Twelve as an open slot and keeps the rig coming",
+      "status": ""
+    },
+    {
+      "name": "Simona \"Sim\" Ardagh",
+      "pronouns": "she/her",
+      "role": "Relay Twelve's young signal-reader",
+      "wants": "to be trusted to run the board on her own",
+      "flaw": "can't stand an open channel or an open question, so she answers or fudges a readout to force a clean result, and it's her answering that first makes the node legible to the line",
+      "status": ""
+    },
+    {
+      "name": "Bram Tulley",
+      "pronouns": "he/him",
+      "role": "Relay Twelve's switchman",
+      "wants": "keep the points where he set them and his hands busy",
+      "flaw": "would rather fight the automation with a pry bar than talk to anyone, and his stubbornness nearly gets him crushed when he goes to hand-throw a switch the rig is already taking",
+      "status": ""
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "The line has printed Ansel Rusk's name at two nodes (Relay Nine and Culvert Nine) with conflicting statuses — claimed as living crew at Relay Nine, flagged contested with File 2244 active at Culvert Nine — and an unknown rig approaches from the north on the ore stub.",
     "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
-    "The name Ansel Rusk, printed as living crew at Relay Nine and flagged contested at Culvert Nine, its single printed card now riding north to Kettering in a coast puller's clip.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
-    "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on"
+    "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
+    "The requisition drum is printing Ansel Rusk as live crew with no hand at the keys, and a driverless rig with a live self-heating cell is running north up the ore spur toward Relay Twelve, answering no channel — a node that has never once answered the line."
   ],
   "facts": [
-    "Halla Sim is wired to plate 4412 and ran north to Anza with ten cans and a yard seal under Kass's run entry.",
-    "Tobin walked onto the white spur with two days' water and no plate; Kass entered him in the margin as south, white spur, two days' water, no return.",
-    "Miko Keres is written on Culvert Nine's storeroom board in pencil by Saul's manifest sheet; she is provisional, not sold, with no badge and no plate.",
-    "Dray sold plate 4409 eleven months ago to a name still wired to a chest in Marrow Cut's shed.",
-    "Ospina holds File 2244 and the chipped crescent die at Marrow Cut; her seal authority ring blinks red and she stamped her mark into Amil's bench.",
     "A plate-less ghost rig ran past Marrow Cut toward Culvert Nine and vanished down the spur with no crew box light.",
     "The hand lamp left outside the shed has plate number 4409 scratched into its base; the rider who left it walked into the ditch and may return for the name wired to that plate.",
     "Tobin refused the false name \"Dov Rennick\" that Kass entered in her dispatcher's margin as crew in service, northbound Anza; Kass still holds that sheet.",
@@ -291,7 +310,12 @@
     "Odessa Brill surrendered her storeroom invisibility; Fenn inventoried protein bricks, condensate drums, medical kit KTR-MED-7744, and canisters.",
     "Fenn's line-trust clearance and spotless record are forfeit; her badge will be pulled by Kettering.",
     "A printed Ansel Rusk card for plate 4409 rides north with Adisa Bale's coast puller to Kettering.",
-    "The blank rig remains locked in Culvert Nine's jaw as unclaimed Anza salvage with its hand lamp burning."
+    "The blank rig remains locked in Culvert Nine's jaw as unclaimed Anza salvage with its hand lamp burning.",
+    "Voss burned his coat and stubs, erasing the only record of every name he ever sold, then walked nameless into the drift past the unknown rig on Spur Seven-Eleven.",
+    "Coombs logged four warm bodies—Neve, Ferry, Nix, and himself—on a thermal slip as departures; Coffey took the dead sick woman south as recovery.",
+    "Coombs retained an unburned stub bearing his true given name and a plate number, proof of a sale he believed was ash.",
+    "The unknown rig’s sealed factory cooler began ticking as it moved north up the ore spur, its self-heating cell trigger live with no crew box light or ramp down.",
+    "At Kettering remand hall, the coast puller delivered Ansel Rusk’s unsigned plate-4409 card and left without signing; the requisition drum then printed Ansel Rusk as live crew with no hand at the keys, and a second card began to rise."
   ],
   "arcs": [
     {
@@ -808,32 +832,64 @@
         "Coombs pried open the dead dispatch set and found Spur Seven-Eleven struck from the winter schedule, no sweep coming and the roster beacon dark for lack of heat. As the cage lamp guttered and the nameless sick woman died under his own coat, Voss slid a single stub bearing her name and the word \"tonight\" through the bars, and Coombs burned that one page for ten seconds of light — then a crew box lamp came on in the rig idling outside.",
         "Coombs tried to signal the idling ghost rig outside with his cage lamp, but the autonomous hauler ran a dead schedule and never answered. Inside the stalled cooler, Ferry's coat and Coombs's eleven-year manifest burned for minutes of light and no real heat, while Nix's breathing turned to a rattle that trailed off; Neve picked the cage lock, cocked the fire-striker over Voss's stub-lined coat, and Coombs grabbed her wrist, refusing to let her burn a logged body to keep the rest alive.",
         "To restart Nix's breathing, Voss burned his own stub-lined coat—the only record that Calder Voss ever existed—one name at a time in the lamp cup, buying back real heat that revived the boy and old Ferry. The relit roster beacon logged four warm bodies but flagged the fifth, Voss, as a discrepancy with no card or desk behind the name, and pinged the blank north to Kettering. Something that had idled dark all night in the white then scraped the hull and knocked three times at the sealed rear door, and waited.",
-        "Coffey's cold-sweep rig arrived at the stalled cooler and declared Calder Voss an unprovable discrepancy, refusing to clear the roster while Voss remained in the cage. Coombs unlocked the cage, Voss walked out into the white drift nameless, and Neve took the warm bunk beside Nix because she was asked, not dragged; as Coffey prepared to log the four and drive south, an unlit ghost rig's ramp lowered at the rear door."
+        "Coffey's cold-sweep rig arrived at the stalled cooler and declared Calder Voss an unprovable discrepancy, refusing to clear the roster while Voss remained in the cage. Coombs unlocked the cage, Voss walked out into the white drift nameless, and Neve took the warm bunk beside Nix because she was asked, not dragged; as Coffey prepared to log the four and drive south, an unlit ghost rig's ramp lowered at the rear door.",
+        "Coffey’s cold-sweep rig arrived at the stalled cooler; Coombs logged four warm bodies as departures while Voss, coatless and nameless, walked off the ramp into the white drift past an unknown rig. Coombs kept an unburned stub with his true name and plate number; the unknown rig moved north with its sealed cooler ticking, and at Kettering the unsigned Ansel Rusk card was delivered as the requisition drum began printing Ansel Rusk as live crew with no hand at the keys."
       ],
+      "summary": "A stalled coast cooler on Spur Seven-Eleven left Coombs with five bodies and no heat, forcing a choice between burning Voss’s coat—the sole record of every name he ever sold—or letting the boy and the old man freeze. Voss burned his own coat to save them, becoming an unprovable discrepancy, and Coombs logged four warm bodies as departures while Voss walked nameless into the snow. The unknown rig idled outside, then moved north with its sealed cooler ticking awake; at Kettering, Ansel Rusk’s card arrived unsigned and the drum printed him live crew again with no hand at the keys.",
+      "isClosed": true,
+      "firstChapter": 68
+    },
+    {
+      "title": "Open Slot",
+      "question": "To save itself, must a node that has always survived by never answering the line finally speak once — and can it send the cooking rig on without going dark for good or leaving the man in the cold behind it?",
+      "goal": "Relay Twelve's crew has to reverse-engineer the rule the requisition line now runs on — that it delivers an unclaimed rig with a live self-heating cell to whichever node stays silent — and use it to send the cooking rig harmlessly down the dead cinder spur before it ruptures on their apron. They end by killing their own reader to hold the points and going dark for the winter, taking in the nameless man the rig's own waste heat kept alive; the node survives, but the line only prints the next name and turns toward the next node that won't answer.",
+      "author": "baidu/ernie-5.5-flash-preview:free",
+      "plan": [
+        {
+          "title": "Eleven Cans and an Empty Apron",
+          "summary": "Teague hauls his empty deck north chasing eleven cans his slate swears wait at Relay Twelve and finds the apron dark and Ondine refusing to answer a channel begging the node to confirm an open slot — while his slate insists the rig ticking up the spur behind him is a scheduled resupply, so he alone isn't afraid of it."
+        },
+        {
+          "title": "Silence Reads as Open",
+          "summary": "Sim and Teague read the feed together and work out the line's rule — an unanswered node counts as an open slot, so the network routes unclaimed rigs to whichever node won't speak — and Sim walks them to the dead cinder spur and its pit where spent self-heating cells are dumped to cook out, so the ticking rig is a delivery carrying a live cell, not a rescue."
+        },
+        {
+          "title": "The Tick Spaces Out",
+          "summary": "Ondine still forbids answering because dark is how they've stayed fed and off the desk, so when Sim answers the channel and fudges the stock closed the silence reopens it, while Bram confirms the auto has already set the points to take the warm apron and Sim reads the cell's tick spacing wider, near cook-off — though none of them can be sure it will actually rupture."
+        },
+        {
+          "title": "The Man the Heat Kept",
+          "summary": "Voss walks in behind the rig, kept alive by the waste heat coming off the cooking cell, and drops at the switch stand, where the reader flags him as the unlogged live crew the rig is bringing, forcing the crew to choose between Ondine's silence and taking a nameless man in from the cold."
+        },
+        {
+          "title": "Throw It by Hand",
+          "summary": "with the tick nearly solid, Bram goes out to throw the points onto the cinder spur by hand, Sim kills the reader's current so the auto can't re-align — going dark, off the network, no auto-resupply all winter — and Teague, finally seeing the apron instead of his slate, drags Voss clear as the rig rolls past and cooks itself empty in the pit."
+        },
+        {
+          "title": "The Next Silent Node",
+          "summary": "dark and cold but alive on stored stock, the crew reckons with the winter-long cost of going quiet, Voss wakes nameless among people who don't need his name, and Teague claims the rig's scattered kit from the pit to cover his eleven cans — until Relay Twelve's dead reader twitches once and, far off, Kettering's drum prints the next name with no hand at the keys and another unpiloted rig turns toward the next node that won't answer."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 68
+      "firstChapter": 74
     }
   ],
   "chapter": {
-    "arc": 12,
-    "number": 73,
-    "title": "One More Night",
+    "arc": 13,
+    "number": 74,
+    "title": "Eleven Cans and an Empty Apron",
     "beats": [
-      "The unlit ghost rig's ramp finishes lowering between the cold-sweep rig and the cooler door; Voss stands in the gap, coatless, while Coffey orders Coombs to seal the door and leave him to the white. A single amber status lamp snaps on inside the dark crew box, and the ramp stops halfway down.",
-      "Coombs refuses to lock Voss in or lock him out; he tells Coffey that by the marshal's own book a man who walked off roster is no longer a discrepancy, and Coffey, after a long silence, tells him to log the four warm bodies on the thermal slip since the chalk slate is ash. Coombs writes Neve, Ferry, Nix, and himself onto the curl of paper and Coffey clips it to the roster housing.",
-      "Voss walks past the unknown rig without boarding and keeps going into the open drift, choosing the ditch over any cage or manifest; the unknown rig's headlights cut on and its ramp begins to rise behind him as Coffey's cold-sweep rig spools up and pulls away, leaving Coombs alone at the door.",
-      "Inside the cooler the four remaining bodies settle into the last heat—Nix breathing easy, Ferry steady above him, Neve still on the lower bunk—and Coombs seals the rear door to hold warmth in rather than to keep anyone out; through the narrow window he watches Voss shrink to a dark shape and then vanish behind the drift lip.",
-      "Far south at Kettering's desk, the coast puller lays the printed Ansel Rusk card for plate 4409 on Adisa Bale's in-tray, says nothing, and rides out without waiting for a signature; the unattended requisition drum shudders and begins to print again with no hand at the keys.",
-      "The drum spits out a second card bearing Ansel Rusk with no plate and no desk behind it, and the reader registers it as live crew, duplicating a name the coast puller just carried north while north on the ore stub the unknown rig's sealed metal cooler begins to tick."
+      "Teague backs his empty hauler onto Relay Twelve's apron at oh-eight-hundred, slate showing eleven cans against his queue entry, and finds no lights, no crew box light, and no answer on the channel.",
+      "Ondine refuses to key the receiver, citing her standing order never to answer the line, while Teague reads the slate's green confirmation that the rig ticking up the spur behind him is scheduled resupply.",
+      "Teague steps off the deck to wave the rig in, calling out to the empty node, unaware the approaching rig has no crew box light and is not on any manifest he can see.",
+      "Ondine's reader flickers once in the dark node but she still will not speak, insisting silence is how Relay Twelve stays fed and off the printed network.",
+      "Teague looks past his slate and sees the sealed cooler ticking faster, no ramp down, no driver, and understands the rig is not a rescue but a delivery to an open slot.",
+      "The auto throws the points onto the warm apron as the rig rolls past him with its cooler ticking solid, leaving Teague standing in the dark with eleven unclaimed cans and a node that has just confirmed itself open."
     ],
     "events": [
-      "The unlit ghost rig bridged the gap between Coffey's rig and the cooler with its ramp while Coffey ordered Coombs to seal the door on Voss; an amber status lamp snapped on inside the dark crew box, the ramp jammed halfway, and something inside moved without coming out.",
-      "Coombs refused both to seal Voss out and to re-cage him, cited Coffey's own consolidation rule that an unprovable man off roster is a departure and not a discrepancy, and Coffey conceded, taking the four names on the thermal slip and clipping the curl into the roster housing as Nix asked whether Voss was on it.",
-      "Voss walked past the unknown rig into the open drift without boarding, and Coffey's cold-sweep rig pulled away, leaving Coombs alone at the cooler door.",
-      "Coombs shuts and wedges the cooler from the inside with the four logged, watches Voss and the unknown rig vanish north, and finds one unburned stub in the ash cup bearing his own given name and a plate number, which he pockets instead of burning.",
-      "The coast puller delivered the printed Ansel Rusk card into Adisa Bale's tray without a word or a signature and rode south, and Kettering's unattended requisition drum shuddered and began punching and cranking a card by itself.",
-      "The requisition drum at Kettering prints a second Ansel Rusk card with no plate number and no human operator, registering it as live crew, while a third card begins to rise; north on the ore stub, the unknown rig's sealed cooler begins ticking as its self-heating cell activates."
+      "Teague backs his empty hauler onto Relay Twelve's dark apron at oh-eight-hundred, gets no crew box light and no answer on the channel, and hears something ticking up the ore spur behind him."
     ]
   }
 }

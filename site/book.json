@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 277861,
-  "passages": 462,
+  "words": 278451,
+  "passages": 463,
   "arcs": [
     {
       "number": 1,
@@ -74,6 +74,12 @@
       "title": "One More Night",
       "author": "nemotron-3.5-super-vl",
       "firstChapter": 68
+    },
+    {
+      "number": 13,
+      "title": "Open Slot",
+      "author": "ernie-5.5-flash-preview",
+      "firstChapter": 74
     }
   ],
   "chapters": [
@@ -587,6 +593,13 @@
       "title": "One More Night",
       "words": 3686,
       "passages": 6
+    },
+    {
+      "number": 74,
+      "numeral": "LXXIV",
+      "title": "Eleven Cans and an Empty Apron",
+      "words": 590,
+      "passages": 1
     }
   ]
 }
