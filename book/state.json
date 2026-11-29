@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at the blank-stock drawer, dead red ring still on her hand, poised to surrender it to Relay Nine's common stock"
+      "status": "Relay Nine print room, no ring, no authority, standing over the common-stock drawer"
     },
     {
       "name": "Pell",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "at the drum deck, hand off the knife, counting the tallow down"
+      "status": "Relay Nine print room, plate reading A and L, knife set down flat, last letter L written onto a common-stock card by Wren"
     },
     {
       "name": "Halla Sim",
@@ -184,8 +184,8 @@
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "Who is sitting at the other end of the wire that keeps pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
-    "Ospina's seal authority is still flagged for Kettering's morning desk review — will the desk make the ring live or leave it a bracelet?",
-    "whoever swept the drum's stock drawer left a crescent pressed in the runner and never came in out of the cold — the last blank on the line is in Voss's coat, and the thief is still in the doorway"
+    "whoever swept the drum's stock drawer left a crescent pressed in the runner and never came in out of the cold — the last blank on the line is in Voss's coat, and the thief is still in the doorway",
+    "The requisition drum printed Tobin's true name \"Ansel Rusk\" with no hand feeding it, in front of remand officer Adisa—how does the machine know a name that lives in only a few heads?"
   ],
   "facts": [
     "V. Ospina holds the chipped crescent die from Kettering's tool void; their live seal authority remains flagged for Kettering morning desk review.",
@@ -641,7 +641,8 @@
       "Coombs arrests Voss and loads him into the cage under a stub name, leaving Tobin outside as the drum begins printing on its own.",
       "Ospina and Kass claim the blank stock as Relay Nine's common property, Adisa releases the printer, and the room resolves to write Tobin in by hand before his wound kills him.",
       "Wren countersigned Tobin as living crew, Tobin wrote \"Vossler Kray\" on a recovered blank in his own hand, and Adisa stamped it wet as a true record by a known hand and witness—leaving Coombs with the chalk in his hand, deciding whether to log a boy the drum still can't card.",
-      "Coombs logs Tobin as drum hand and assigns Beck a warm bunk on the chalk slate, Beck steps off the grate lip into the light, and Ospina stands over the empty blank-stock drawer with her dead authority ring still on her hand."
+      "Coombs logs Tobin as drum hand and assigns Beck a warm bunk on the chalk slate, Beck steps off the grate lip into the light, and Ospina stands over the empty blank-stock drawer with her dead authority ring still on her hand.",
+      "Ospina dropped her dead seal-authority ring into Relay Nine's common-stock drawer and Amil set down the plate-knife while Wren wrote the last letter of them, the L, onto a living-crew card and left the A on the steel, then the unfed requisition drum printed a card bearing Tobin's true name, \"Ansel Rusk,\" which no one at Relay Nine had given it."
     ]
   }
 }
