@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine jaw apron, hitched to the brake-locked rig, refused Brill's override code, still trusting the truck's readout, Ivo's respirator at seven"
+      "status": "Culvert Nine jaw apron, tow bar still hitched, the blank rig at LOCKOUT LEVEL 3 with zero keypad attempts left and only a node service call able to release it, Ivo at seven"
     },
     {
       "name": "Kass",
@@ -687,7 +687,8 @@
       "Rhea hitches her flatbed to the blank rig's load latch to drag it out of Culvert Nine's jaw, takes up the slack, but the rig's brakes hold and its dash wakes red while her brother Ivo's respirator interval stretches to ten seconds.",
       "Rhea heaves the flatbed against the blank rig, blows the transmission temperature doing it, and the rig's pre-roll diagnostic throws a lockout that clunks its spring brakes shut and scrolls LOCKED — SERVICE OVERRIDE REQUIRED across her dash, while Ivo's breathing interval drops from ten seconds to eight.",
       "Brill tells Rhea the blank rig's spring brakes can be dumped with a loader's override code under the dash, but the code logs the keying badge against the node and would cost Culvert Nine its winter resupply, so she names her price — Rhea's name and flatbed on Culvert Nine's board through the thaw in exchange for Ivo's cells — and Rhea, at seven seconds a breath and a failing fan bearing, has to decide whether to take a fence's word.",
-      "Rhea queries the rig's diagnostic, which confirms the loader's override is service-authority work her stripped Anza clearance can't touch and that forcing the springs will redline and void the rig, so she trusts the truck over Brill and refuses the code and the human hand with it."
+      "Rhea queries the rig's diagnostic, which confirms the loader's override is service-authority work her stripped Anza clearance can't touch and that forcing the springs will redline and void the rig, so she trusts the truck over Brill and refuses the code and the human hand with it.",
+      "Rhea bleeds her flatbed's tanks, feeds the blank rig's air across a gladhand line and gets it vented, heaves again in low gear, and crawls to the jaw ring by hand while Miko's badge and a cut crimp are both refused, until the rig's diagnostic closes its override path entirely and names Culvert Nine's receiving authority as the only caller left."
     ]
   }
 }
