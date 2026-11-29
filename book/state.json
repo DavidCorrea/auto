@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "at the requisition drum, blocking automated prints until a human author claims them"
+      "status": "Culvert Nine apron, brake locked, Dray's book buttoned inside their coat"
     },
     {
       "name": "Miko",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "at the clamp, confirms Ospina's ring is dead at Relay Nine"
+      "status": "Culvert Nine apron at the flatbed's nose, badge C9-047, reporting the reader printing unattended since oh-six"
     },
     {
       "name": "the man in the pod",
@@ -661,7 +661,9 @@
           "summary": "Brill uses the jaw's emergency hand crank—the loader's rule for dead readers—to crack the lock, Rhea winches the ten good canisters onto her flatbed, and they feed Culvert Nine's crew and her brother's respirator while Fenn watches the board stay empty; the salvage moves into human bellies instead of a ledger, and Kettering's queue is broken by a cold hand on a crank."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board and crimped three transport seals (C9-4471) on the rig, the crank, and the load latch, freezing its eleven canisters for Kettering's oh-eight-hundred queue. Saul's hand-crank override was rejected—matched seal authority required—and Rhea, trusting the rig's \"not available\" diagnostic over Brill, hung the caging bolt back up while her brother Ivo's respirator ran down to fumes. Forty miles up the ore line, a boost box on the signal trunk keeps feeding the queue from a dead relay no one at Culvert Nine has reached."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 56
@@ -669,23 +671,18 @@
   ],
   "chapter": {
     "arc": 10,
-    "number": 56,
-    "title": "The Desk's Claim",
+    "number": 57,
+    "title": "The Matched Seal",
     "beats": [
-      "Fenn comes down the ore line onto Culvert Nine's apron and nails a Kettering hold flimsy to the jaw board, claiming the blank rig and the eleven canisters its dead reader logged — ten of them still good — for the oh-eight-hundred queue, and tells the crew to keep their hands off the steel until a desk a thousand miles off decides otherwise.",
-      "Odessa Brill plants herself between Fenn and the rig and refuses to release a single canister without a trade, except her storeroom's stripped bare and her crew's winter is already spent — Joss Hallen wired to plate 4217 and going cold in the shed — so she has nothing left to put on the scale; Fenn offers her a queue number and she tells him a number never warmed a body.",
-      "One of Brill's crew hauls the jaw's manual release to get the ten good cans out for the station, and the dead reader logs the pull and spits it back: the rig sits in as unclaimed Anza salvage and the clamp wants a matched seal authority, the one thing a dead pump station doesn't have; the steel holds and the food stays sealed behind it.",
-      "Rhea eases her empty flatbed up the apron to load cans for Ivo, whose respirator has dropped to a stuttering last cell in the cab, and finds the rig's brakes locked dead in the jaw across her only lane; she pulls the truck's diagnostic, trusts the readout over Brill hollering that there's a way to move it, and the readout says the rig isn't going anywhere.",
-      "To make the claim bite, Fenn posts a transport seal across the salvage that shuts the jaw to Brill's crew every bit as hard as it shuts Rhea out, and the standoff breaks his way — the cans are Kettering's now, so nobody eats them and nobody hauls them; he says the desk clears at oh-eight-hundred and never thinks to ask what Ivo's clock reads.",
-      "Ivo's respirator drags toward its last breath while Rhea stands at a locked jaw with an empty flatbed and a diagnostic she can't argue with, Brill's crew staring at ten good cans they can't reach, and Fenn waiting on a desk that's really just a wire with nobody at the far end; out at the dead relay the reader prints the next line into Kettering's queue, and the hand lamp in the rig's crew box is still burning."
+      "Kass coasts an abandoned pedal-rail down Culvert Nine's long grade, chasing a schedule-ghost they've hunted for weeks: a dead reader logging unclaimed salvage into Kettering's oh-eight-hundred queue on its own. They brake at the apron edge and see the rig frozen broadside in the jaw, the nailed flimsy, three fresh lead crimps—and, through the cab glass, a respirator gauge gone black. Hook: Miko tells them the reader keeps printing with no hand on it here, and Kass forgets the cold entirely.",
+      "Kass maps the two locks back to back: the flimsy and the C9-4471 crimps mean any cut hand voids Culvert Nine's receiving standing (Fenn's whole game), and Saul shows the rejection strip—CLAMP OVERRIDE DENIED, MATCHED SEAL AUTHORITY REQUIRED—that authority being a Bay Four seal ring like Ospina's, which is dead red and a long way off in Relay Nine's blank drawer. The jaw is shut by paper and by steel both. Hook: Rhea, coatless at the cab, says she doesn't have a morning to spend reading walls, and Kass says the wire's the one thing that kills the paper.",
+      "Kass won't cut the trunk—that's exactly what Fenn is waiting to log—so they trace it instead: follow the reader's feed out of its housing, under the apron, to a junction box where it splices into the signal trunk, the line's copper spine every reader talks along. A test clip reads live current on the trunk, flowing down the grade, not up from Culvert Nine. Hook: whatever's powering the phantom queue is up at the top of the line, where nothing's meant to have power at all.",
+      "Brill puts the torch and the caging bolts back on the table—cage the four spring brakes, crack the clamp, roll in five minutes—and Fenn names the cost flat: a cut seal or a torch scar puts C9's name on a dead wire and no rig ever stops here again. Kass makes the call that costs them: nobody cuts anything, because the claim only dies if a human turns out to be behind the queue, and that human is up the line. Hook: the breather cycles slower on the bottom of a dead cell, Rhea won't look away from the glass, and Kass takes the handlebars anyway.",
+      "Kass pedals the rail up forty miles of dark grade, trailing the copper trunk, until the line tops out at a relay hut with its door off the hinges and a repeater mast leaning over it. Inside there's warmth with no power to make it, a hand lamp, a reader on a crate still feeding, and a boost box—a hand-cranked generator clipped to the trunk—turning out just enough current to keep a dead line believable. Hook: on a shelf sits a stack of unanswered machine-ink strips, one of them a cold-weather priority for a single respirator cell.",
+      "In the lamplight a gray-thumbed scavenger works the crank, warm off stacked and diverted cans, holding the whole queue alive by hand and clearly not expecting anyone to walk in off the line. Kass sees that the thread they've chased for weeks has been a person the entire time, sitting at the far end of the wire. Hook: the reader spits a fresh strip, the figure's head comes up, and the hand lamp swings toward the shape in the doorway."
     ],
     "events": [
-      "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it.",
-      "Odessa Brill came out and refused to release a canister without a trade, showed Fenn her stripped storeroom and Joss Hallen going cold on a bunk with plate 4217, then rejected his oh-eight-hundred priority number as a promise with no hands and ordered Saul to haul the jaw's manual release, while Fenn put his hand flat on the nails of his hold.",
-      "Saul hauled the jaw's manual release crank and turned it, but the dead reader woke and printed a rejection — the clamp override requires a matched seal authority, which Culvert Nine does not have, so the ten good canisters remain locked in the rig.",
-      "Rhea finds the blank rig's spring brakes locked and its driveline inhibited across Culvert Nine's only lane, refuses Brill's offer to cage the brake chambers because her reader says the rig cannot move, and the reader's buffer shows the brakes were dumped by hand from the crew box at 04:19 with no key in the ignition.",
-      "Fenn seals the blank rig with three numbered line-trust transport seals that put Culvert Nine's receiving standing at risk, so Brill backs down and Rhea is shut out of the kingpin entirely — then the dead reader logs the seal and Kettering's queue accepts it two hours and fifty minutes early.",
-      "Ivo's last cell dims to nothing while Rhea refuses the caging bolt and gets Ivo written into Fenn's queue as a name instead of a station, and at the dead relay an unknown hand cranks a boost box to print a respirator-cell request authored by the crew box onto an unanswered stack."
+      "Kass coasts down the ore line into Culvert Nine, finds the blank rig crimped and frozen in the jaw with Ivo's respirator gauge dead in the flatbed cab, and Miko tells them the requisition reader is still printing cards with nobody at the keys."
     ]
   }
 }
