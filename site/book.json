@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 258812,
-  "passages": 429,
+  "words": 259465,
+  "passages": 430,
   "arcs": [
     {
       "number": 1,
@@ -550,8 +550,8 @@
       "number": 68,
       "numeral": "LXVIII",
       "title": "Five Bodies, Nine Bunks",
-      "words": 1501,
-      "passages": 2
+      "words": 2154,
+      "passages": 3
     }
   ]
 }
