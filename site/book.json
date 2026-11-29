@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 218576,
-  "passages": 362,
+  "words": 219108,
+  "passages": 363,
   "arcs": [
     {
       "number": 1,
@@ -461,8 +461,8 @@
       "number": 57,
       "numeral": "LVII",
       "title": "The Matched Seal",
-      "words": 2925,
-      "passages": 5
+      "words": 3457,
+      "passages": 6
     }
   ]
 }
