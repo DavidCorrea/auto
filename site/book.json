@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 270456,
-  "passages": 450,
+  "words": 270772,
+  "passages": 451,
   "arcs": [
     {
       "number": 1,
@@ -573,6 +573,13 @@
       "title": "The Record Goes Up",
       "words": 3146,
       "passages": 6
+    },
+    {
+      "number": 72,
+      "numeral": "LXXII",
+      "title": "Provable",
+      "words": 316,
+      "passages": 1
     }
   ]
 }
