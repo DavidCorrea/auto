@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "barefoot on the dead warm half of Relay Nine’s grate, plate 4409 wired through his sternum, Amil demanding to know whose chest it is"
+      "status": "plate 4409 still wired through his sternum, lacing bloomed green at the bone, barefoot on the cold half of Relay Nine’s grate"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "cold half of Relay Nine's grate, knife wrapped and unpicked, plate reads A and L, demands a table, hot water and light in the print room"
+      "status": "plate now reads only L after cutting Ansel Rusk from the pine block; knife unwrapped and used in three strokes"
     },
     {
       "name": "Halla Sim",
@@ -632,7 +632,8 @@
     ],
     "events": [
       "The print room door closes, the requisition drum jams with a half-fed blank card, and Amil Sorge steps onto the cold half of Relay Nine’s grate with a rag-wrapped plate-knife, demanding to know whose chest plate 4409 is wired to before she opens it.",
-      "Amil read the green lacing through Tobin's sternum before Kass and Ospina as witnesses, ruled it must come out tonight or take the bone, and laid their rule flat — one cut left on their own plate, and any name spoken before the knife with two witnesses must be cut."
+      "Amil read the green lacing through Tobin's sternum before Kass and Ospina as witnesses, ruled it must come out tonight or take the bone, and laid their rule flat — one cut left on their own plate, and any name spoken before the knife with two witnesses must be cut.",
+      "Voss reads Ansel Rusk from the pine block with Beck and Kass as witnesses, and Amil cuts the name from the wood, losing the A from their plate and leaving only L."
     ]
   }
 }

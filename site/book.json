@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 190035,
-  "passages": 313,
+  "words": 190439,
+  "passages": 314,
   "arcs": [
     {
       "number": 1,
@@ -406,8 +406,8 @@
       "number": 50,
       "numeral": "L",
       "title": "Two Letters",
-      "words": 1199,
-      "passages": 2
+      "words": 1603,
+      "passages": 3
     }
   ]
 }
