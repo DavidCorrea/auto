@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "in flooded pump hall at open bulkhead, meter reading phantom draw on conduit three, winch debt paid but not yet left for Anza"
+      "status": "in dry sump room, meter clipped to live busbar reading 200mA clean sine, dark except meter screen"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "inside the bulkhead room, ribs injured, badge C9-047, following against advice"
+      "status": "in dry sump room, ribs injured, hand burned from busbar contact, on floor in dark"
     },
     {
       "name": "the man in the pod",
@@ -750,7 +750,8 @@
       "Silt is dragged to the flooded lip with the canvas bag to name the feed's source, and the earlier silence pays off — Silt knew the bright-striped grease was her sister's and held her tongue to shield her. Rell and Sela Kade, estranged sisters, see each other in the dark. The wire-hand who'd rather be no one is seen; upstairs Coffey's pencil hovers over the blank inch of tape, a name one word away."
     ],
     "events": [
-      "Rhea and Miko descend into the flooded pump hall following a trail of fresh sealed-tube grease and a phantom current draw, discovering an unmarked bulkhead door standing open with warm, grid-quality air spilling out, and Miko slips inside ahead of her."
+      "Rhea and Miko descend into the flooded pump hall following a trail of fresh sealed-tube grease and a phantom current draw, discovering an unmarked bulkhead door standing open with warm, grid-quality air spilling out, and Miko slips inside ahead of her.",
+      "Rhea and Miko enter a dry sump room powered by stolen grid-quality current; Miko grabs a live busbar and gets held by current, Rhea pulls her free and reads the draw — two hundred milliamps clean sine, thin enough to read as \"unaccounted\" on desk meters — then a voice from the dark says \"You're standing in my water\" and the only light dies."
     ]
   }
 }
