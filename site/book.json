@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 219108,
-  "passages": 363,
+  "words": 219677,
+  "passages": 364,
   "arcs": [
     {
       "number": 1,
@@ -463,6 +463,13 @@
       "title": "The Matched Seal",
       "words": 3457,
       "passages": 6
+    },
+    {
+      "number": 58,
+      "numeral": "LVIII",
+      "title": "The Dead Relay",
+      "words": 569,
+      "passages": 1
     }
   ]
 }

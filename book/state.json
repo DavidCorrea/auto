@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "pedal-rail PR-ANZA-03's rear bearing running hot past the second culvert, return downhill not guaranteed"
+      "status": "dead relay hut on the ore line, facing Silt, holding the deferred respirator-cell strip"
     },
     {
       "name": "Miko",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "at the dead relay, boost-box crank stopped, hand lamp raised, just found Kass standing in the doorway"
+      "status": "dead relay hut, lamp in hand, boost box clamped to the trunk, refusing to surrender the cans or the crank"
     }
   ],
   "threads": [
@@ -662,7 +662,8 @@
         }
       ],
       "chapterSummaries": [
-        "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board and crimped three transport seals (C9-4471) on the rig, the crank, and the load latch, freezing its eleven canisters for Kettering's oh-eight-hundred queue. Saul's hand-crank override was rejected—matched seal authority required—and Rhea, trusting the rig's \"not available\" diagnostic over Brill, hung the caging bolt back up while her brother Ivo's respirator ran down to fumes. Forty miles up the ore line, a boost box on the signal trunk keeps feeding the queue from a dead relay no one at Culvert Nine has reached."
+        "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board and crimped three transport seals (C9-4471) on the rig, the crank, and the load latch, freezing its eleven canisters for Kettering's oh-eight-hundred queue. Saul's hand-crank override was rejected—matched seal authority required—and Rhea, trusting the rig's \"not available\" diagnostic over Brill, hung the caging bolt back up while her brother Ivo's respirator ran down to fumes. Forty miles up the ore line, a boost box on the signal trunk keeps feeding the queue from a dead relay no one at Culvert Nine has reached.",
+        "Kass pedaled up the ore line to a dead relay and found Silt hand-cranking a boost box that feeds a live trunk into Culvert Nine's unattended reader, printing false requisition strips for the oh-eight-hundred queue. Behind the reader, stacked self-heating cans warm the hut, and one deferred strip is a respirator cell for Rhea's brother. Kass backed toward the doorway as Silt stopped cranking, raised a hand lamp, and stepped into the light."
       ],
       "summary": "",
       "isClosed": false,
@@ -671,23 +672,18 @@
   ],
   "chapter": {
     "arc": 10,
-    "number": 57,
-    "title": "The Matched Seal",
+    "number": 58,
+    "title": "The Dead Relay",
     "beats": [
-      "Kass coasts an abandoned pedal-rail down Culvert Nine's long grade, chasing a schedule-ghost they've hunted for weeks: a dead reader logging unclaimed salvage into Kettering's oh-eight-hundred queue on its own. They brake at the apron edge and see the rig frozen broadside in the jaw, the nailed flimsy, three fresh lead crimps—and, through the cab glass, a respirator gauge gone black. Hook: Miko tells them the reader keeps printing with no hand on it here, and Kass forgets the cold entirely.",
-      "Kass maps the two locks back to back: the flimsy and the C9-4471 crimps mean any cut hand voids Culvert Nine's receiving standing (Fenn's whole game), and Saul shows the rejection strip—CLAMP OVERRIDE DENIED, MATCHED SEAL AUTHORITY REQUIRED—that authority being a Bay Four seal ring like Ospina's, which is dead red and a long way off in Relay Nine's blank drawer. The jaw is shut by paper and by steel both. Hook: Rhea, coatless at the cab, says she doesn't have a morning to spend reading walls, and Kass says the wire's the one thing that kills the paper.",
-      "Kass won't cut the trunk—that's exactly what Fenn is waiting to log—so they trace it instead: follow the reader's feed out of its housing, under the apron, to a junction box where it splices into the signal trunk, the line's copper spine every reader talks along. A test clip reads live current on the trunk, flowing down the grade, not up from Culvert Nine. Hook: whatever's powering the phantom queue is up at the top of the line, where nothing's meant to have power at all.",
-      "Brill puts the torch and the caging bolts back on the table—cage the four spring brakes, crack the clamp, roll in five minutes—and Fenn names the cost flat: a cut seal or a torch scar puts C9's name on a dead wire and no rig ever stops here again. Kass makes the call that costs them: nobody cuts anything, because the claim only dies if a human turns out to be behind the queue, and that human is up the line. Hook: the breather cycles slower on the bottom of a dead cell, Rhea won't look away from the glass, and Kass takes the handlebars anyway.",
-      "Kass pedals the rail up forty miles of dark grade, trailing the copper trunk, until the line tops out at a relay hut with its door off the hinges and a repeater mast leaning over it. Inside there's warmth with no power to make it, a hand lamp, a reader on a crate still feeding, and a boost box—a hand-cranked generator clipped to the trunk—turning out just enough current to keep a dead line believable. Hook: on a shelf sits a stack of unanswered machine-ink strips, one of them a cold-weather priority for a single respirator cell.",
-      "In the lamplight a gray-thumbed scavenger works the crank, warm off stacked and diverted cans, holding the whole queue alive by hand and clearly not expecting anyone to walk in off the line. Kass sees that the thread they've chased for weeks has been a person the entire time, sitting at the far end of the wire. Hook: the reader spits a fresh strip, the figure's head comes up, and the hand lamp swings toward the shape in the doorway."
+      "Silt holds the lamp on Kass without speaking while the reader inside prints another strip; Kass sees the boost box clamped to the trunk, the stack of self-heating cans, and the cold respirator strip in their own fist, and understands the wire has a heartbeat because a person is turning it. Silt finally answers and names the cans as their winter stock.",
+      "Saul coasts up the ore line on a pedal-rail and steps into the hut with a reclamation flimsy, reading Silt as an unlisted discrepancy to be closed rather than a person; Silt's gray knuckles tighten on the crank handle they just stopped turning. Silt admits they never cut the wire, but the remote lockout belongs to them alone and they will not surrender it.",
+      "Kass presses the cold respirator strip toward Silt and says Rhea's brother is fading at Culvert Nine while eleven canisters sit deferred behind a cell the boy needs; Silt replies that the diverted cans warm the only room on the ore line and they will not freeze so a node can eat through winter. Saul invokes line reclamation rule to declare the trunk derelict salvage with no living author.",
+      "Saul reads his authority—no plate, no board entry, no name on the manifest means no right to the wire—and tries to bind Silt as cargo under his hands claim, but Silt notes the desk voids unauthored paper, so Silt's continued silence is the only signature keeping the queue legal. Silt places a hand on the wall-mounted lockout switch and says the jaw stays shut unless they choose to open it.",
+      "Kass offers a trade—part of the salvage, a share of the cans, a logged bunk at Anza—to buy the wire and open Culvert Nine's jaw; Silt refuses, saying no trade is worth a cold hut and their bad shoulder is already the price they paid for staying warm. The reader prints a fresh strip stamped oh-eight-hundred queue while Silt's fingers close around the crank handle again.",
+      "Silt turns the boost box crank one slow revolution to prove the current still answers to their arm alone, then settles back in the dark with the lamp between Kass, Saul, and the door; Rhea's respirator keeps running down, the lockout stays live, and no paper from Kettering or Culvert Nine can move a person who will not be moved. A headlight appears up the ore line, heading toward the hut."
     ],
     "events": [
-      "Kass coasts down the ore line into Culvert Nine, finds the blank rig crimped and frozen in the jaw with Ivo's respirator gauge dead in the flatbed cab, and Miko tells them the requisition reader is still printing cards with nobody at the keys.",
-      "Kass determined the jaw was locked by both Fenn’s nailed claim and a clamp requiring a dead Bay Four ring, while Rhea demanded action before Ivo’s respirator cell died.",
-      "Kass traced the reader’s live feed to the signal trunk and found current flowing down the ore line from the top of the grade.",
-      "Brill offered the torch and caging bolts and Fenn named the cost of C9's standing, so Kass refused to cut anything, turned Fenn's own void rule against the queue, and left for the top of the line while Ivo's breather cycled slower.",
-      "Kass pedaled forty miles up the ore line, confirmed with the test clip that the current feeding Culvert Nine's phantom queue came from above, and reached a dead relay hut that was warm, lit by a hand lamp, and running a reader and a hand-cranked boost box with nobody visible at either — where the shelf of unanswered strips held a cold-weather priority for a single respirator cell deferred to the oh-eight-hundred queue.",
-      "Kass finds the weeks-long schedule-ghost is a gray-thumbed scavenger hand-cranking a boost box to keep the queue alive, warm off diverted cans, just as the reader prints again and the scavenger's lamp swings to Kass in the doorway."
+      "Silt held the lamp on Kass in silence while the reader kept printing, and when Kass asked for the hand on the crank, Silt named the stacked cans as their winter stock and refused to give up a single one."
     ]
   }
 }
