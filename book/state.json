@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at pump hall mouth, found fresh sealed-tube grease on submerged ladder rung, witnessed a light extinguish in the flooded hall"
+      "status": "in flooded pump hall at open bulkhead, meter reading phantom draw on conduit three, winch debt paid but not yet left for Anza"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "on tire rim, ribs injured, badge C9-047 identified by Coffey as a handle, defiant but physically compromised"
+      "status": "inside the bulkhead room, ribs injured, badge C9-047, following against advice"
     },
     {
       "name": "the man in the pod",
@@ -729,7 +729,8 @@
         }
       ],
       "chapterSummaries": [
-        "Dawn: Silt said \"Sela Kade\" aloud before Fenn and two witnesses, and Culvert Nine's dead reader woke on twelve volts of clean sine off a line Rhea had cut, printed the name, and pushed it down the stub until every node answered. Marshal Coffey's runner parked on air brakes: nine bunks on a warm roster at Relay Nine, or a derelict-leaning ruling. Brill named nobody, Fenn wrote their first name on a node they meant to keep, and the jaw fed out a blank inch of tape."
+        "Dawn: Silt said \"Sela Kade\" aloud before Fenn and two witnesses, and Culvert Nine's dead reader woke on twelve volts of clean sine off a line Rhea had cut, printed the name, and pushed it down the stub until every node answered. Marshal Coffey's runner parked on air brakes: nine bunks on a warm roster at Relay Nine, or a derelict-leaning ruling. Brill named nobody, Fenn wrote their first name on a node they meant to keep, and the jaw fed out a blank inch of tape.",
+        "Coffey ruled Culvert Nine a consolidation candidate — scatter the crew onto Relay Nine's nine warm bunks by dark or the stock rides the derelict queue — and Brill named nobody, so Fenn broke a career of silence to say the hard number aloud: eleven mouths, nine bunks, two left on the grade. Rhea, paying her winch debt in the jaw, found fresh hand-warm sealed-tube grease on the drive screw and the ladder rung and watched a point of light wink out in the flooded pump hall as the runner's air brakes sighed down to silence."
       ],
       "summary": "",
       "isClosed": false,
@@ -738,25 +739,18 @@
   ],
   "chapter": {
     "arc": 11,
-    "number": 63,
-    "title": "Derelict-Leaning",
+    "number": 64,
+    "title": "The Sump",
     "beats": [
-      "Coffey's tally hand climbs down, pays out a cable from the runner's flank, and plugs the cab warmer and the desk lamp into Culvert Nine's junction box — the box Rhea's dead leads run out of. Rhea, still crouched, reads the draw on her multimeter and tells Coffey he's on a ledger now whether he likes it or not: his rig is eating the feed he just called unaccounted.",
-      "Coffey walks the storeroom with the flimsy on its spring jaw and tallies out loud: ten bowls, ten full notches, shelves stacked with Anza salvage and skimmed stock that sits on no roster in the Interior. He counts eleven bodies at the table against ten strikes and writes *draw: unaccounted* without heat, the way you read a gauge.",
-      "He offers Brill the trade in front of everyone — one name for one can released to a provable node up the line — and she refuses it flat, arms folded, then does the arithmetic back at him: her crew eats tonight off ten full notches, and no roster house ever fed anybody on a promise. Miko, on the tire rim, calls him a rounding error with a pencil, and her ribs make her pay for the laugh.",
-      "Coffey goes down the line person by person asking who keeps the lights on, and gets a dodge from each: Saul looks at the grade, Miko asks what a feed thief eats, Sela repeats *no query on source* until it sounds like a fence. He writes *no name given* beside every one, and stops longest at Miko, the only person on the apron with a number he can read — C9-047.",
-      "Fenn steps in with the settled file and the paragraph that governs it, and Coffey shows them the blank inch of tape hanging out of the jaw: a settled name is not a settled node. Then Coffey says the number out loud — eleven at the table, nine bunks at Relay Nine — and Fenn, who has built a career on never saying a hard number to people who can't fix it, says it again, slower, and caps the pencil.",
-      "Rhea is put on her winch debt in the jaw with a scraper and works the wallowed drive screw where the bright stripe runs. The sealed-tube grease comes up soft and still warm, packed within the hour — while the whole apron stood watching Sela give a name — and the conduit she taped dead four days ago carries a hair of current under her thumb. On the culvert lip she finds a wet bootprint pointing down into the pump hall, not up out of it.",
-      "Coffey chalks DERELICT-LEANING on the jaw board under SELA KADE, reads the scatter order — bunks logged by dark or the stock rides up the line at oh-eight-hundred — and his tally hand starts coiling the cable, dimming the cab lamp. At the pump hall's drowned mouth Rhea lowers her hand lamp to the water and finds fresh grease smeared on the ladder rung just under the surface, and below it, in the black, a light that was burning goes out."
+      "Rhea lowers off the ladder into thigh-deep black water to find who packed the grease before Coffey's men trace it; bored, rib-broken Miko follows against her advice. The grease trail runs hand-warm bracket to bracket, Rhea's meter catches a phantom draw on a conduit she taped dead, and the trail ends at a bulkhead ajar, warm air humming behind it — Miko already through.",
+      "Inside a dry sump room kept pumped — a cot, tallow, cells racked like eggs, a can of the bright-striped grease — Miko grabs a live busbar to prove it's real and Rhea hauls her back as current bites. Rhea works the rule: the room steals current drawn so thin no desk meter reads past \"unaccounted.\" A voice: \"You're standing in my water.\" The single LED dies.",
+      "Rell the wire-hand kills their lamp by tripping a splice only she owns, then shows on the live board that she keeps the reader, the jaw, and the far junction running — Rhea knows her as the hand that filed the compressor priority she never traded for. But Rell won't be a line item: \"count me and I'm cargo.\" Rhea trusts the gauge, clips her meter to the source, needle confirms the whole feed is this room — boots hit the catwalk.",
+      "Rhea grasps Rell's current reaches the far junction that moves ghost rigs the length of the line, and Rell moves to kill every light and be a ghost. But Miko, hurting and bored, pulls a jumper to see what it runs — a dead pump roars awake, bulbs blaze, and Rell's frantic reroute to bury the surge lights Rhea's clipped meter like a flare. The tally hand's beam pins Rhea: \"the feed ends here.\"",
+      "Coffey's men follow the current into the sump; Rell kills all light to vanish, but Rhea's live meter and the raw current in the water give her up, and they corner her against the board. The turn lands — the thief is a woman living in the dark who keeps the node alive and will take the cold before a name. The marshal's man, seeing a name would make her scatterable, sends up for the author of record to ID her source.",
+      "Silt is dragged to the flooded lip with the canvas bag to name the feed's source, and the earlier silence pays off — Silt knew the bright-striped grease was her sister's and held her tongue to shield her. Rell and Sela Kade, estranged sisters, see each other in the dark. The wire-hand who'd rather be no one is seen; upstairs Coffey's pencil hovers over the blank inch of tape, a name one word away."
     ],
     "events": [
-      "Coffey's tally hand plugs the marshal's rig into Culvert Nine's junction box, drawing power from the feed Coffey called unaccounted; Rhea reads the draw and forces Coffey to confront his own rule turned against him, leaving his pencil frozen over the blank.",
-      "Coffey tallied the storeroom aloud — ten bowls, ten full notches, shelves of unrostered Anza salvage and skimmed stock — counted eleven bodies against ten strikes, and wrote *draw: unaccounted* as the extra man at the dark end kept eating off a cup that wasn't one of the ten.",
-      "Coffey offered Brill one can released to a provable node in exchange for one name, she refused it flat and did the arithmetic back at him, and Miko called him a rounding error with a pencil while her ribs made her pay for the laugh.",
-      "Coffey interrogates every person at Culvert Nine about who maintains the feed, receiving evasive answers from all eleven people plus Saul and Sela, writing \"no name given\" beside each, and pauses longest on Miko because her badge number C9-047 is the only verifiable identifier on the apron.",
-      "Fenn argued the settled name Sela Kade made Culvert Nine a legible, non-derelict node, but Coffey showed the reader's tape still had a blank inch waiting and forced the hard number — eleven at the table against nine bunks at Relay Nine — until Fenn, who built a career on never saying such a number, said it aloud and capped the pencil.",
-      "Rhea works her winch debt on the jaw's drive screw, discovers the sealed-tube grease stripe is fresh and warm (packed within the hour), feels a hair of current in the conduit she taped dead four days ago, and finds a wet bootprint on the culvert lip pointing down into the flooded pump hall.",
-      "Coffey posts the derelict-leaning ruling and scatter order while his tally hand coils the cable, and Rhea discovers fresh grease on the submerged pump hall ladder rung and sees a light go out in the deep water below."
+      "Rhea and Miko descend into the flooded pump hall following a trail of fresh sealed-tube grease and a phantom current draw, discovering an unmarked bulkhead door standing open with warm, grid-quality air spilling out, and Miko slips inside ahead of her."
     ]
   }
 }

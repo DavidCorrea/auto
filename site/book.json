@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 242619,
-  "passages": 402,
+  "words": 242979,
+  "passages": 403,
   "arcs": [
     {
       "number": 1,
@@ -511,6 +511,13 @@
       "title": "Derelict-Leaning",
       "words": 3685,
       "passages": 7
+    },
+    {
+      "number": 64,
+      "numeral": "LXIV",
+      "title": "The Sump",
+      "words": 360,
+      "passages": 1
     }
   ]
 }
