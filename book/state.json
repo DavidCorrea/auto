@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "kneeling at table, applying crowbar to Tobin's sternum lacing"
+      "status": "print-room table at Relay Nine, empty-handed, crowbar on the floor, plate 4409 handed over"
     },
     {
       "name": "Pell",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "holding plate 4409 in his coat pocket beside the last blank card, sale closed and stamped on his stub"
+      "status": "print room at Relay Nine, plate 4409 in his coat pocket beside the closed-sale stub and the last blank card"
     }
   ],
   "threads": [
@@ -634,7 +634,8 @@
     ],
     "events": [
       "Kass positions the lamp, Ospina seats the crowbar under Tobin's yard-lacing, Beck and Wren step in as witnesses, and Tobin throws out a string of false names until Ospina begins to lever and he chokes it off.",
-      "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there."
+      "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there.",
+      "Ospina cut the old lacing and lifted plate 4409 off Tobin's chest and handed it to Voss, who pocketed it as delivery taken on his closed sale; then Tobin shouted his own chosen name, \"Vossler Kray,\" in front of Beck and Wren, binding Amil to a second cut with only one letter left on their plate."
     ]
   }
 }
