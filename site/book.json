@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 178919,
-  "passages": 295,
+  "words": 179276,
+  "passages": 296,
   "arcs": [
     {
       "number": 1,
@@ -379,8 +379,8 @@
       "number": 47,
       "numeral": "XLVII",
       "title": "Margin Hold",
-      "words": 1542,
-      "passages": 3
+      "words": 1899,
+      "passages": 4
     }
   ]
 }
