@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 195678,
-  "passages": 323,
+  "words": 196270,
+  "passages": 324,
   "arcs": [
     {
       "number": 1,
@@ -413,8 +413,8 @@
       "number": 51,
       "numeral": "LI",
       "title": "The Cage at the Door",
-      "words": 2318,
-      "passages": 5
+      "words": 2910,
+      "passages": 6
     }
   ]
 }
