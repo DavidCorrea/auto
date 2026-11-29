@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "crouched at reader base, multimeter reading 12V clean sine on dead line, tracing conduit to pump hall, wrench ready"
+      "status": "standing on the apron, multimeter in hand, winch debt unpaid, left glove indexed with bright stripe of sealed-tube grease not hers"
     },
     {
       "name": "Kass",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "on Culvert Nine's apron at the jaw board, slate in hand, pencil in the blank beside SELA KADE"
+      "status": "on Culvert Nine's apron, slate in hand, pencil frozen over blank beside SELA KADE, rig drawing forty watts off the feed he ruled unaccounted"
     },
     {
       "name": "Rell",
@@ -728,7 +728,9 @@
           "summary": "Coffey logs Culvert Nine kept rather than dissolved because erasing it would stop his own schedule — the price being the invisibility Brill lived by, Silt marked as answerable, Rell finally counted, Rhea's winch day paid, and Fenn's spotless record broken to write a home as real — and as the marshal's rig pulls out, a headlight that shouldn't yet know the node's name swings onto the now-legible grade."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Dawn: Silt said \"Sela Kade\" aloud before Fenn and two witnesses, and Culvert Nine's dead reader woke on twelve volts of clean sine off a line Rhea had cut, printed the name, and pushed it down the stub until every node answered. Marshal Coffey's runner parked on air brakes: nine bunks on a warm roster at Relay Nine, or a derelict-leaning ruling. Brill named nobody, Fenn wrote their first name on a node they meant to keep, and the jaw fed out a blank inch of tape."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 62
@@ -736,23 +738,19 @@
   ],
   "chapter": {
     "arc": 11,
-    "number": 62,
-    "title": "A Name Anyone Can Read",
+    "number": 63,
+    "title": "Derelict-Leaning",
     "beats": [
-      "Dawn on Culvert Nine's apron: Brill's crew eats their fill while Fenn waits at the jaw board — the tally slate that holds a node's count — pencil over one blank line he needs filled by oh-eight-thirty, the hour the desk settles a file. Food but no name reads as empty, and empty reads as derelict. Brill, built to be no one's name, says nothing. Hook: Fenn warns he writes the node vacant at the bell — and Silt picks up their canvas bag and steps onto the apron.",
-      "Silt, who never leaves the dead relay and skims diverted salvage to stay warm, agrees to give a name but names a price: the feed stays theirs to run and no one asks where the current comes from. Brill objects — a spoken name is a handle any desk can grab. Miko and Saul are called to witness. Hook: Silt opens their mouth, and the jaw's dead reader, its feed cut days ago, lights a green eye it has no power for.",
-      "Before Fenn, Miko, and Saul, Silt says their own name twice, plain: Sela Kade. The witnesses say it back and mark the tally to stand behind it; Kass matches it to the margin sheet. Rhea checks the reader's line for feeding current and finds power that shouldn't be there, and can't say why. Hook: the green eye holds, and something deep in the jaw housing begins to print on its own.",
-      "Fenn's pencil finally touches the board: SELA KADE, the first name he's put on a node he means to keep. The reader, on a wire no one at Culvert Nine cut, pushes the entry live down the line, and a distant bell answers, one node waking the next. Kass sees the whole line can now read the node's name. Hook: the answer bell still rings when a heavy rig grinds up the ore stub toward the station that just turned legible.",
-      "The node scrambles: a name on the line makes the fat storeroom and unaccounted feed a target. Brill rages that Sela hung a handle on every soul who ate here; Fenn feels his clean-slate creed buckle against the fed home before him. Rhea keeps a hand on the reader, not trusting its diagnostics. Hook: the rig's brakes hiss at the top of the grade and its headlight swings across the apron.",
-      "A man in a consolidation marshal's coat steps down with a slate — Coffey, who folds scattered off-schedule nodes into fewer provable ones before deep cold — and reads the legible node like a line he can already close. Hook: his pencil finds the space beside the fresh name, and behind them all the reader clicks awake, waiting to see whose name it pushes next."
+      "Coffey's tally hand climbs down, pays out a cable from the runner's flank, and plugs the cab warmer and the desk lamp into Culvert Nine's junction box — the box Rhea's dead leads run out of. Rhea, still crouched, reads the draw on her multimeter and tells Coffey he's on a ledger now whether he likes it or not: his rig is eating the feed he just called unaccounted.",
+      "Coffey walks the storeroom with the flimsy on its spring jaw and tallies out loud: ten bowls, ten full notches, shelves stacked with Anza salvage and skimmed stock that sits on no roster in the Interior. He counts eleven bodies at the table against ten strikes and writes *draw: unaccounted* without heat, the way you read a gauge.",
+      "He offers Brill the trade in front of everyone — one name for one can released to a provable node up the line — and she refuses it flat, arms folded, then does the arithmetic back at him: her crew eats tonight off ten full notches, and no roster house ever fed anybody on a promise. Miko, on the tire rim, calls him a rounding error with a pencil, and her ribs make her pay for the laugh.",
+      "Coffey goes down the line person by person asking who keeps the lights on, and gets a dodge from each: Saul looks at the grade, Miko asks what a feed thief eats, Sela repeats *no query on source* until it sounds like a fence. He writes *no name given* beside every one, and stops longest at Miko, the only person on the apron with a number he can read — C9-047.",
+      "Fenn steps in with the settled file and the paragraph that governs it, and Coffey shows them the blank inch of tape hanging out of the jaw: a settled name is not a settled node. Then Coffey says the number out loud — eleven at the table, nine bunks at Relay Nine — and Fenn, who has built a career on never saying a hard number to people who can't fix it, says it again, slower, and caps the pencil.",
+      "Rhea is put on her winch debt in the jaw with a scraper and works the wallowed drive screw where the bright stripe runs. The sealed-tube grease comes up soft and still warm, packed within the hour — while the whole apron stood watching Sela give a name — and the conduit she taped dead four days ago carries a hair of current under her thumb. On the culvert lip she finds a wet bootprint pointing down into the pump hall, not up out of it.",
+      "Coffey chalks DERELICT-LEANING on the jaw board under SELA KADE, reads the scatter order — bunks logged by dark or the stock rides up the line at oh-eight-hundred — and his tally hand starts coiling the cable, dimming the cab lamp. At the pump hall's drowned mouth Rhea lowers her hand lamp to the water and finds fresh grease smeared on the ladder rung just under the surface, and below it, in the black, a light that was burning goes out."
     ],
     "events": [
-      "At dawn on Culvert Nine's apron, Fenn warns they will write the node vacant at oh-eight-thirty unless a name fills the blank tally line; Silt steps forward from the dead relay with their canvas bag and refuses the vacant designation.",
-      "Silt states their terms for naming — the feed stays theirs, no questions about the current source — Brill objects that a spoken name creates a handle any desk can grab, Miko and Saul are called as witnesses and take position at the tally slate, and as Silt opens their mouth to speak their name, the jaw's dead reader (feed cut days ago) inexplicably lights a green eye.",
-      "Silt names themselves Sela Kade before witnesses Miko and Saul, Kass records it in the margin, and Rhea discovers live grid-quality power on the reader's dead leads feeding from the flooded pump hall — then the jaw housing begins printing on its own.",
-      "Fenn writes Sela Kade on the tally slate, the dead reader pushes the entry live down the line triggering a chain of answering bells, and a heavy rig's diesel is heard grinding up the ore stub toward the now-legible node.",
-      "The name goes live on the line, Brill confronts Sela over the cost of visibility, Fenn's resolve cracks, Rhea confirms impossible power feeding the reader from the pump hall, and Coffey's consolidation rig crests the grade and stops on the apron.",
-      "Consolidation marshal Coffey stepped down onto Culvert Nine's apron, read the fed node as a rounding error, and put his pencil in the blank space beside Sela Kade's name while the reader's print head woke and waited for the next."
+      "Coffey's tally hand plugs the marshal's rig into Culvert Nine's junction box, drawing power from the feed Coffey called unaccounted; Rhea reads the draw and forces Coffey to confront his own rule turned against him, leaving his pencil frozen over the blank."
     ]
   }
 }

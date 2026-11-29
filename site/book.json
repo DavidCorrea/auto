@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 238934,
-  "passages": 395,
+  "words": 239322,
+  "passages": 396,
   "arcs": [
     {
       "number": 1,
@@ -504,6 +504,13 @@
       "title": "A Name Anyone Can Read",
       "words": 2996,
       "passages": 6
+    },
+    {
+      "number": 63,
+      "numeral": "LXIII",
+      "title": "Derelict-Leaning",
+      "words": 388,
+      "passages": 1
     }
   ]
 }
