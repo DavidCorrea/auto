@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "still on her spike at the tie, margin sheet at hip, radio crackling with desk count resuming at sixty-one"
+      "status": "on the ties climbing toward Tobin's siding, margin grayed out, no dispatcher authority, spike claimed by Ospina"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "climbing the ties from ground nine toward Tobin's siding, carrying Ansel Rusk's pine block inside her coat, crowbar on shoulder, ring steady red"
+      "status": "holds dispatcher ground at foot of grade, File 2244 hung on spike, pine block (Ansel Rusk name) in coat, crowbar on shoulder, climbing toward siding"
     },
     {
       "name": "Pell",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "standing in the headlamp spill at ground nine, empty-handed, the pine block gone from him"
+      "status": "standing in headlamp spill at spur mouth, hands lowered, pine block taken, gray-lipped and cold"
     }
   ],
   "threads": [
@@ -581,7 +581,8 @@
       "Kass examines the sealed rig from ballast level, discovering a fresh left-handed seal twist (not standard for any yard on the line) and a warm hand lamp in the empty crew box, while an unknown voice on the radio claims desk authority and demands she release the rig.",
       "Ospina returns from the switch stand and offers Kass a Kettering manifest form to write Tobin as cargo, explaining the desk's arithmetic: at the next bell the blocked main clears and everything on it becomes unclaimed salvage, so writing the boy as cargo gets him a bunk and Kass a warm ride south.",
       "Beck emerges from the dark carrying the pine block with Ansel Rusk's name cut into it, and when Ospina raises her voice at him he folds instantly and holds the block out with both hands.",
-      "Ospina refused to read the name on Kass's ground, took the pine block off Beck when he flinched at her raised voice, sealed it inside her coat to keep the letters from swelling shut with frost, and started up the ties toward Tobin's siding with the crowbar on her shoulder."
+      "Ospina refused to read the name on Kass's ground, took the pine block off Beck when he flinched at her raised voice, sealed it inside her coat to keep the letters from swelling shut with frost, and started up the ties toward Tobin's siding with the crowbar on her shoulder.",
+      "Kass steps off her dispatcher's ground to intercept Ospina, causing her margin to gray out and lose legal authority; Ospina immediately claims the spike and ground, while Kass begins climbing the ties toward the siding to reach Tobin."
     ]
   }
 }
