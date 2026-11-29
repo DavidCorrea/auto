@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "Relay Nine print room, plate off, chest packed and taped, no card, no name any machine will read"
+      "status": "Relay Nine cold grate, plate off, taped chest, unlisted and refusing, offered a bunk in Coombs's cage"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Nine print room, plate blank, knife wrapped and set down on grease box, no letters left to cut"
+      "status": "on the drum's deck, hand on the glass, blank plate, under the hold"
     },
     {
       "name": "Halla Sim",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "print room, plate 4409 and stub and the last blank card in his coat, refused to spend it"
+      "status": "Relay Nine apron, fraud-flagged not carded, last blank still in his coat"
     }
   ],
   "threads": [
@@ -637,7 +637,8 @@
       "Amil drew the green lacing out of Tobin's sternum in one wet pull and packed and shimmed and taped the hole while Tobin named Joss Hallen aloud before two witnesses, binding Amil to a cut they must pay for with the last letter on their own plate, and the hand lamp in the doorway dropped its light onto that letter and stayed there.",
       "Ospina cut the old lacing and lifted plate 4409 off Tobin's chest and handed it to Voss, who pocketed it as delivery taken on his closed sale; then Tobin shouted his own chosen name, \"Vossler Kray,\" in front of Beck and Wren, binding Amil to a second cut with only one letter left on their plate.",
       "Amil cuts the last letter L off their own plate, wraps the knife, sets it down, and Tobin's laugh dies as the name survives only in four heads.",
-      "Kass ran Tobin through the requisition drum by weight, palm, blank plate and pencil margin, and the machine read nothing and printed no card while the robbed stock drawer came out empty and Voss kept the last blank in his coat."
+      "Kass ran Tobin through the requisition drum by weight, palm, blank plate and pencil margin, and the machine read nothing and printed no card while the robbed stock drawer came out empty and Voss kept the last blank in his coat.",
+      "Coombs's horn sounds the live hold, Bale cards everyone he can at the drum while Tobin, Beck, Amil and Voss come up uncarded, and Coombs makes Tobin his offer of a warm logged bunk — then Bale calls Amil to the glass and the drum begins to read the hand of a person with no name left."
     ]
   }
 }
