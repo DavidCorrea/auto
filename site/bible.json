@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "Relay Nine print room, no ring, no authority, standing over the common-stock drawer"
+      "status": "at the Relay Nine apron with her seal authority dead and her ring surrendered into the blank drawer, still holding File 2244."
     },
     {
       "name": "Pell",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "At Kettering bay three with Voss and Ospina; filed compressor priority from Culvert Nine's reader and holds File 2244 for Marlowe's physical recovery."
+      "status": "Culvert Nine apron, hold flimsy nailed to the jaw board, waiting out the hours in the station office"
     },
     {
       "name": "Saul",
@@ -104,7 +104,7 @@
       "role": "Anza's unlisted second stowaway; former Bay 4 \"lid-hand\" who held crates shut and counted seals aloud",
       "wants": "to put down the count running in her head and stop being no one",
       "flaw": "certain she sealed a man to death, so she'd rather be nobody than be the person who did it",
-      "status": "at the print-room table, countersigned Tobin as living crew under her own hand"
+      "status": "at the print-room table, countersigned Tobin as living crew and wrote L for Amil, lamp base in hand."
     },
     {
       "name": "Coombs",
@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "at cage tender, hand on belt, preparing to enforce the hold despite Adisa"
+      "status": "cage tender at the Relay Nine apron with Voss inside, nine bunks and five bodies, Tobin and Beck logged on his chalk slate."
     },
     {
       "name": "Adisa Bale",
@@ -120,7 +120,7 @@
       "role": "Kettering desk remand officer",
       "wants": "to confirm the lid-hand record and execute the coast-roster hold before the hour",
       "flaw": "treats a confirmed record as a true one",
-      "status": "at the print-room table, stamped the card wet and declared it a true record; drum still unprinted and held"
+      "status": "lifted his palm from the drum, voided his own coast-roster hold, and remains at Relay Nine with his wet-stamped flimsy."
     },
     {
       "name": "Orlin Dray",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on print-room table, name written and stamped as Vossler Kray, logged locally as drum hand"
+      "status": "on the print-room table with a tallow-packed chest wound, Vossler Kray written and stamped as living crew, logged as drum hand, and the drum printed Ansel Rusk which he claims."
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Nine print room, plate reading A and L, knife set down flat, last letter L written onto a common-stock card by Wren"
+      "status": "plate-knife set down flat at Relay Nine, chest plate reads A and L, with the letter L now written on paper by Wren."
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "off the grate lip, assigned a warm bunk on Coombs's chalk slate"
+      "status": "off the grate lip, logged a warm bunk on Coombs’s chalk slate beside Tobin, pine block still hidden in his coat."
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,15 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "loaded into Coombs's cage under a stub name, riding north"
+      "status": "caged by Coombs under the stub name Calder Voss and riding north, stripped of blanks and authority."
+    },
+    {
+      "name": "Silt",
+      "pronouns": "they/them",
+      "role": "dead-relay scavenger",
+      "wants": "keep the diverted salvage flowing so they stay warm through winter",
+      "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
+      "status": ""
     }
   ],
   "threads": [
@@ -184,16 +192,10 @@
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "Who is sitting at the other end of the wire that keeps pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
-    "whoever swept the drum's stock drawer left a crescent pressed in the runner and never came in out of the cold — the last blank on the line is in Voss's coat, and the thief is still in the doorway",
-    "The requisition drum printed Tobin's true name \"Ansel Rusk\" with no hand feeding it, in front of remand officer Adisa—how does the machine know a name that lives in only a few heads?"
+    "Who is at the other end of the wire pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
+    "Who is the figure standing in Relay Nine's open door with the hand lamp, and why won't they come out?"
   ],
   "facts": [
-    "V. Ospina holds the chipped crescent die from Kettering's tool void; their live seal authority remains flagged for Kettering morning desk review.",
-    "File 2244 was opened for the physical recovery of Marlowe from Anza before the next shift bell; Ospina left the desk walking toward a rig as her authority ring blinked red.",
-    "Kass now holds a heavy gray work glove with tape across one knuckle and a cleanly cut disc missing from the palm; Miko confirmed a second person rode in the med rig's tool void from Kettering to Anza and was counting numbers in the dark.",
-    "Ivo is breathing on Anza mains compressor power at the relay shop after Rhea installed the final cartridge; his diaphragm remains patched with a disc of heavy glove rubber.",
-    "Wren Cardoso gave herself to Coombs at Anza's ore stub, then cut her own wrists free and returned to Anza; she wrote her real name on the shop board and Marlowe countersigned her as living crew, shop hand.",
-    "Rhea proved the respirator patch sustaining Ivo was cut from Wren's palm and confirmed Marlowe is breathing on Anza's plate as living crew, not cargo.",
     "Kass matched the chipped crescent die to V. Ospina and linked it to the eleven short seals Nour struck full at the Anza jaw to pay Culvert Nine's resupply; Nour confessed to the arrangement.",
     "Wren cut Doan's orange locker cord with the seal knife, logging a broken seal; Doan's draw-line key is dead, clearance withdrawn, and they remain at the ore stub unsealed.",
     "V. Ospina arrived at Anza carrying File 2244 and wearing a red-blinking seal authority ring, seeking to remand Marlowe as cargo; Kettering's morning desk refused the hold and issued Wren a summons to appear at oh-eight-hundred instead.",
@@ -227,7 +229,13 @@
     "Ospina's seal authority ring reads dead red after Kettering read File 2244; her hold flimsy is ruined and illegible, and she carries File 2244 and the chipped crescent die onto Relay Nine's apron.",
     "Beck carried the cell-less lamp base to the apron, helped jam the wedge under the tender's wheel, and is with Tobin at Relay Nine.",
     "A figure stands in Relay Nine's open door holding a hand lamp, did not come out to help, shone the lamp on Tobin's plate number 4409, and something inside the door began to print.",
-    "Cira's count in the cut below reached one hundred and ended."
+    "Cira's count in the cut below reached one hundred and ended.",
+    "Tobin wrote Vossler Kray on a Relay Nine common-stock card; Wren Cardoso countersigned it and Adisa Bale stamped it Kettering red as living crew.",
+    "Coombs caged Voss north under the stub name Calder Voss and logged Tobin as drum hand and Beck as a warm bunk on his chalk slate at Relay Nine.",
+    "Ospina dropped their dead red seal authority ring into Relay Nine’s swept blank-stock drawer, surrendering Bay Four Shift Two authority and making the drawer common stock.",
+    "Amil Sorge’s chest plate reads only A and L; Wren wrote the letter L onto common-stock paper for them, and Amil set their plate-knife down flat.",
+    "The requisition drum printed a card bearing Ansel Rusk in machine ink with no hand at the keys; Tobin claimed it as his own name.",
+    "Adisa Bale voided his own oh-eight-hundred coast-roster hold by declaring the drum’s blind-feed confirmation false paper because no person stood behind it."
   ],
   "arcs": [
     {
@@ -615,34 +623,64 @@
         "Adisa Bale came up the grade with a folder of flimsies, read the drum's loop, and confirmed Plate 4409 as freight because a confirmed record is a true one, then posted the coast-roster hold: anyone the drum can't card rides north in Coombs's cage at oh-eight-hundred. Wren stepped off the tender ladder onto the grate and refused the bunk, and Beck planted his boots beside Tobin for the second time in his life. When Bale demanded one name he could write, Voss sold him \"Ansel Rusk\" out of his own coat, Bale wrote it and asked the apron if anybody answered to it, and nobody did.",
         "Voss traded the chipped crescent die for the requisition drum's keys, leaving Ospina empty-handed and sealing Culvert Nine's jaw shut on Miko's canisters; a warm thermal cartridge appeared outside the print-room door from an unknown listener; Amil cut plate 4409 from Tobin's sternum, packed the hole with tallow and steel, and Voss pocketed the plate and his closed-sale stub as the drum spat out a nameless card.",
         "Amil cut the green lacing and plate 4409 out of Tobin's sternum, packed the hole with tallow and a shim, and spent their last letter off their own chest, so the boy's name lives in four heads and nowhere a machine will take it. Voss pocketed the plate and his closed-sale stub; the drum reads nothing on Tobin, and its stock drawer turns out swept, a crescent pressed in the runner. Coombs's cage waits with nine bunks and a lit stove, and the hold goes live at the hour with Tobin and Beck unlisted.",
-        "At oh-eight-hundred Adisa executed the hold, confirming Plate 4409 as freight and walking Tobin toward Coombs's warm cage while Beck planted his boots and Wren offered herself in his place. Ospina read the floor until Adisa counted the drum: twenty-two in, twenty-two out, one sheet fed blind and never printed. Voss surrendered the rusted plate and his closed-sale stub. Then the hand-lamp rider stepped inside and the door dropped its bar, sealing the thief, the stock, and the only warm light — with Tobin outside, tallow running out."
+        "At oh-eight-hundred Adisa executed the hold, confirming Plate 4409 as freight and walking Tobin toward Coombs's warm cage while Beck planted his boots and Wren offered herself in his place. Ospina read the floor until Adisa counted the drum: twenty-two in, twenty-two out, one sheet fed blind and never printed. Voss surrendered the rusted plate and his closed-sale stub. Then the hand-lamp rider stepped inside and the door dropped its bar, sealing the thief, the stock, and the only warm light — with Tobin outside, tallow running out.",
+        "Voss opened the print room to the lamp-rider, whose hand on the requisition drum kept it spitting blanks until someone spoke the boy’s name; Adisa Bale voided his own coast-roster hold as false paper with no one behind it, Coombs caged Voss under the stub name Calder Voss, and Tobin wrote Vossler Kray on a common-stock card that Wren countersigned and Adisa stamped. The drum then printed Ansel Rusk in machine ink with no hand at the keys, and Tobin claimed it as his own."
       ],
+      "summary": "At Relay Nine, Voss controlled the last blanks while Amil cut plate 4409 from Tobin’s chest, losing his own last letter. Adisa voided his coast-roster hold as false paper with no author behind it. Tobin wrote Vossler Kray on common stock; Wren countersigned him as living crew; Adisa stamped it; Coombs logged Tobin and Beck and caged Voss north under a stub name. Ospina surrendered her dead authority ring into the blank drawer. The drum then printed Ansel Rusk unaided, and Tobin claimed it as his own.",
+      "isClosed": true,
+      "firstChapter": 49
+    },
+    {
+      "title": "The Blind Queue",
+      "question": "Who is pulling Culvert Nine's unclaimed canisters into Kettering's oh-eight-hundred queue, and will anyone open the blank rig before the crew freezes?",
+      "goal": "Fenn arrives at Culvert Nine to claim the blank rig's salvage for Kettering's oh-eight-hundred queue; Odessa Brill refuses to trade, Rhea is trapped with her brother's failing respirator, and Kass follows the wire to a dead relay where a scavenger holds the switch—together they void the claim, crank the jaw open, and unload the canisters to feed people instead of a ledger.",
+      "author": "baidu/ernie-5.5-flash-preview:free",
+      "plan": [
+        {
+          "title": "The Desk's Claim",
+          "summary": "Fenn marches onto Culvert Nine's apron with a Kettering hold flimsy and lays claim to the blank rig's eleven canisters under the oh-eight-hundred queue, while Odessa Brill refuses to release a single canister without a trade and Rhea finds her flatbed blocked by the rig's locked brakes; the salvage is claimed, the jaw is closed to Brill's crew, and Rhea is stranded with her brother's respirator still failing."
+        },
+        {
+          "title": "The Matched Seal",
+          "summary": "Kass traces the dead reader's wire to a dead relay on the ore line and learns from Saul that the receiving jaw needs a matched seal authority to open, but Ospina's ring is dead in Relay Nine's blank drawer; the blockage is both legal and mechanical, and the wire leads to a person, not a system."
+        },
+        {
+          "title": "The Dead Relay",
+          "summary": "Kass and Saul find Silt living at the dead relay, boosting the wire with a hand lamp and living off diverted canisters, and Silt admits they never cut the wire but will not shut it off because the salvage is all they have for winter; the wire's operator is a scavenger who controls the remote lockout and refuses to leave."
+        },
+        {
+          "title": "The Brother's Breath",
+          "summary": "Rhea tries to tow the blank rig out of the jaw with her flatbed, but the rig's diagnostic lockout engages and seals the brakes, and she refuses to ask Brill for the override code because she trusts the truck's readout more than a person's word; the rig is immovable and Rhea's flaw cuts off the simplest escape."
+        },
+        {
+          "title": "The Blind Feed",
+          "summary": "Fenn readies to seal the rig for Kettering transport until Kass points out that a queue with no human author behind it is false paper, and she pressures Silt into cutting the wire; Kettering's claim becomes unactionable, Fenn is left holding illegible paper, and the canisters are trapped between authorities."
+        },
+        {
+          "title": "The Unload",
+          "summary": "Brill uses the jaw's emergency hand crank—the loader's rule for dead readers—to crack the lock, Rhea winches the ten good canisters onto her flatbed, and they feed Culvert Nine's crew and her brother's respirator while Fenn watches the board stay empty; the salvage moves into human bellies instead of a ledger, and Kettering's queue is broken by a cold hand on a crank."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 49
+      "firstChapter": 56
     }
   ],
   "chapter": {
-    "arc": 9,
-    "number": 55,
-    "title": "Blank Stock",
+    "arc": 10,
+    "number": 56,
+    "title": "The Desk's Claim",
     "beats": [
-      "Voss works the bright key and throws the drop bar; the door swings on the unlisted lamp-rider, rime on the hood, a card half-fed, the drawer swept to bare wood. Light and heat come back to the apron and Tobin's clock eases, but the rider doesn't run — they lay a hand on the drum and say it kept handing back blanks because not one of them would say the boy's name into it, and that name lives nowhere but in four heads.",
-      "Adisa turns his own rule around: the record he confirmed was fed by an unknown hand, so he holds the printer, because a false record has an author and the author is what the desk takes. The hold on Tobin has no true paper behind it now — and neither does the boy, cargo nor crew, just a hole in Coombs's count.",
-      "Coombs takes Voss, the forger his own drum cannot card, and writes him into the cage under the name off the top stub in his coat — a man riding north as somebody he sold a card to once. Going, he tells them the recovered stock is the only honest paper on the line, and that stock eats names.",
-      "Ospina and Kass haul the blanks and Voss's last card onto the drum deck and make the drawer Relay Nine's, no one person's to sell, while Beck stops guarding a pocket that's already empty. With stock in hand they turn to Tobin, tallow nearly gone, and the room understands no machine will take him — someone has to write him true by hand and stand behind it.",
-      "On the print-room table, Kass holding the lamp: Wren countersigns Tobin as living crew, Tobin writes \"Vossler Kray\" on the card in his own hand, and Adisa stamps it wet — a record by a known hand and a witness beats one a machine was fed. Coombs has to decide what he logs a boy who just put himself on the board.",
-      "Coombs logs Tobin as drum hand and counts Beck a bunk aloud off the chalk slate, one spellable name filling one warm hole, and Beck comes off the grate lip into the light. Ospina crosses to the stock drawer with the dead ring still on her hand.",
-      "Ospina drops the dead red ring in among the blanks, the last of her authority gone into common stock, and Amil sets the plate-knife flat and lets Wren write the last letter of them onto a card. Then the drum, which nobody is feeding, rolls over once and prints a card with a name no one at Relay Nine gave it."
+      "Fenn comes down the ore line onto Culvert Nine's apron and nails a Kettering hold flimsy to the jaw board, claiming the blank rig and the eleven canisters its dead reader logged — ten of them still good — for the oh-eight-hundred queue, and tells the crew to keep their hands off the steel until a desk a thousand miles off decides otherwise.",
+      "Odessa Brill plants herself between Fenn and the rig and refuses to release a single canister without a trade, except her storeroom's stripped bare and her crew's winter is already spent — Joss Hallen wired to plate 4217 and going cold in the shed — so she has nothing left to put on the scale; Fenn offers her a queue number and she tells him a number never warmed a body.",
+      "One of Brill's crew hauls the jaw's manual release to get the ten good cans out for the station, and the dead reader logs the pull and spits it back: the rig sits in as unclaimed Anza salvage and the clamp wants a matched seal authority, the one thing a dead pump station doesn't have; the steel holds and the food stays sealed behind it.",
+      "Rhea eases her empty flatbed up the apron to load cans for Ivo, whose respirator has dropped to a stuttering last cell in the cab, and finds the rig's brakes locked dead in the jaw across her only lane; she pulls the truck's diagnostic, trusts the readout over Brill hollering that there's a way to move it, and the readout says the rig isn't going anywhere.",
+      "To make the claim bite, Fenn posts a transport seal across the salvage that shuts the jaw to Brill's crew every bit as hard as it shuts Rhea out, and the standoff breaks his way — the cans are Kettering's now, so nobody eats them and nobody hauls them; he says the desk clears at oh-eight-hundred and never thinks to ask what Ivo's clock reads.",
+      "Ivo's respirator drags toward its last breath while Rhea stands at a locked jaw with an empty flatbed and a diagnostic she can't argue with, Brill's crew staring at ten good cans they can't reach, and Fenn waiting on a desk that's really just a wire with nobody at the far end; out at the dead relay the reader prints the next line into Kettering's queue, and the hand lamp in the rig's crew box is still burning."
     ],
     "events": [
-      "Voss opens the print room and restores heat and light, and the lamp-rider reveals the drum has been returning blanks because no one will speak Tobin’s true name into it.",
-      "Adisa voided his own coast-roster hold by declaring the drum record authorless and false, seized the requisition printer, and left Tobin uncarded and in limbo while Coombs moved to take him anyway.",
-      "Coombs arrests Voss and loads him into the cage under a stub name, leaving Tobin outside as the drum begins printing on its own.",
-      "Ospina and Kass claim the blank stock as Relay Nine's common property, Adisa releases the printer, and the room resolves to write Tobin in by hand before his wound kills him.",
-      "Wren countersigned Tobin as living crew, Tobin wrote \"Vossler Kray\" on a recovered blank in his own hand, and Adisa stamped it wet as a true record by a known hand and witness—leaving Coombs with the chalk in his hand, deciding whether to log a boy the drum still can't card.",
-      "Coombs logs Tobin as drum hand and assigns Beck a warm bunk on the chalk slate, Beck steps off the grate lip into the light, and Ospina stands over the empty blank-stock drawer with her dead authority ring still on her hand.",
-      "Ospina dropped her dead seal-authority ring into Relay Nine's common-stock drawer and Amil set down the plate-knife while Wren wrote the last letter of them, the L, onto a living-crew card and left the A on the steel, then the unfed requisition drum printed a card bearing Tobin's true name, \"Ansel Rusk,\" which no one at Relay Nine had given it."
+      "Fenn nailed a Kettering hold flimsy to Culvert Nine's jaw board, claimed the blank rig and its eleven canisters (ten good) for the oh-eight-hundred queue, and ordered the crew and Rhea hands-off the steel until the distant desk cleared it."
     ]
   }
 }

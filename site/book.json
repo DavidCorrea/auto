@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 211488,
-  "passages": 351,
+  "words": 212154,
+  "passages": 352,
   "arcs": [
     {
       "number": 1,
@@ -56,6 +56,12 @@
       "title": "Blank Stock",
       "author": "nemotron-3.5-super-vl",
       "firstChapter": 49
+    },
+    {
+      "number": 10,
+      "title": "The Blind Queue",
+      "author": "ernie-5.5-flash-preview",
+      "firstChapter": 56
     }
   ],
   "chapters": [
@@ -443,6 +449,13 @@
       "title": "Blank Stock",
       "words": 3555,
       "passages": 7
+    },
+    {
+      "number": 56,
+      "numeral": "LVI",
+      "title": "The Desk's Claim",
+      "words": 666,
+      "passages": 1
     }
   ]
 }
