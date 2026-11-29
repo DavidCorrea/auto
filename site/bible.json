@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "crouched at the drum's stock drawer with the crowbar claw in the gap, drawer open a quarter inch, seal unbroken"
+      "status": "holds chipped crescent die and drum keys, standing at print-room table"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "holds the chipped crescent die on the drum casing, offered it for the drawer and keys"
+      "status": "traded die away, no longer holds it"
     },
     {
       "name": "Pell",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "holds the last blank card in his coat, controls the drum keys, wants plate 4409 cut from Tobin tonight, has warned Ospina the drawer is empty"
+      "status": "last blank card remains in his coat, controls when the drum prints"
     }
   ],
   "threads": [
@@ -633,7 +633,8 @@
       "Tobin gives Voss delivery instead: the plate off his chest and into his hand tonight, in front of two witnesses, name not included, in exchange for the print-room table and the shop's tallow, and Voss takes it because a closed sale can be stamped on a stub. Tobin says yes out loud twice with Beck and Wren standing on the grate as his two witnesses, Amil unwraps the knife and warns the room that any name spoken before them now costs a letter, and behind the shut door the drum starts printing with no hand on the keys and no stock in the drawer."
     ],
     "events": [
-      "Ospina offered the chipped crescent die to Voss, explaining it opens any receiving jaw on the line; Voss countered that he wants plate 4409 delivered off Tobin's chest tonight, and warned Ospina the drum's stock drawer is empty so she'd be buying a board that prints nothing."
+      "Ospina offered the chipped crescent die to Voss, explaining it opens any receiving jaw on the line; Voss countered that he wants plate 4409 delivered off Tobin's chest tonight, and warned Ospina the drum's stock drawer is empty so she'd be buying a board that prints nothing.",
+      "Kass exposes the crimped crescent in Voss's coat seam, forcing a trade of the chipped die for the drum keys with Voss's hand on them, and Voss states his rule that only a card cut from that drawer's stock and printed by the key-holder counts, keeping the last blank in his coat."
     ]
   }
 }
