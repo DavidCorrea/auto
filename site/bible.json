@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "watching from the cage, coat unburned"
+      "status": "stripped off his stub-lined coat behind the cage bars, preparing to burn it himself to save Nix"
     },
     {
       "name": "Silt",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "crouched at cage door, fire-striker cocked, waiting for Coombs to yield"
+      "status": "still crouched at cage door, fire-striker cocked, waiting for Coombs to yield"
     },
     {
       "name": "Nix",
@@ -232,7 +232,7 @@
       "role": "boy runner, twelve, coast-roster property",
       "wants": "a warm bunk with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking.",
-      "status": "dead, no pulse, cradled by Coombs on the bottom bunk"
+      "status": "no pulse, held in Coombs's arms on the bottom bunk, body cooling"
     },
     {
       "name": "Ferry",
@@ -826,7 +826,8 @@
       "The roster beacon relights from the warmth and tries to log the five bodies, but it finds no record behind the name Calder Voss—only ash where his proof should be—and flags a discrepancy that pings north to Kettering."
     ],
     "events": [
-      "Nix dies, Coombs releases Neve's wrist to cradle the boy, and Neve remains crouched at the cage door with her fire-striker cocked, waiting for him to yield."
+      "Nix dies, Coombs releases Neve's wrist to cradle the boy, and Neve remains crouched at the cage door with her fire-striker cocked, waiting for him to yield.",
+      "Voss strips off his stub-lined coat behind the cage bars and offers to burn his only record of names sold in exchange for Nix's life, forcing Coombs to choose between the paper and the boy."
     ]
   }
 }
