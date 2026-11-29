@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 244204,
-  "passages": 406,
+  "words": 244871,
+  "passages": 407,
   "arcs": [
     {
       "number": 1,
@@ -516,8 +516,8 @@
       "number": 64,
       "numeral": "LXIV",
       "title": "The Sump",
-      "words": 1585,
-      "passages": 4
+      "words": 2252,
+      "passages": 5
     }
   ]
 }
