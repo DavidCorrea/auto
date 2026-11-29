@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine apron at the reader pedestal, tool roll in hand, jaw lock traced to the trunk feed forty miles up the ore line"
+      "status": "still gripping the C9 crank, no relay clearance, has offered the flatbed to Brill in exchange for crank use"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "at bunk frame, counting breaths in loader's cadence, badge C9-047 (storeroom board)"
+      "status": "switched the squeeze bag to her left arm at count forty; Ivo's mask does not fog, breath still unconfirmed"
     },
     {
       "name": "the man in the pod",
@@ -687,7 +687,8 @@
       "The hauler runs out empty and Rhea sits on the flatbed step with her brother breathing without her hands, no clearance, a lighter tool roll, and Brill's crew already carrying stock deeper into the culvert; then a pumped hand lamp comes down the grade from the dead relay with a trolley ticking behind it and people on it who have a name to say out loud to the officer with the badge."
     ],
     "events": [
-      "Rhea trades her name and ANZ-MECH-112 into Fenn's line-trust book under paragraph nine, cuts crimp C9-4472 and drops the numbered lead into the jaw recess so the load latch swings loose, but the jaw itself does not move because the drive nut still wants the crank, and the crank still wears Culvert Nine's own crimp and number."
+      "Rhea trades her name and ANZ-MECH-112 into Fenn's line-trust book under paragraph nine, cuts crimp C9-4472 and drops the numbered lead into the jaw recess so the load latch swings loose, but the jaw itself does not move because the drive nut still wants the crank, and the crank still wears Culvert Nine's own crimp and number.",
+      "Brill names her price a third time and Rhea refuses, offering the flatbed instead while Miko switches arms and Ivo's mask stays clear."
     ]
   }
 }
