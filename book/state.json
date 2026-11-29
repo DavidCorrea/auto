@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "Culvert Nine storeroom apron, arms uncrossed, refused to name anyone to Coffey's face"
+      "status": "at Culvert Nine storeroom table, arms uncrossed, node logged fed and staffed on her terms, invisibility broken"
     },
     {
       "name": "Fenn",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "at north hatch, has declared Culvert Nine derelict-leaning, rig on grade losing power"
+      "status": "binder closed with eleven names on fed side, no derelict marks, rig rolling north toward junction"
     },
     {
       "name": "Rell",
@@ -216,7 +216,6 @@
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "somebody cut a bright stripe in the jaw's drive screw and packed it with sealed-tube grease that is neither Rhea's nor Brill's — Silt recognized the mark on Rhea's glove and said nothing",
     "Who has been keeping Culvert Nine's dead reader and receiving jaw alive from inside — the same unseen hand that filed the compressor priority and packed the drive screw with sealed-tube grease no one on the apron owns?",
-    "Brill will not hand over a can without a trade and built the station to be no one's name, and she still holds Rhea's winch-and-flatbed debt — what does she spend when the node is dragged into the light?",
     "The jaw reader has fed a blank inch of tape and is waiting to print a second name — Coffey's slate has room for one too"
   ],
   "facts": [
@@ -756,7 +755,8 @@
       "Rell reaches the dead relay junction box and grounds the source clip with her bare palm to keep Coffey's rig powered, burning her hand and lighting the junction's status green as an unknown headlight swings onto the grade.",
       "Coffey ordered the last two slate marks filled with Rhea and the unnamed wire-hand and called the transport wagon to the storeroom ramp, but Culvert Nine's eleven stood between the cages and the door and Miko refused to sign her badge away, leaving Coffey with one mark struck and the second still blank.",
       "Silt emptied their salvage bag onto Coffey's table, spoke \"Sela Kade\" before Fenn and two witnesses, and claimed the stolen current as their own accountable account until thaw, so the node's reader printed a person onto the line instead of a leak.",
-      "Silt names Rell Kade as living crew and witness-stands her feed, Rhea and Miko back it, Fenn writes her into the node's book and the line prints and repeats the name, and Coffey sends his tally man north up the stub for her while the unlit rig starts rolling that way too."
+      "Silt names Rell Kade as living crew and witness-stands her feed, Rhea and Miko back it, Fenn writes her into the node's book and the line prints and repeats the name, and Coffey sends his tally man north up the stub for her while the unlit rig starts rolling that way too.",
+      "Brill surrenders Culvert Nine's invisibility and lets Coffey log the entire node — stockpile, ten notches, all eleven crew by name — because a named, accountable node cannot be erased, and her secrecy would now get them killed."
     ]
   }
 }

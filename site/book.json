@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 251517,
-  "passages": 418,
+  "words": 252267,
+  "passages": 419,
   "arcs": [
     {
       "number": 1,
@@ -530,8 +530,8 @@
       "number": 66,
       "numeral": "LXVI",
       "title": "The Junction",
-      "words": 2378,
-      "passages": 4
+      "words": 3128,
+      "passages": 5
     }
   ]
 }
