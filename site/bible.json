@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "doorway, arms folded, silent, watching her crew drift to the chalk"
+      "status": "storeroom floor, arms uncrossed, stockpile offered and refused, nothing left to hold the node with"
     },
     {
       "name": "Fenn",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "at grade edge, lookout, gave no name, watching line north"
+      "status": "storeroom door frame, shoulder set, physically between Brill and the shelves"
     },
     {
       "name": "Wren",
@@ -208,7 +208,7 @@
       "role": "the wire-hand; ex dead-relay tender living in Culvert Nine's sump, keeping its reader, jaw, and the line's far junction alive on scavenged current, Silt's estranged sister",
       "wants": "to keep the lights burning so the place and she both exist",
       "flaw": "won't be counted — she'd rather stay an uncounted ghost than be named and answerable, and her secrecy is what makes the node's feed read \"unaccounted\"",
-      "status": "uncounted, between tally men, source clip in fist"
+      "status": "storeroom north end, uncounted, thumb on the source clip, weight shifting toward the door"
     }
   ],
   "threads": [
@@ -754,7 +754,8 @@
       "Coffey ends the sump standoff without a name, moves the entire confrontation to the storeroom, and sets up a chalk slate offering nine warm bunks at Relay Nine by dark — the rest to the derelict queue — with Rell standing uncounted among them.",
       "Coffey reads the deep-cold forecast and nine crew sign for the warm bunks at Relay Nine, filling the left side of the slate; five more of Brill's hungriest crew drift toward the two remaining marks on the right without speaking; Brill stays silent in the doorway, arms folded, not stopping them; Coffey waits with chalk in hand.",
       "Miko picked up Coffey's chalk and started signing herself onto an empty bunk line, and Rhea knocked her knuckles off the slate and argued her off it before the mark became a name.",
-      "Coffey offered Silt a staffed node and a name on his board in exchange for giving up the second pair of hands in the sump grease; Silt named the current instead of the woman, refused, and the far junction's power began to fail."
+      "Coffey offered Silt a staffed node and a name on his board in exchange for giving up the second pair of hands in the sump grease; Silt named the current instead of the woman, refused, and the far junction's power began to fail.",
+      "Brill offered Coffey the entire ten-notch stockpile in trade for erasing Culvert Nine from every book, Saul blocked the storeroom, and Coffey refused — the station has been legible since dawn, and an unwritten consignor is a file on himself — leaving the two empty marks on the right of the slate to be filled."
     ]
   }
 }
