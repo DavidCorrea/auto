@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "holding Nix against his chest, retreated to the rear wall, ceded the aisle"
+      "status": "cooler door latched and sealed, holding Nix as heat returns"
     },
     {
       "name": "Adisa Bale",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "out of the cage, standing in the cooler aisle with his stub-lined coat, preparing to burn it stub by stub in the lamp cup"
+      "status": "coat reduced to ash and charred threads, record destroyed, standing in the sealed cooler aisle"
     },
     {
       "name": "Silt",
@@ -224,7 +224,7 @@
       "role": "runner who has slipped every cage Coombs ever built",
       "wants": "to stay nobody's — unlogged, uncounted, free even if the ditch is cold",
       "flaw": "reads every warm thing as a leash and can't take a hand without looking for the chain.",
-      "status": "cage door open, fire-striker lowered but still in hand, watching Voss"
+      "status": "fire-striker lowered, standing by sealed door watching the exterior threat"
     },
     {
       "name": "Nix",
@@ -828,7 +828,8 @@
     "events": [
       "Nix dies, Coombs releases Neve's wrist to cradle the boy, and Neve remains crouched at the cage door with her fire-striker cocked, waiting for him to yield.",
       "Voss strips off his stub-lined coat behind the cage bars and offers to burn his only record of names sold in exchange for Nix's life, forcing Coombs to choose between the paper and the boy.",
-      "Voss steps out of the cage into the cooler aisle with his stub-lined coat, and Coombs yields the space while the idling rig outside abruptly kills its headlight, plunging the white into darkness."
+      "Voss steps out of the cage into the cooler aisle with his stub-lined coat, and Coombs yields the space while the idling rig outside abruptly kills its headlight, plunging the white into darkness.",
+      "Voss burns his stub-lined coat name by name in the lamp cup, sealing the cooler as warmth returns, while an unknown presence approaches from the rig outside."
     ]
   }
 }
