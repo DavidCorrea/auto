@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "standing on dispatcher's ground at siding, margin sheet fresh-lined, pencil ready, witness line blank"
+      "status": "on dispatcher's ground at siding, margin sheet fresh-lined, pencil poised to write true name silently, realizing written names don't wake Amil's knife"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "on siding ground, seal ring dead red, File 2244 live on reader, crowbar in hand, demanding true name from Kass"
+      "status": "at cab ladder, crowbar ready, dead red ring, File 2244 live, pine block buttoned in coat, waiting for true name to be spoken into reader"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "wired into dead tender on siding, plate 4409 at sternum, gray-lipped and freezing, just spoke false name to Ospina"
+      "status": "wired in cab, plate 4409, gray-lipped freezing, gave false name Vossler Kray"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on tender step with cell-less lamp base (scratched 4409), holding position, silent witness"
+      "status": "on tender step, cell-less lamp base, silent witness, knows the rule"
     }
   ],
   "threads": [
@@ -579,7 +579,8 @@
     "events": [
       "Kass reaches the siding, reclaims dispatcher's ground by chalking the rail, finds Tobin dying in the cold cab with plate 4409 wired to his chest, and learns from Beck that her margin sheet's witness line is blank with only a false name entered — while Ospina climbs the ties behind her carrying the pine block with Tobin's true name.",
       "Ospina reaches Tobin's stalled tender on the siding, reads him the cargo clause from File 2244, and offers him a warm cage at Kettering if he speaks his true name into her live reader — otherwise he freezes as unclaimed derelict cargo.",
-      "Tobin defiantly gives Ospina the false name \"Vossler Kray,\" which she rejects because it won't match his wired plate; Ospina then turns to Kass, identifying her as the only one who can write a true name that will hold."
+      "Tobin defiantly gives Ospina the false name \"Vossler Kray,\" which she rejects because it won't match his wired plate; Ospina then turns to Kass, identifying her as the only one who can write a true name that will hold.",
+      "Kass works through the rules aloud, realizing they can write Tobin's true name from the pine block onto their margin sheet without speaking it, avoiding Amil's knife rule which only triggers on spoken names."
     ]
   }
 }
