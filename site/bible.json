@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at Culvert Nine's jaw, gave her word and the flatbed's winch for one day's hauling; flatbed stays through the thaw; no clearance; crank now free of Culvert Nine's mark"
+      "status": "in the jaw recess at Culvert Nine, no clearance, lighter tool roll, rear bearing now going dry"
     },
     {
       "name": "Kass",
@@ -689,7 +689,8 @@
     "events": [
       "Rhea trades her name and ANZ-MECH-112 into Fenn's line-trust book under paragraph nine, cuts crimp C9-4472 and drops the numbered lead into the jaw recess so the load latch swings loose, but the jaw itself does not move because the drive nut still wants the crank, and the crank still wears Culvert Nine's own crimp and number.",
       "Brill names her price a third time and Rhea refuses, offering the flatbed instead while Miko switches arms and Ivo's mask stays clear.",
-      "Brill destroyed the last C9-marked steel on the line by flicking crimp C9-4471 into the dark under the jaw, then struck a new trade — Rhea's word and the flatbed's winch for a day's hauling — and brought the freed crank down to the jaw's socket."
+      "Brill destroyed the last C9-marked steel on the line by flicking crimp C9-4471 into the dark under the jaw, then struck a new trade — Rhea's word and the flatbed's winch for a day's hauling — and brought the freed crank down to the jaw's socket.",
+      "Rhea gave up the tallow and graphite she was saving for the flatbed's rear bearing to pack the dry drive screw, the jaw cracked a hand's width with eleven cans shifting behind it, and Rhea found bright fresh tool marks and someone else's grease on the thread showing the screw had been turned before without Brill's leave."
     ]
   }
 }
