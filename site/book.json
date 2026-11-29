@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 273302,
-  "passages": 455,
+  "words": 274175,
+  "passages": 456,
   "arcs": [
     {
       "number": 1,
@@ -578,8 +578,8 @@
       "number": 72,
       "numeral": "LXXII",
       "title": "Provable",
-      "words": 2846,
-      "passages": 5
+      "words": 3719,
+      "passages": 6
     }
   ]
 }
