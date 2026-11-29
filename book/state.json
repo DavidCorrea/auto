@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "Culvert Nine jaw board, in-transit flimsy now void by his own rule (blank author line), logged \"reader dead, 0806, feed cut at origin\" in his line-trust book instead of a disposition"
+      "status": "Culvert Nine jaw board, hold flimsy pulled, line-trust book clean, logged as air"
     },
     {
       "name": "Saul",
@@ -185,13 +185,20 @@
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
       "status": "at the signal trunk pedestal at the foot of the dead relay grade, feed cut, named author of record in Kass's margin"
+    },
+    {
+      "name": "Teague",
+      "pronouns": "he/him",
+      "role": "Kettering oh-eight-hundred hauler driver",
+      "wants": "eleven cans against the queue entry and a clean run closed before the cold",
+      "flaw": "reads a deck by its slate and cannot see an empty apron",
+      "status": ""
     }
   ],
   "threads": [
     "Fenn filed compressor priority from Culvert Nine's reader without the trade Rhea refused — she says whoever did it explains it at the desk",
     "Culvert Nine's dead reader is pushing seasons of unclaimed salvage into Kettering's oh-eight-hundred queue over a wire no one at Culvert Nine ever cut — who is sitting at the other end of it?",
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
-    "Who is at the other end of the wire pushing Culvert Nine's unclaimed salvage into Kettering's oh-eight-hundred queue?",
     "iron came onto iron down the grade — a switch thrown and wheels climbing toward the dead relay",
     "Fenn has offered to countersign a line-trust crimp break if Rhea gives her name and badge for the book — breaking it costs her the last of her standing as a mechanic, and Miko's squeeze count is running out of arm."
   ],
@@ -691,7 +698,8 @@
       "Brill names her price a third time and Rhea refuses, offering the flatbed instead while Miko switches arms and Ivo's mask stays clear.",
       "Brill destroyed the last C9-marked steel on the line by flicking crimp C9-4471 into the dark under the jaw, then struck a new trade — Rhea's word and the flatbed's winch for a day's hauling — and brought the freed crank down to the jaw's socket.",
       "Rhea gave up the tallow and graphite she was saving for the flatbed's rear bearing to pack the dry drive screw, the jaw cracked a hand's width with eleven cans shifting behind it, and Rhea found bright fresh tool marks and someone else's grease on the thread showing the screw had been turned before without Brill's leave.",
-      "Rhea winched the ten good canisters out of the cracked jaw one at a time, left the runaway eleventh hissing in the pit, cut the deferred respirator cell out of the seventh can and seated it in Ivo's housing so he breathed on his own, and Culvert Nine's crew ate on the apron as a hauler came onto the ore stub switch."
+      "Rhea winched the ten good canisters out of the cracked jaw one at a time, left the runaway eleventh hissing in the pit, cut the deferred respirator cell out of the seventh can and seated it in Ivo's housing so he breathed on his own, and Culvert Nine's crew ate on the apron as a hauler came onto the ore stub switch.",
+      "The oh-eight-hundred hauler arrives with an empty deck, Fenn voids Kettering's claim as released to hands with no author of record and pulls his flimsy off the jaw board, and Teague logs him as air just as dispatch calls a second eleven-can entry with a blank author."
     ]
   }
 }
