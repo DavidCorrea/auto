@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "inside the dead relay hut with the jaw's rejection flimsy and a reclamation flimsy, no crank, no authority Silt recognizes"
+      "status": "dead relay hut, reclamation and hands claims both refused, flimsy pocketed unread, no authority Silt recognizes"
     },
     {
       "name": "Wren",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "dead relay hut on the ore line, lamp set on the shelf, owns the boost box and the jaw's remote lockout switch, has read Culvert Nine's and Relay Nine's traffic both ways"
+      "status": "dead relay hut on the ore line, palm flat on the wall-mounted lockout switch, crank handle released, jaw left shut"
     }
   ],
   "threads": [
@@ -685,7 +685,8 @@
     "events": [
       "Silt held the lamp on Kass in silence while the reader kept printing, and when Kass asked for the hand on the crank, Silt named the stacked cans as their winter stock and refused to give up a single one.",
       "Saul arrived on a pedal-rail and read Silt as a discrepancy to be closed; Silt admitted they never cut the wire but claimed the boost box and the jaw's remote lockout switch as theirs alone, and revealed they have read every strip the reader prints in both directions.",
-      "Kass pressed the deferred respirator strip on Silt and argued for Ivo's air while Silt refused to freeze for a node's winter; Saul declared the boost-box trunk derelict salvage with no living author, and the reader answered by printing a hold reading NO AUTHOR ON FILE."
+      "Kass pressed the deferred respirator strip on Silt and argued for Ivo's air while Silt refused to freeze for a node's winter; Saul declared the boost-box trunk derelict salvage with no living author, and the reader answered by printing a hold reading NO AUTHOR ON FILE.",
+      "Saul tried to bind Silt as unclaimed hands under his reclamation flimsy, and Silt turned it back on him — with no plate, no board entry and no name on any strip, Saul's paper is unauthored, and Silt's silence is the only signature keeping the oh-eight-hundred queue legal — then put a hand on the wall switch and declared the jaw stays shut until Silt chooses, while the reader printed the respirator cell down to 40 ahead with no hand on the crank."
     ]
   }
 }
