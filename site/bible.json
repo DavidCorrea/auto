@@ -120,7 +120,7 @@
       "role": "Kettering desk remand officer",
       "wants": "to confirm the lid-hand record and execute the coast-roster hold before the hour",
       "flaw": "treats a confirmed record as a true one",
-      "status": "Relay Nine apron, crossing toward the drum with the card loop in reach"
+      "status": "Relay Nine apron, holding flimsies, 4409 confirmed as freight, coast-roster hold announced for the hour."
     },
     {
       "name": "Orlin Dray",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "bare feet on grate, blue and steaming, receiving heat from Coombs's stove for the first time since Voss killed the warm half"
+      "status": "bare feet on grate at Relay Nine, plate 4409 wired to sternum, listed as freight by Kettering desk, refuses the cage."
     },
     {
       "name": "Amil Sorge",
@@ -632,7 +632,8 @@
     ],
     "events": [
       "Coombs parks a cage-tender across the apron mouth, cutting off escape and bringing heat to Tobin's bare feet.",
-      "Adisa Bale steps down off the Anza tender with his flimsies, reads the apron like a manifest, and announces he's there to confirm the lid-hand record and run the coast-roster hold before the hour, while Wren stops apart at the foot of the ladder."
+      "Adisa Bale steps down off the Anza tender with his flimsies, reads the apron like a manifest, and announces he's there to confirm the lid-hand record and run the coast-roster hold before the hour, while Wren stops apart at the foot of the ladder.",
+      "Adisa Bale reads the drum's card loop and Tobin's chest plate, confirms 4409 as freight in bond, and writes down Tobin's objection without changing his status."
     ]
   }
 }
