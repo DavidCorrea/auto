@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "standing on the apron, multimeter in hand, winch debt unpaid, left glove indexed with bright stripe of sealed-tube grease not hers"
+      "status": "at junction box, multimeter reading twelve volts clean, left glove index stripe of unknown sealed-tube grease still visible"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "left flank witness, badge C9-047, on tire rim favoring ribs, count stopped at forty-nine"
+      "status": "on tire rim, ribs injured, badge C9-047 identified by Coffey as a handle, defiant but physically compromised"
     },
     {
       "name": "the man in the pod",
@@ -80,7 +80,7 @@
       "role": "receiver and fence at Culvert Nine, a dead pump station down the ore line",
       "wants": "to feed her own crew through winter off the stockpile she skimmed, without her station becoming a name anyone can read",
       "flaw": "burned once, she now trusts a full storeroom over any person's promise and can't hand anything over without a trade",
-      "status": "storeroom doorway, arms folded, ten full notches, refusing to trade or name anyone, now exposed on a legible node"
+      "status": "in storeroom doorway, arms folded, ten full notches, refused trade"
     },
     {
       "name": "Fenn",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "jaw board, pencil capped, first name written on a node they meant to keep, clean-slate creed buckling against fed reality"
+      "status": "at jaw board, pencil capped, witnessed exchange"
     },
     {
       "name": "Saul",
@@ -96,7 +96,7 @@
       "role": "Culvert Nine lookout",
       "wants": "keep Brill's stockpile secured for winter",
       "flaw": "treats every outsider as a thief until the storeroom disagrees",
-      "status": "right flank witness, hand lamp unlit, flimsy in pocket, watching the grade"
+      "status": "at grade edge, lookout, gave no name, watching line north"
     },
     {
       "name": "Wren",
@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "on Culvert Nine's apron, slate in hand, pencil frozen over blank beside SELA KADE, rig drawing forty watts off the feed he ruled unaccounted"
+      "status": "on Culvert Nine apron with completed flimsy showing eleven \"no name given\" entries, has ruled node derelict-leaning but not yet executed scatter order"
     },
     {
       "name": "Rell",
@@ -752,7 +752,8 @@
     "events": [
       "Coffey's tally hand plugs the marshal's rig into Culvert Nine's junction box, drawing power from the feed Coffey called unaccounted; Rhea reads the draw and forces Coffey to confront his own rule turned against him, leaving his pencil frozen over the blank.",
       "Coffey tallied the storeroom aloud — ten bowls, ten full notches, shelves of unrostered Anza salvage and skimmed stock — counted eleven bodies against ten strikes, and wrote *draw: unaccounted* as the extra man at the dark end kept eating off a cup that wasn't one of the ten.",
-      "Coffey offered Brill one can released to a provable node in exchange for one name, she refused it flat and did the arithmetic back at him, and Miko called him a rounding error with a pencil while her ribs made her pay for the laugh."
+      "Coffey offered Brill one can released to a provable node in exchange for one name, she refused it flat and did the arithmetic back at him, and Miko called him a rounding error with a pencil while her ribs made her pay for the laugh.",
+      "Coffey interrogates every person at Culvert Nine about who maintains the feed, receiving evasive answers from all eleven people plus Saul and Sela, writing \"no name given\" beside each, and pauses longest on Miko because her badge number C9-047 is the only verifiable identifier on the apron."
     ]
   }
 }
