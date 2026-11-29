@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "Relay Nine apron at the barred print-room door, plate 4409 and the closed-sale stub on the drum deck, drum keys and last blank in his coat"
+      "status": "loaded into Coombs's cage under a stub name, riding north"
     }
   ],
   "threads": [
@@ -637,7 +637,8 @@
     ],
     "events": [
       "Voss opens the print room and restores heat and light, and the lamp-rider reveals the drum has been returning blanks because no one will speak Tobin’s true name into it.",
-      "Adisa voided his own coast-roster hold by declaring the drum record authorless and false, seized the requisition printer, and left Tobin uncarded and in limbo while Coombs moved to take him anyway."
+      "Adisa voided his own coast-roster hold by declaring the drum record authorless and false, seized the requisition printer, and left Tobin uncarded and in limbo while Coombs moved to take him anyway.",
+      "Coombs arrests Voss and loads him into the cage under a stub name, leaving Tobin outside as the drum begins printing on its own."
     ]
   }
 }
