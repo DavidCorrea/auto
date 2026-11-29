@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 163850,
-  "passages": 266,
+  "words": 164582,
+  "passages": 267,
   "arcs": [
     {
       "number": 1,
@@ -351,8 +351,8 @@
       "number": 43,
       "numeral": "XLIII",
       "title": "The Ring Stops",
-      "words": 1211,
-      "passages": 2
+      "words": 1943,
+      "passages": 3
     }
   ]
 }

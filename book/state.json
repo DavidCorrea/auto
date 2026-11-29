@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "foot of the grade, dispatch ground claimed via spike and chalk, margin sheet rewritten with Tobin as crew in service northbound Anza (witness blank), dispatcher's standing note added"
+      "status": "at foot of grade on dispatcher's ground (spike and chalk), holding margin sheet with Tobin entered as crew in service, hot hub behind her on PR-ANZA-03, die on tie untouched"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "at the bottom of the spur grade, ring steady red, holding File 2244 and the chipped die, waiting for the tender to stop."
+      "status": "at foot of grade, holding File 2244, seal authority ring steady red (dead), crowbar in hand, chipped crescent die set on tie between them"
     },
     {
       "name": "Pell",
@@ -576,7 +576,8 @@
     ],
     "events": [
       "Kass chocks the pedal-rail PR-ANZA-03 at the foot of the grade, confirms its bearing is cooked blue-black, drives a spike to claim dispatch ground, chalks her mark, rewrites her margin entry with Tobin's real name as living crew northbound Anza with witness blank, and adds a dispatcher's standing note that the entry holds while she stands her ground.",
-      "Ospina came down the grade with a crowbar and demanded a countersign from a seal authority ring gone steady red, and Kass explained that a steady light means Kettering closed the file and the authority died with it, leaving Ospina holding nothing but a crowbar and something metal in their coat."
+      "Ospina came down the grade with a crowbar and demanded a countersign from a seal authority ring gone steady red, and Kass explained that a steady light means Kettering closed the file and the authority died with it, leaving Ospina holding nothing but a crowbar and something metal in their coat.",
+      "Ospina sets the chipped crescent die on the tie and offers it in trade for Kass's margin sheet; Kass refuses because the margin only holds while she stands on dispatcher's ground, while taking the die would make her answerable for the entire seal chain and its consequences, so they remain deadlocked in the cold."
     ]
   }
 }
