@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at Culvert Nine jaw apron in flatbed cab, coatless, tow bar connected to blank rig's load latch, rig not moving, dash waking red"
+      "status": "flatbed cab, Culvert Nine jaw apron, tow bar still hitched to the blank rig, rig brake-locked, Ivo's interval at eight seconds"
     },
     {
       "name": "Kass",
@@ -684,7 +684,8 @@
       "Out of machine answers and still refusing the one human hand that could open the jaw, Rhea counts for Ivo's next breath and it comes late; she turns to Brill, whose pocket is already closing over the code, and Brill is walking back toward her storeroom—and the breath after that doesn't come when Rhea counts for it."
     ],
     "events": [
-      "Rhea hitches her flatbed to the blank rig's load latch to drag it out of Culvert Nine's jaw, takes up the slack, but the rig's brakes hold and its dash wakes red while her brother Ivo's respirator interval stretches to ten seconds."
+      "Rhea hitches her flatbed to the blank rig's load latch to drag it out of Culvert Nine's jaw, takes up the slack, but the rig's brakes hold and its dash wakes red while her brother Ivo's respirator interval stretches to ten seconds.",
+      "Rhea heaves the flatbed against the blank rig, blows the transmission temperature doing it, and the rig's pre-roll diagnostic throws a lockout that clunks its spring brakes shut and scrolls LOCKED — SERVICE OVERRIDE REQUIRED across her dash, while Ivo's breathing interval drops from ten seconds to eight."
     ]
   }
 }

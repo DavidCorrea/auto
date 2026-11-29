@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 223690,
-  "passages": 370,
+  "words": 224240,
+  "passages": 371,
   "arcs": [
     {
       "number": 1,
@@ -475,8 +475,8 @@
       "number": 59,
       "numeral": "LIX",
       "title": "The Brother's Breath",
-      "words": 328,
-      "passages": 1
+      "words": 878,
+      "passages": 2
     }
   ]
 }
