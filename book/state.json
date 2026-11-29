@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "on grating in bunk compartment, empty-handed, Anza mechanic's tab ANZ-MECH-112"
+      "status": "Culvert Nine apron at the reader pedestal, tool roll in hand, jaw lock traced to the trunk feed forty miles up the ore line"
     },
     {
       "name": "Kass",
@@ -88,7 +88,7 @@
       "role": "line-trust officer sent to settle Anza's red file",
       "wants": "to close the file clean by the desk's rules so their own clearance stays good",
       "flaw": "believes a spotless record is the same as a fed node, and will let people freeze to keep the board clean",
-      "status": "at jaw board, fourth crimp (C9-4472) on load latch, hold flimsy written for Kettering oh-eight-hundred queue"
+      "status": "Culvert Nine jaw board, hold written in transit to Kettering oh-eight-hundred, origin mark declined by Brill"
     },
     {
       "name": "Saul",
@@ -686,7 +686,8 @@
       "With the reader dead the hand crank on the jaw is legal for the first time all morning — and Fenn's fourth crimp runs straight through its handle, and breaking a line-trust crimp is a crime with a badge attached to it; Brill stops at the storeroom door with her hand in her coat pocket, Miko's count goes past twelve, and Rhea kneels at the jaw lip with a screwdriver and looks up at Fenn."
     ],
     "events": [
-      "Miko takes over bagging Ivo and counts his breaths aloud while Rhea stands empty-handed; the apron reader keeps printing oh-eight-hundred queue strips and Fenn crimps a fourth transport seal on the blank rig's load latch."
+      "Miko takes over bagging Ivo and counts his breaths aloud while Rhea stands empty-handed; the apron reader keeps printing oh-eight-hundred queue strips and Fenn crimps a fourth transport seal on the blank rig's load latch.",
+      "Fenn enters the rig in transit and takes it off Culvert Nine's resupply line while Brill refuses to mark it, Brill states the loader's rule that only a dead reader frees the hand crank, and Rhea proves the live reader is fed from up the signal trunk, putting the jaw's lock forty miles up the line."
     ]
   }
 }
