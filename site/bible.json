@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "stands on dispatcher's ground at foot of grade, margin active with Dov Rennick as crew in service, watches Ospina walk up grade"
+      "status": "at foot of grade, margin sheet active with Dov Rennick crossed out, blank line ready, pen uncapped"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "walking up grade away from Kass, crowbar in hand, dead seal authority ring, claiming the line toward Tobin's stalled tender"
+      "status": "walking up grade toward Tobin's siding, crowbar in hand, seal authority ring dead steady red, File 2244 void, approximately seventy minutes before plate cold becomes fatal"
     },
     {
       "name": "Pell",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "stalled on dead siding a mile up the grade, plate 4409 wired to sternum, heat block spent, roughly ninety minutes before plate cold becomes fatal"
+      "status": "stalled on dead siding a mile up grade, plate 4409 wired to sternum, heat block spent, no third start left"
     },
     {
       "name": "Amil Sorge",
@@ -579,7 +579,8 @@
       "Ospina came down the grade with a crowbar and demanded a countersign from a seal authority ring gone steady red, and Kass explained that a steady light means Kettering closed the file and the authority died with it, leaving Ospina holding nothing but a crowbar and something metal in their coat.",
       "Ospina sets the chipped crescent die on the tie and offers it in trade for Kass's margin sheet; Kass refuses because the margin only holds while she stands on dispatcher's ground, while taking the die would make her answerable for the entire seal chain and its consequences, so they remain deadlocked in the cold.",
       "Ospina reads File 2244 aloud — a Kettering physical recovery order naming badge 2244 and Anza, no boy's name — and Kass shows the oh-eight-hundred stamp voiding it, leaving Ospina with only the crowbar.",
-      "Ospina tells Kass that Tobin's tender is stalled a mile up with no lamp in the crew box, quotes the ninety-minute kill time for a wired plate at this temperature, and walks up the grade to claim the ground between Kass and the siding."
+      "Ospina tells Kass that Tobin's tender is stalled a mile up with no lamp in the crew box, quotes the ninety-minute kill time for a wired plate at this temperature, and walks up the grade to claim the ground between Kass and the siding.",
+      "A voice from up the grade reads the manifest from Dray's book — eleven off-board rigs, forty riders, plate 4409 derelict — and asks the dispatcher to amend; Ospina refuses to engage, says the count never stops and the only way to silence it is to give it a name, then continues walking toward Tobin's siding; Kass uncaps her pen to write on the blank line beneath the crossed-out false name."
     ]
   }
 }
