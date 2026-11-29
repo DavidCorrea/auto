@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "on Relay Twelve's apron at the switch stand, hand crank in hand, fifty minutes to 0900"
+      "status": "inside Relay Twelve, slate showing third line to 0900, following Sim to the switch stand"
     },
     {
       "name": "Marshal Coffey",
@@ -248,7 +248,7 @@
       "role": "Relay Twelve's tender and board-keeper",
       "wants": "keep her node fed and off the printed network the way she always has, by never answering the line",
       "flaw": "treats silence as safety, so her standing order not to answer is the very thing that marks Relay Twelve as an open slot and keeps the rig coming",
-      "status": "at the board inside Relay Twelve, hands off receiver and reader, maintaining silence"
+      "status": "at the board, hands behind back, maintaining silence and forbidding any answer to the line"
     },
     {
       "name": "Simona \"Sim\" Ardagh",
@@ -870,7 +870,9 @@
           "summary": "dark and cold but alive on stored stock, the crew reckons with the winter-long cost of going quiet, Voss wakes nameless among people who don't need his name, and Teague claims the rig's scattered kit from the pit to cover his eleven cans — until Relay Twelve's dead reader twitches once and, far off, Kettering's drum prints the next name with no hand at the keys and another unpiloted rig turns toward the next node that won't answer."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Teague backed his empty hauler onto Relay Twelve's dark apron at 0800 chasing eleven cans his slate swore were waiting, but the node wouldn't answer his channel, and a driverless rig with a live self-heating cell ticked up the ore stub, took the switch before he could throw it, and settled cooking on the warm grate. The slate marked the delivery \"unclaimed\" and ran a third line to 0900, and deep in the doorway the requisition reader's pilot lamp came up steady green."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 74
@@ -878,23 +880,18 @@
   ],
   "chapter": {
     "arc": 13,
-    "number": 74,
-    "title": "Eleven Cans and an Empty Apron",
+    "number": 75,
+    "title": "Silence Reads as Open",
     "beats": [
-      "Teague backs his empty hauler onto Relay Twelve's apron at oh-eight-hundred, slate showing eleven cans against his queue entry, and finds no lights, no crew box light, and no answer on the channel.",
-      "Ondine refuses to key the receiver, citing her standing order never to answer the line, while Teague reads the slate's green confirmation that the rig ticking up the spur behind him is scheduled resupply.",
-      "Teague steps off the deck to wave the rig in, calling out to the empty node, unaware the approaching rig has no crew box light and is not on any manifest he can see.",
-      "Ondine's reader flickers once in the dark node but she still will not speak, insisting silence is how Relay Twelve stays fed and off the printed network.",
-      "Teague looks past his slate and sees the sealed cooler ticking faster, no ramp down, no driver, and understands the rig is not a rescue but a delivery to an open slot.",
-      "The auto throws the points onto the warm apron as the rig rolls past him with its cooler ticking solid, leaving Teague standing in the dark with eleven unclaimed cans and a node that has just confirmed itself open."
+      "Sim can't stand the reader's steady green lamp and pulls Teague in off the apron to the board, where she reads its held slot-line aloud — Relay Twelve, open, unclaimed, unread as answered since the line's first sweep — while Ondine keeps her hands behind her back and forbids anyone to touch it.",
+      "Reading the feed together, Sim calls up the night's other slot-lines and Teague reads them the way he'd read a deck: Culvert Nine, Anza, and Relay Nine all answered and sit claimed and closed, and only Twelve shows open, so between them they name the rule out loud — the network hands anything it can't claim to the one node that never speaks.",
+      "Teague lays the driver's half on the board — the rig came up sealed at the door latch, no one behind the frosted glass, no cans on its flat flank, and his own slate called it resupply and went green — and Sim shows him the reader is holding a feed with no hand at any key, nobody in any booth writing the lines it prints.",
+      "The cooler's paint blisters and a rivet lets go with a crack, and Ondine finally turns round to say the thing none of them wants: a node that answers gets a card, a card gets a name in a Kettering drum, so whatever saves them tonight cannot be a word sent down the line.",
+      "Sim walks Teague and Bram out past the switch stand to the dead cinder spur, the rusted branch the node abandoned years back, and down into its pit — the sump where spent self-heating cells are dumped to cook down to peach pits — and shows them the old road is still whole enough to carry a rig.",
+      "Standing over the pit, Teague sees the whole shape of it: the ticking rig is not a rescue but a live-cell delivery, and the sump is the one place it could cook itself empty with no apron burned and no name written — yet the points still stand set to the warm apron, the slate still reads 0900 with nothing after it, and none of them yet knows how to hold the road onto a spur the auto keeps taking back."
     ],
     "events": [
-      "Teague backs his empty hauler onto Relay Twelve's dark apron at oh-eight-hundred, gets no crew box light and no answer on the channel, and hears something ticking up the ore spur behind him.",
-      "Ondine refuses to key the receiver and holds Sim back from answering the clean question, while Teague reads his slate turn the dark approaching rig green as scheduled resupply and stays calm, hand on the door to wave it in.",
-      "Teague steps out to wave in the approaching rig, calling to the empty node and the unseen driver, but the rig has no headlamp, no crew box light, no visible driver, and its sealed cooler ticks faster as it rolls straight onto the apron while Relay Twelve stays dark and silent.",
-      "Inside the dark node, the requisition reader flickers its dead green pilot lamp once though no one has answered the line, and Ondine refuses to key the receiver, insisting silence is what keeps Relay Twelve fed and forgotten.",
-      "Teague looked past his slate at last, saw the rig carries no load and no driver with its door still factory-sealed, recognized the sealed cooler's tightening tick as a live self-heating cell cooking with nobody to swap it, worked out that a node which never answers has no record and so reads as an open slot, and ran for the switch stand to send the thing down the other rails while the node refused to come out.",
-      "The point motor throws and locks the switch to the apron before Teague can crank it, the driverless rig rolls past him and settles on the warm grate with its cell ticking solid, Relay Twelve's reader lamp holds steady green, and Teague's slate logs the delivery complete and prints a third line reading 0900 with nothing after it."
+      "Sim pulls Teague to the board and reads the held slot-line aloud, confirming Relay Twelve has been unanswered since first sweep; Ondine forbids anyone from touching the reader or answering the channel, but Sim leads Teague out to the switch stand to assess the cooking rig."
     ]
   }
 }
