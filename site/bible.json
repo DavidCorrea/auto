@@ -112,7 +112,7 @@
       "role": "a coast puller — hauls runners (people who walked off their shift contracts) back onto the winter rosters",
       "wants": "to get his runners logged and fed before the cold takes them, the way it took the ones he couldn't catch",
       "flaw": "sure a warm logged cage beats a free cold ditch, and can't believe anyone would choose the ditch",
-      "status": "stranded off-book on Spur Seven-Eleven with no sweep coming and a dead roster beacon"
+      "status": "at Rig on Spur Seven-Eleven, refusing to strip Voss while alive, facing lamp failure"
     },
     {
       "name": "Adisa Bale",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "caged in the cooler on the ore stub, refusing to surrender his coat or records."
+      "status": "caged, refuses to surrender coat, deadlock with Coombs"
     },
     {
       "name": "Silt",
@@ -823,7 +823,8 @@
       "The sick woman, shivering in weak bursts since Culvert Nine, stops — no shiver, no cough, only stillness under Coombs's coat, the quiet that means the body has quit arguing. Coombs feels for a breath that isn't there while the lamp gutters yellow and the idling rig waits in the dark, and the coat Voss won't burn suddenly has a name and a time: hers, tonight."
     ],
     "events": [
-      "Coombs discovers Spur Seven-Eleven has been dropped from the winter schedule, the roster beacon is dead with no heat to power it, and the idling rig outside answers no signal, leaving his crew stranded off the book."
+      "Coombs discovers Spur Seven-Eleven has been dropped from the winter schedule, the roster beacon is dead with no heat to power it, and the idling rig outside answers no signal, leaving his crew stranded off the book.",
+      "Coombs offers to burn one page from Voss's coat to save Nix, Voss refuses and says Coombs would have to take it over his dead body, leaving them at impasse as the lamp flickers and dies."
     ]
   }
 }
