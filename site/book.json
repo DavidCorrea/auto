@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 199384,
-  "passages": 330,
+  "words": 199861,
+  "passages": 331,
   "arcs": [
     {
       "number": 1,
@@ -420,8 +420,8 @@
       "number": 52,
       "numeral": "LII",
       "title": "Brass Has Never Asked",
-      "words": 3114,
-      "passages": 6
+      "words": 3591,
+      "passages": 7
     }
   ]
 }

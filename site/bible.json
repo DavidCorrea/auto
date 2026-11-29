@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "cold half of Relay Nine's grate, plate 4409 wired through the sternum with lacing now green and growing, deadline set at oh-eight-hundred"
+      "status": "plate removed from sternum, wound packed with tallow and steel shim, standing on the cold half of the grate"
     },
     {
       "name": "Amil Sorge",
@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "kneeling on Relay Nine's grate before Tobin, knife still wrapped in the rag, their plate reading only L"
+      "status": "plate reads only L after the cut, kneeling on the grate with the knife still wrapped in rag"
     },
     {
       "name": "Halla Sim",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "last blank card remains in his coat, controls when the drum prints"
+      "status": "holding plate 4409 in his coat pocket beside the last blank card, sale closed and stamped on his stub"
     }
   ],
   "threads": [
@@ -638,7 +638,8 @@
       "Ospina's spent die leaves Culvert Nine's jaw sealed and Miko's ten good canisters locked till spring, and an unseen hand sets a still-warm thermal cartridge outside the print-room door before it clicks shut.",
       "Kass and Wren break the seal on the Anza hauler's mains bank, drain its heat cells to power Relay Nine's lights and hot water, and discover seven spent cartridges with more heat burned than four people can account for, just as an unknown engine climbs the grade.",
       "Beck refuses Coombs's order to hand over the lamp base, passes it to Wren, and Bale writes him down as unlisted and refusing, costing him the last warm bunk as the coast-roster hold is moved to immediate enforcement.",
-      "Amil read the green lacing as growing into Tobin's sternum and set a deadline of the hour, Ospina offered a bare crowbar pull with no decent tallow, and Ospina turned Voss's own freight rule against him — a plate wired through a chest that dies is scrap, not delivery — so Voss demanded to be made whole tonight before anyone else could move."
+      "Amil read the green lacing as growing into Tobin's sternum and set a deadline of the hour, Ospina offered a bare crowbar pull with no decent tallow, and Ospina turned Voss's own freight rule against him — a plate wired through a chest that dies is scrap, not delivery — so Voss demanded to be made whole tonight before anyone else could move.",
+      "Tobin says yes aloud twice before Beck and Wren, Voss takes plate 4409 in exchange for the print-room table and shop's tallow, and the drum prints a blank card with no hand on the keys."
     ]
   }
 }
