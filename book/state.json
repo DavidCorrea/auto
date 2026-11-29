@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "at Relay Nine hauler, removed heat cells from the mains bank"
+      "status": "at the requisition drum, blocking automated prints until a human author claims them"
     },
     {
       "name": "Miko",
@@ -48,7 +48,7 @@
       "role": "cargo loader, Bay 4 seal authority, Shift 2",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "Relay Nine apron, empty-handed at the drum deck, File 2244 face-down in the wind"
+      "status": "empty-handed, dead ring in their pocket, blank stock now Relay Nine's common property"
     },
     {
       "name": "Pell",
@@ -120,7 +120,7 @@
       "role": "Kettering desk remand officer",
       "wants": "to confirm the lid-hand record and execute the coast-roster hold before the hour",
       "flaw": "treats a confirmed record as a true one",
-      "status": "at Relay Nine requisition drum, hand on casing, hold voided, claiming the printer"
+      "status": "lifts his hand from the printer casing and relinquishes control of the deck"
     },
     {
       "name": "Orlin Dray",
@@ -136,7 +136,7 @@
       "role": "yard rider, seventeen, plate wired shut at the sternum",
       "wants": "a name on a board that isn't in Dray's book",
       "flaw": "gives a false name to anyone who asks, so no one can ever write him down",
-      "status": "on the warm grate, uncarded, neither cargo nor crew, tallow seeping at the sternum"
+      "status": "Relay Nine grate, shirt soaked with tallow at the sternum, resolved to write his name by hand"
     },
     {
       "name": "Amil Sorge",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "planted on the lip of Relay Nine's warm grate, unlisted, refusing Coombs, pine block still inside his coat"
+      "status": "drops his guard on the empty coat pocket and stands at Tobin's shoulder"
     },
     {
       "name": "Calder Voss",
@@ -638,7 +638,8 @@
     "events": [
       "Voss opens the print room and restores heat and light, and the lamp-rider reveals the drum has been returning blanks because no one will speak Tobin’s true name into it.",
       "Adisa voided his own coast-roster hold by declaring the drum record authorless and false, seized the requisition printer, and left Tobin uncarded and in limbo while Coombs moved to take him anyway.",
-      "Coombs arrests Voss and loads him into the cage under a stub name, leaving Tobin outside as the drum begins printing on its own."
+      "Coombs arrests Voss and loads him into the cage under a stub name, leaving Tobin outside as the drum begins printing on its own.",
+      "Ospina and Kass claim the blank stock as Relay Nine's common property, Adisa releases the printer, and the room resolves to write Tobin in by hand before his wound kills him."
     ]
   }
 }
