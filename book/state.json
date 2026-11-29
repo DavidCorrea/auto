@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Culvert Nine flatbed step, no relay clearance at any node, owes Brill one day's winch hauling, flatbed stays through the thaw, Ivo breathing on his own."
+      "status": "at Culvert Nine jaw, discovered unauthorized power feed on reader leads tracing to pump hall, holding wrench"
     },
     {
       "name": "Kass",
@@ -16,7 +16,7 @@
       "role": "node dispatcher",
       "wants": "find out why rigs keep disappearing from the schedule",
       "flaw": "won't drop a thread even when it puts people at risk",
-      "status": "holding Dray's book and margin sheet, pen ready to record author of record"
+      "status": "matched Sela Kade to margin sheet author-of-record line, clipped to Dray's book"
     },
     {
       "name": "Miko",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "standing at the tally slate on Culvert Nine's apron, about to speak their name with Miko and Saul witnessing, Fenn's pencil poised, the dead reader suddenly showing green"
+      "status": "now named Sela Kade, author of record for Culvert Nine's feed, standing on apron with canvas bag"
     },
     {
       "name": "Teague",
@@ -748,7 +748,8 @@
     ],
     "events": [
       "At dawn on Culvert Nine's apron, Fenn warns they will write the node vacant at oh-eight-thirty unless a name fills the blank tally line; Silt steps forward from the dead relay with their canvas bag and refuses the vacant designation.",
-      "Silt states their terms for naming — the feed stays theirs, no questions about the current source — Brill objects that a spoken name creates a handle any desk can grab, Miko and Saul are called as witnesses and take position at the tally slate, and as Silt opens their mouth to speak their name, the jaw's dead reader (feed cut days ago) inexplicably lights a green eye."
+      "Silt states their terms for naming — the feed stays theirs, no questions about the current source — Brill objects that a spoken name creates a handle any desk can grab, Miko and Saul are called as witnesses and take position at the tally slate, and as Silt opens their mouth to speak their name, the jaw's dead reader (feed cut days ago) inexplicably lights a green eye.",
+      "Silt names themselves Sela Kade before witnesses Miko and Saul, Kass records it in the margin, and Rhea discovers live grid-quality power on the reader's dead leads feeding from the flooded pump hall — then the jaw housing begins printing on its own."
     ]
   }
 }
