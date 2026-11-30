@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the crew-box roof holding Tobin's name block, realizing he must carry it forward himself because Voss is wired and helpless."
+      "status": "at the rig's nose on the crew-box slope, cell dumped, rig brakeless and rolling toward buffer"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "wired to the port latches in the crew box, able to speak but unable to move or carry the block."
+      "status": "freed from wired latches inside crew box, rig still moving"
     },
     {
       "name": "Silt",
@@ -1225,7 +1225,8 @@
       "Beck forced the roof hatch, crawled out into the wind and the cell's heat, nearly went into the coupling gap when the car hit a throw in the siding, dragged himself back up, and crawled on until he could see the crew box's glowing louvered port with something moving behind it.",
       "Beck reaches the crew-box port and finds Voss wired to the latches inside, then screams Tobin's name and Plate 4409 through the louvers until Voss rasps back the first words they have spoken to each other since the drift.",
       "Voss reveals he bought Plate 4409 from Dray eleven months ago but never took delivery; the rig is keyed to the plate which still carries Tobin's name wired to his chest, and only Tobin's true name spoken at the cab's nose pickup will trigger the crew-box port to dump the overheating cell — but Voss's hands are wired to the port latches and he cannot reach the pickup himself.",
-      "Beck starts to pass the pine block through the crew-box grille to Voss, then stops when he realizes Voss's hands are wired to the latches and he cannot carry the word forward, leaving Beck as the only one who can take it to the nose."
+      "Beck starts to pass the pine block through the crew-box grille to Voss, then stops when he realizes Voss's hands are wired to the latches and he cannot carry the word forward, leaving Beck as the only one who can take it to the nose.",
+      "Beck speaks Tobin's true name at the cab's name-reader, tripping the crew-box port so Voss can dump the live cell, but the rig has no brakes and is still rolling toward a concrete buffer at the end of the siding."
     ]
   }
 }
