@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "nameless, standing at head of Trask's column between rock and rail, Plate 4409 unclaimed, pine block with Tobin's true name dropped on the rail"
+      "status": "head of Trask's column walking north, nameless and unlogged, chalk dash on his collar, pine block left on the rail at the dead siding"
     },
     {
       "name": "Calder Voss",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "chalk raised over slate, column of forty stalled between rock wall and rail awaiting Beck's status"
+      "status": "walking his column north with forty names and forty-one bodies chalked on the slate"
     },
     {
       "name": "Jyn",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "at the switch stand, hand lifted from the lever, the switch fell without her paper, her name unwritten on the act"
+      "status": "at the switch stand, points left as they fell, nothing written, name still off the act"
     }
   ],
   "threads": [
@@ -1227,7 +1227,8 @@
       "Beck argues that Tobin's prior possession and spoken name should claim Plate 4409, but Dray insists the reader is buried under wreckage and his shut book is the only law, while Trask threatens to chalk Beck as an uncounted forty-one and leave him in the ditch.",
       "Voss, from the cinders, tells Beck a ghost can't sign and that he burned the last proof of his own name, so the plate can't pass through him — and Beck understands that claiming Plate 4409 means his own name bolted to his sternum and sellable in Dray's book, as the wreck's sealed cooler ticks faster underfoot and Trask shouts for an answer.",
       "Beck decides to remain nameless rather than sign for Plate 4409 and become a sellable entry in Dray's book.",
-      "Beck drops Tobin's true name onto the rail between the steel lines, turns his back on Dray's book, and takes his place at the head of Trask's column as an uncounted body."
+      "Beck drops Tobin's true name onto the rail between the steel lines, turns his back on Dray's book, and takes his place at the head of Trask's column as an uncounted body.",
+      "Trask marked Beck on the slate as a body with no name, chalked him forty-one, and walked the column north toward Marrow Cut, where an unknown hand lamp came down the grade to meet them."
     ]
   }
 }
