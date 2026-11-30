@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 370742,
-  "passages": 610,
+  "words": 371509,
+  "passages": 611,
   "arcs": [
     {
       "number": 1,
@@ -790,8 +790,8 @@
       "number": 98,
       "numeral": "XCVIII",
       "title": "White Drift",
-      "words": 3284,
-      "passages": 5
+      "words": 4051,
+      "passages": 6
     }
   ]
 }
