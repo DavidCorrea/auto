@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "halted with forty riders at dead switch north of Spur Seven-Eleven, slate reads 40, Beck absent from count"
+      "status": "off the stand, facing forty riders who remain on the cold ties"
     },
     {
       "name": "Jyn",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "switch-tender at stand with hand lamp up, refusing to throw points without a written order from a logged board"
+      "status": "palm over the lever, refusing to throw without a verified written order from a logged board"
     }
   ],
   "threads": [
@@ -1220,7 +1220,8 @@
       "The green light floods the stand and heat rolls over the ditch, and the trap closes on the count itself: Jyn's switch won't throw without a name on paper that can't be written, Trask's forty won't add up to a boy he never chalked, and the sealed car that ate Marrow Cut's green is almost on the points with no brake and no hand to stop it—forty riders flat in the freezing ditch, the lever still down, and the uncounted boy they left off the slate riding the fire straight at them."
     ],
     "events": [
-      "Trask halts his column of forty riders at the dead switch north of Spur Seven-Eleven, chalks the count as 40, tethers the nameless Amil to the cord at the column's tail, and finds Jyn's switch lamp unanswered and unlit on the stand above."
+      "Trask halts his column of forty riders at the dead switch north of Spur Seven-Eleven, chalks the count as 40, tethers the nameless Amil to the cord at the column's tail, and finds Jyn's switch lamp unanswered and unlit on the stand above.",
+      "Trask climbs the switch stand and orders Jyn to throw the points, but she refuses without a written order from a logged board, and since every board up the line has been dark for nine days, no such paper can exist, leaving the column trapped."
     ]
   }
 }
