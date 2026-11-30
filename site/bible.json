@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "walking north on the cinder line unlogged, pine block with Tobin's true name against his chest, slate at waistband proving bunk two at Relay Thirteen"
+      "status": "at the ramp of the unknown rig on Spur Seven-Eleven, pine block with Tobin's true name pinned inside coat, slate at hip, unlogged"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "at Spur Seven-Eleven rig, coatless and hands damaged, realizing the rig was parked waiting for plate 4409's live weight"
+      "status": "coatless at the ramp, hands damaged from burning coat, stubs burned (only Coombs's stub remains unburned), unlogged"
     },
     {
       "name": "Silt",
@@ -1154,7 +1154,8 @@
         }
       ],
       "chapterSummaries": [
-        "Beck pried out of Relay Thirteen's barred yard door at dawn, left Gant's proved bunk and heat pipe behind, and turned down Mott's four washers and coast chit at the gate. He went north up the cinder line unlogged, Tobin's true name cut into pine against his sternum and his slate at his waistband. Trask's column is somewhere up the tangent, counting every mouth it can chalk."
+        "Beck pried out of Relay Thirteen's barred yard door at dawn, left Gant's proved bunk and heat pipe behind, and turned down Mott's four washers and coast chit at the gate. He went north up the cinder line unlogged, Tobin's true name cut into pine against his sternum and his slate at his waistband. Trask's column is somewhere up the tangent, counting every mouth it can chalk.",
+        "Voss found the ghost rig parked and ticking on its weigh plate with its ramp light holding amber, and in a sealed boxcar behind it discovered his own half-burned coat and every counterfoil stub he'd ever kept — pulled from the fire by someone who now holds the only proof he ever existed. A delivery chit showed the rig had sat eleven months waiting for plate 4409's live weight, and just as the oh-eight-hundred roared past without slowing, a lone figure carrying a slate and a pale wooden block stepped onto the spur."
       ],
       "summary": "",
       "isClosed": false,
@@ -1163,27 +1164,18 @@
   ],
   "chapter": {
     "arc": 17,
-    "number": 98,
-    "title": "White Drift",
+    "number": 99,
+    "title": "The Column",
     "beats": [
-      "Voss comes down out of the white drift onto Spur Seven-Eleven following a ticking he can feel through the rail before he can hear it, and finds the rig standing dead still with its ramp up, its ramp-light burning amber, its crew box dark, and heat leaking off one flank into the frost.",
-      "He walks the rig's whole length twice with bare hands, working his fingers into the iced ramp seam until the steel takes skin off, offering the machine the only currency he has left — a name, any name, his own — and learns the rig has no board, no reader, and nothing a name can be written on.",
-      "He goes at the hardware instead: hammers the crew box hatch with his heel, shims the ramp actuator with a charred stub, hauls the manual release over until it snaps off in his fist, and the cell under the deck only ticks faster while the amber light holds steady.",
-      "Behind the rig he finds a boxcar coupled on the spur, its door seam packed with fresh tallow wax and its latch wired shut with coast-roster tag wire; he cuts the wire, drags the door back a shoulder's width, and gets in out of the wind.",
-      "On a tarp inside, dry and untouched: his own coat burned to the lining and the stubs he stood and watched catch — edges black, plate numbers still standing up out of the tallow — swept up and boxed by somebody who came through after he walked off, which means his erasure stopped halfway.",
-      "He works out the rule by doing it: cold tallow holds its print and warm tallow gives it back, so he cups a stub against the rig's warm flank to read it, and the heat that lifts the numbers kills the feeling in his fingers, and he has to put the lamp down to turn the stub over.",
-      "The last stub he warms is a delivery chit in his own handwriting — plate 4409, released to Spur Seven-Eleven eleven months ago, never collected — so the thing with its ramp up and its light on has been standing over the plate he bought and never took.",
-      "Below on the main the oh-eight-hundred runs through northbound with lit crew windows and does not slow for his shouting; then, up the cinder line behind him, boots on frozen ballast, someone coming down the grade — and the cell under the deck ticks louder."
+      "At the rig's ramp Beck and Voss size each other up, two men the line holds no count for; Beck keeps the pine block pinned inside his coat and shows only the slate at his hip, and Voss, fingers dead to the bone, tells him the rig wants live weight and nothing else — until a sound that isn't wind comes up the cinder line, dozens of boots in step and the creak of a long cord under strain.",
+      "Trask halts his column at the spiked switch stand — forty riders roped nose to tail in the cold and, at the cord's end, a nameless figure with a blank steel plate at its sternum and no name left to give, the cutter Amil walking as blank stock — then counts his column aloud, comes up short every time, and finds Beck standing free and unchalked on the spur.",
+      "Trask comes up the spur with a plate-cutter's disc swinging from his fist and demands the boy's count; Beck folds the way he always folds at a raised voice and fumbles out the slate — bunk two, proved under the name Amil at Relay Thirteen — and Trask reads a proved name walking on a boy who isn't his, the same name hanging blank on the end of his own cord.",
+      "Trask's gaze drops to the pale rectangle pinned under Beck's arm and he goes still as the cell, because he knows cut letters on sight: a true name that rests on no board anywhere on the line, worth a bunk, a bowl, a sale — and down the cord the blank thing that was Amil turns its empty face toward the shape of its own cutting as Trask puts out his hand.",
+      "Beck's whole life leans toward handing it over, his arm already loosening, but this name was cut out of Amil's own chest and was never his to sell, and something in him sets its heel; he crushes the block to his sternum and steps back off the reach, and Trask lifts his voice to the full pitch that has always folded him — but this time Beck turns and runs.",
+      "Beck breaks past Trask and down into the roped ranks of the forty, pine block hammered to his chest and slate slapping his hip, diving through the gap as the cord jerks taut and riders shout; Trask's voice cracks the spur open ordering the column shut, and behind Beck, forgotten at the ramp, Voss drags his dead hands toward the yellow release as the amber light begins, at last, to breathe."
     ],
     "events": [
-      "Voss follows a self-heating cell's ticking down out of the white drift onto Spur Seven-Eleven and finds the unclaimed rig standing dead still with its ramp up, its light amber, its crew box dark, and heat leaking off one flank — and a small, still-wet handprint pressed into the frost beside him.",
-      "Voss walked the rig twice with bare hands and found every place a name could go — number plate, manifest clip, tally frame, card reader, seal socket — scoured, empty or factory-capped, so he said his own true name aloud to a machine that cannot write anything down, and then heard the cell shift its count.",
-      "Voss breaks into the crew box, finds a charred coat stub jammed in the ramp actuator, tears off the manual release lever trying to force the ramp down, then shims the actuator with the same charred stub — the ramp shudders, the cell ticks three fast times and goes silent, the amber light holds steady.",
-      "Voss cuts the coast-roster wire on a sealed boxcar coupled behind the ghost rig, enters it, and finds a single tarp covering something he recognizes.",
-      "Under the tarp Voss finds his burned coat and every surviving stub of every name he ever sold, boxed in felt and squared to the car's centerline by someone who came through after him — and one groove empty, the first stub he ever kept, gone, with the door wax still soft under the skin.",
-      "Voss works out that tallow gives up its print when warmed and loses a layer each time, reads a sold stub off the rig's warm flank until the heat kills the feeling in his fingers, sets the lamp in the snow to free both hands, and finds a small fresh thumbprint signed into the back of the stub — the same hand as the wet print on the flank.",
-      "Voss reads the final stub and discovers it's a delivery chit in his own handwriting for plate 4409, released to Spur Seven-Eleven eleven months ago and never collected — realizing the ghost rig has been parked here waiting for him all along.",
-      "Voss watches the oh-eight-hundred pass without stopping, then hears a single set of footsteps approaching up the cinder line; a figure with a slate and a wooden block stops at the spur switch, and the rig's self-heating cell accelerates as they step onto the weigh plate."
+      "Beck and Voss confront each other at the ghost rig's ramp on Spur Seven-Eleven, both unlogged and uncounted; Voss explains the rig requires live weight on its scale plate to release the ramp, and reveals he burned his own coat and stubs — erasing every name he ever sold — while the rig waited eleven months for plate 4409's live weight; Beck isn't that plate, and Trask's column of forty roped riders approaches on the cinder line."
     ]
   }
 }
