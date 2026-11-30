@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at Culvert Nine with Ivo, preparing to move south on the pedal-rail with Silt walking points, barred from all nodes but committed to showing up for the drum"
+      "status": "on pedal-rail at Culvert Nine siding, barred mechanic moving south with Ivo, no badge, cranking by hand"
     },
     {
       "name": "Kass",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "identified as Sela Kade, Rell's sister, standing witness on the apron"
+      "status": "at points lever, agreed to throw points south despite years at Culvert Nine"
     },
     {
       "name": "Teague",
@@ -957,7 +957,9 @@
           "summary": "Miko and Halla walk out from under the ramp with nothing on the sheet and no count against them, the northbound takes on a drum hand who is Rhea's brother, Ines stays at the Gap with a clinic and a brother who breathes, and Rhea turns south on a coal rake with one printed card and no badge."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "At Vetch Gap, Calloway holds Dessa Lund's rig at the gate — 38,700 kilos against the 42,000 the southbound needs to roll — while Ines Marrow's brother breathes in seat seven of the crew box and the sheet shuts within the hour. Three hundred miles north, Rhea finds the ANZ R-11 cell in Ivo's respirator has a live trigger and about twelve hours left, and the only bench that can cut it out is Ines's clinic. Dessa promises to find the weight, then sees a shape in the culvert ice that isn't rock."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 80
@@ -965,21 +967,18 @@
   ],
   "chapter": {
     "arc": 14,
-    "number": 80,
-    "title": "The rate sheet",
+    "number": 81,
+    "title": "Two ways south",
     "beats": [
-      "At Vetch Gap's toll gate, Dessa Lund backs her eleven-can rig onto Eb Calloway's weigh-deck; he reads the winter rate off his sheet — a flat weight the gate has to swallow before the southbound rolls — and her cans come up short by more than cargo can cover, so he drops the barrier, chalks her number, and holds her line under the hour the sheet shuts.",
-      "Calloway tells Dessa the number won't bend, because the Gap only gets Kettering to open its doors in a hard winter if the gate takes the whole southbound weight; then Ines Marrow arrives at the barrier with her brother's name, begging it onto the southbound way-bill before the hour, and learns a name rides for free behind no one — she's short too, and her brother is already breathing in the crew box that can't roll.",
-      "At Culvert Nine, Rhea checks Ivo's respirator and hears the housing's tick change rhythm — the same quickening the runaway ANZ R-11 cell made before it cooked itself empty in the jaw pit — and, trusting the cell's read over any promise, works out the self-heating cell is going runaway with Ivo's chest strapped against it: hours, not days, and the only bench that can cut it out is Ines's clinic three hundred miles south.",
-      "Back on the Gap deck, Dessa runs the cold arithmetic and finds no cargo combination covers the toll; she looks past the barrier at the meltwater culvert under the gate, then at the queue and the held box, and starts counting the only weight the sheet still takes — a live body on the platform — while the hour burns down.",
-      "Dessa tells Calloway she'll find the weight; he trusts the sheet over her face and won't lift the barrier, only chalks her held to the hour, so she steps off the deck and walks toward the culvert counting heads — the first promise anyone's kept on the Interior in a month — while a housing far to the north ticks down with her."
+      "At Culvert Nine's siding, Rhea cinches Ivo to a stretcher and swings it into the pedal-rail's slung cradle, then clips her reader to the housing: eleven hours left. She needs someone to throw every frozen point by hand down three hundred miles of dead track. Silt, who hasn't left the relay in years, says no. Hook: Rhea turns the reader around, shows the number, and Silt takes the point-hook anyway.",
+      "On the dark line the pedal-rail grinds on, Ivo slung under, Silt hand-throwing each point by lamp-light, Rhea running honest math aloud: six klicks an hour on lying rail, maybe sixty before the cell cooks him, three hundred to go. The rail was never going to make it. Hook: they need a real engine, and she has no idea where one is that'll take a barred mechanic and a ticking man.",
+      "At Vetch Gap, Miko feeds her provisional loader's badge into the gatehouse stove and watches C9-047 scorch, then trades the ruined disc to Ines Marrow for two lines on the southbound crew sheet. Ines pockets it and chalks Miko in. Hook: she caps the pen over the second line — the last place is already promised.",
+      "Miko climbs into the crew box and finds the second bunk already warm — Halla Sim, plate wired at her sternum, the Relay Twelve name still locked behind her teeth. Miko asks for it, since a name gets a body logged and fed; Halla gives a false one. Hook: the box air goes thin, seat seven's clinic bottle hissing low over Ines's brother.",
+      "Word runs back down the line: the southbound isn't rolling — Calloway's barrier still down, OH-800 chalked HELD TO THE HOUR, the crew box Miko paid for welded to that very rig. Two seats bought with a burned badge, bolted to nothing going nowhere. Hook: if the box won't roll, only the rig can move — and it belongs to Dessa Lund.",
+      "They reach the OH-800 and find the requisition drum lashed under a horse blanket, warm through the canvas, awake — the machine that turns a body into a name a desk must honor. Dessa plants herself over it, reading the crew as tonnage. Hook: she puts a boot on the tailgate and says the drum isn't cargo and isn't free, then names her price."
     ],
     "events": [
-      "Dessa Lund's rig weighs in at 38,700 kilos at Vetch Gap — 3,300 short of the 42,000 winter minimum — and Eb Calloway drops the barrier, chalks her plate, and starts the hour.",
-      "Ines Marrow arrives demanding her brother be added to the southbound way-bill, but Calloway refuses — the rig is 3,300 kilos short of the 42,000 minimum, and a name only rides free behind full weight; the crew box with her brother in seat seven adds just over 1,000 kilos, still leaving them 2,000 short; with 47 minutes until the sheet shuts, Ines realizes she's short too and her brother is stuck breathing in a crew box that can't roll.",
-      "Rhea discovers the deferred ANZ R-11 cell in Ivo's respirator is going runaway — pressure climbing, thermal delta rising — giving them twelve to fourteen hours before it cooks his chest, and the only bench that can cut it out is Ines Marrow's clinic at Vetch Gap, three hundred miles south on a dark ore line.",
-      "Dessa Lund tallies the live weight available on the Vetch Gap platform — 380 kilos across five people — and calculates that even with every body on the scale, the rig remains 2,920 kilos short of the 42,000-kilo toll with forty-two minutes until the rate sheet shuts.",
-      "Dessa tells Calloway she'll find the weight, he refuses to lift the barrier and only chalks her rig held to the hour, and she walks out to the culvert counting live bodies on the apron — three hundred eighty kilos against three thousand three hundred short — where she sees a shape under the ice that the water isn't moving."
+      "Rhea loads Ivo onto the pedal-rail at Culvert Nine's siding with eleven hours on his respirator cell, needs Silt to hand-throw frozen points for three hundred miles; Silt refuses until Rhea shows the reader's countdown, then takes the point-hook."
     ]
   }
 }
