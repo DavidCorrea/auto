@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 363395,
-  "passages": 598,
+  "words": 364214,
+  "passages": 599,
   "arcs": [
     {
       "number": 1,
@@ -770,8 +770,8 @@
       "number": 96,
       "numeral": "XCVI",
       "title": "Blank Plate",
-      "words": 2330,
-      "passages": 4
+      "words": 3149,
+      "passages": 5
     }
   ]
 }
