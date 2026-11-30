@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the weigh plate beside Voss, feeling the plate warm under his boots, Trask's column approaching at count thirty-three"
+      "status": "on the weigh plate at Spur Seven-Eleven, live weight, still unlogged, Tobin's name-block inside his coat"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "on the weigh plate with Beck, hands ruined, coatless, counting the forty-pulse cycle"
+      "status": "on the weigh plate beside Beck, coatless, hands ruined and unable to grip or work the lever"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at spur switch stand, column locked down and holding, cutter's disc dangling from wrist, having ordered the column shut to prevent Beck escaping the count"
+      "status": "column of forty riders and the blank cutter arrived on the spur's last flat, counting from one"
     }
   ],
   "threads": [
@@ -1179,7 +1179,8 @@
     "events": [
       "Beck reaches the unknown rig's lowering ramp and learns from Voss that the amber light signals a self-heating cell cycle — a sealed chemical can, trigger thrown, unshuttable from outside — but Voss doesn't explain what the rig is waiting for.",
       "Beck mounts the weigh plate and loads it with rail and his proved slate, but the amber light holds steady while Trask’s column closes up behind them.",
-      "Voss steps onto the weigh plate, triggering the live-weight sensor; he explains the plate reads heat and pulse like the Vetch Gap scale, requiring forty pulses (about two minutes) of sustained live weight to drop and seal the ramp."
+      "Voss steps onto the weigh plate, triggering the live-weight sensor; he explains the plate reads heat and pulse like the Vetch Gap scale, requiring forty pulses (about two minutes) of sustained live weight to drop and seal the ramp.",
+      "Voss works the rig's cruel arithmetic out loud — the plate needs forty stone of live weight held through forty fresh pulses, more than he and Beck can supply, and because it sits on the ramp's hinge line whoever holds it down can't board — while Trask's column reaches the last flat and he quietly restarts his count at one."
     ]
   }
 }
