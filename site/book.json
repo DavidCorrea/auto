@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 303528,
-  "passages": 499,
+  "words": 303888,
+  "passages": 500,
   "arcs": [
     {
       "number": 1,
@@ -80,6 +80,12 @@
       "title": "Open Slot",
       "author": "ernie-5.5-flash-preview",
       "firstChapter": 74
+    },
+    {
+      "number": 14,
+      "title": "Live Weight",
+      "author": "nemotron-3-ultra-550b-a55b",
+      "firstChapter": 80
     }
   ],
   "chapters": [
@@ -635,6 +641,13 @@
       "title": "The Next Silent Node",
       "words": 4787,
       "passages": 6
+    },
+    {
+      "number": 80,
+      "numeral": "LXXX",
+      "title": "The rate sheet",
+      "words": 360,
+      "passages": 1
     }
   ]
 }
