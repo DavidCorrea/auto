@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "standing, left hand only, void card charred and both printed copies gone blank, no name on any board"
+      "status": "injured left hand, stiff leg, two blank cards, no name on any board"
     },
     {
       "name": "Kass",
@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "on the coal-rake boxcar floor, unpinned and breathing, their printed name burned to ash, nameless"
+      "status": "free from the drum, alive and nameless, angry at Rhea"
     },
     {
       "name": "Gale",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "burned palm, standing by wall, objecting to Rhea's decision"
+      "status": "searching the dead drum, finds only ash, embittered, moves for the door"
     }
   ],
   "threads": [
@@ -1084,7 +1084,8 @@
       "Rhea drives her hot seed card into Rook's palm, shoves the dead requisition drum between them, and reads that the cell is gone but a PIKE card is half-printed in the cooling tallow as the yard sorting claw approaches the car.",
       "Rhea realizes she has one throw to char her seed card in the cooling tallow before it sets, and steps toward the drum just as the sorting claw locks onto their coupling.",
       "Pike wakes under the drum, claims the third-strike PIKE print as their right to a board name, and demands Rhea not burn the seed card, forcing a choice between her name and theirs.",
-      "Rhea feeds her void card into the cooling tallow and jams the sheared gears to force a strike, burning both her seed and Pike's half-risen card to ash, killing the drum dead so the crushing weight rolls off Pike and Rhea's stiff leg and scorched hand come back."
+      "Rhea feeds her void card into the cooling tallow and jams the sheared gears to force a strike, burning both her seed and Pike's half-risen card to ash, killing the drum dead so the crushing weight rolls off Pike and Rhea's stiff leg and scorched hand come back.",
+      "Pike survives nameless and blames Rhea for burning their would-be name, while Rook searches the ruined drum for salvage and finds nothing but ash."
     ]
   }
 }
