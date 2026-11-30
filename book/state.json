@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "nameless, blank plate, walking north in Trask's column as claimed blank stock; no letters, no name, carbide point cooling in hand"
+      "status": "walking north as nameless blank stock on Trask's column with blank plate and empty cord"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Thirteen yard, bunk two second from the heat pipe, inked and proved under his own birth name Amil, struck free of the Tobin/904 sale"
+      "status": "at Relay Thirteen, bunk two second from heat pipe, inked and proved as Amil, carrying pine block with Tobin's true name"
     },
     {
       "name": "Calder Voss",
@@ -368,7 +368,7 @@
       "role": "yard board-keeper at Relay Thirteen",
       "wants": "every bunk counted to a spoken, inked name he can hold or sell",
       "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
-      "status": "board closed, inkwell capped; roster set for winter"
+      "status": "board closed for winter, inkwell capped, winter roster set"
     },
     {
       "name": "Mott",
@@ -376,7 +376,7 @@
       "role": "coast-roster walker (walks the roster up from Vetch Gap, buys unspoken \"street\" runners and logs them south)",
       "wants": "to buy Beck's unspoken count and log him south warm before the bell",
       "flaw": "sure any name left unspoken is already his to buy, so he never guards what he hasn't paid for",
-      "status": "Relay Thirteen yard, Beck's unspoken count washed off his slate, has noted a buyer for a blank disc waiting at the bell."
+      "status": "left Relay Thirteen without Beck’s count, holding washers and chit."
     },
     {
       "name": "Trask",
@@ -384,22 +384,17 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "hauling forty riders plus blank stock (the cutter) north; holds the disc cut with the boy's name"
+      "status": "hauling forty riders plus blank stock north from Relay Thirteen, holds cutter's disc and claims empty throat"
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
     "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat.",
-    "The cutter walks north as blank stock — what happens when a nameless cutter reaches a node that demands a name?"
+    "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
+    "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat."
   ],
   "facts": [
-    "The requisition drum printed a card bearing Ansel Rusk in machine ink with no hand at the keys; Tobin claimed it as his own name.",
-    "Adisa Bale voided his own oh-eight-hundred coast-roster hold by declaring the drum’s blind-feed confirmation false paper because no person stood behind it.",
-    "Rhea entered her name and badge ANZ-MECH-112 into Fenn's book under Paragraph nine and is permanently ineligible for relay work at any node on the line.",
-    "Rhea cut transport crimp C9-4472 and broke crank crimp C9-4471; both lead slugs were discarded under Culvert Nine's jaw and cannot be read by any desk.",
-    "Odessa Brill opened Culvert Nine's receiving jaw by hand after Rhea lubricated its wallowed drive screw with tallow and graphite; the jaw remains cracked and unsealed.",
-    "Ten canisters were unloaded from the blank rig to Culvert Nine; the eleventh, a runaway self-heating cell marked ANZ R-11 CELL, remains in the jaw pit cooking itself empty.",
     "Rhea installed the deferred respirator cell from that canister into Ivo's housing; Ivo now breathes on his own and the housing ticks.",
     "Kass wrote Silt into the dispatcher's margin as author of record for the dead relay feed, witnessed by Saul and Ospina's chipped die; Silt stands on Culvert Nine's apron with a canvas bag and two witnesses, ready to name themselves.",
     "Culvert Nine is logged as kept and staffed; Marshal Coffey's consolidation ruling is denied.",
@@ -433,7 +428,13 @@
     "Pike accepted the name “Toll” from the yard boss’s slate and rides north logged on the eight-hundred with a warm bunk.",
     "Rook escaped the sealed boxcar with two blank requisition cards and is headed toward the culvert line in the dark.",
     "The requisition drum is jammed dead; its self-heating cell is grounded and cold, its tallow gray, and Gale sealed the car as yard stores with four twists and a bite before thaw.",
-    "The yard boss logged “one woman, no name given” on thin paper at Relay Fifteen; the desk will want a name by morning bell."
+    "The yard boss logged “one woman, no name given” on thin paper at Relay Fifteen; the desk will want a name by morning bell.",
+    "Amil spoke their own name before Gant and Trask at Relay Thirteen and cut it into their blank plate; having no letters left, the rule took their name and selfhood, leaving them nameless.",
+    "Beck was inked and proved at Relay Thirteen as Amil, assigned bunk two second from the heat pipe, and logged warm through the thaw; Gant’s board is closed for winter.",
+    "Trask’s column departed Relay Thirteen north with forty riders and the nameless cutter as blank stock on an empty cord; Trask holds the cut disc and claims the empty throat.",
+    "Gant’s coast-tagged rider 904 paid four washers and a coast chit for the bunk, then yielded it when Amil’s name was cut before two witnesses; he kept his payment and left.",
+    "The pine block bearing Tobin’s true name remains hidden in Beck’s coat; Tobin’s name was spoken and cut earlier but rests on no plate in the yard.",
+    "Relay Thirteen’s bell rang, the reader held green on every plate, and the winter roster is set."
   ],
   "arcs": [
     {
@@ -1117,32 +1118,59 @@
       "chapterSummaries": [
         "Amil walked Beck down the cinder line to Relay Thirteen's yard, where Gant keeps the board and takes names in ink only — chalk is arithmetic, ink is a man. The coast-roster walker Mott came up the line to buy Beck's unspoken count, and when Gant raised his voice Beck folded and read Tobin's true name off the pine block in front of two witnesses; Gant inked him a bunk second from the heat pipe. Amil, who must cut any name spoken before them and pay a letter of their own name for each cut, set the carbide point on the L with the lamp oil down to a finger.",
         "Amil cut the L from her plate before Gant and Beck, leaving only A, and Gant inked Beck as Tobin to a warm bunk second from the pipe. Beck then shouted Tobin at the low door in the dark, but because he spoke it away from a cutter, the name did not bind and Amil’s plate stayed whole. Gant capped the board and offered to hold Beck’s bunk for one name spoken before him and the gray-haired rider—which would cost Amil her last letter—just as a tie-counter’s light came up the cinder line toward the yard.",
-        "Amil cut Tobin's name into their plate before Gant, the gray rider, and the arriving tie-counter Trask, spending their last letter so Gant could ink Beck a warm bunk as \"Tobin,\" safe till the bell. Trask set his lamp on the shelf, lit the yard reader green, and claimed Amil's now-blank disc with his steel ring as the Cut's stock to haul north. Amil stands nameless on the apron while Trask counts ties in from the switch, forty riders close in the dark, and the bell still hasn't rung."
+        "Amil cut Tobin's name into their plate before Gant, the gray rider, and the arriving tie-counter Trask, spending their last letter so Gant could ink Beck a warm bunk as \"Tobin,\" safe till the bell. Trask set his lamp on the shelf, lit the yard reader green, and claimed Amil's now-blank disc with his steel ring as the Cut's stock to haul north. Amil stands nameless on the apron while Trask counts ties in from the switch, forty riders close in the dark, and the bell still hasn't rung.",
+        "Amil spoke their own name before Gant and Trask at Relay Thirteen and cut it into their blank plate, paying with their last selfhood and becoming nameless; Beck was inked and proved as Amil to bunk two second from the heat pipe. Trask claimed the empty cord and disc as blank stock and hauled the nameless cutter north with forty riders while the bell closed the winter roster."
       ],
+      "summary": "Amil brought Beck to Relay Thirteen to be counted on the board, but Beck folded under pressure and spoke Tobin’s name, forcing Amil to cut letters from their plate until it was blank. When Gant tried to sell Beck’s bunk to a coast-tagged rider, Amil spoke their own true name before two witnesses and cut it into the steel, surrendering their name so Beck could be proved and warm. The arc ends with the cutter walking north as nameless blank stock on Trask’s column while the boy Amil holds a boarded bunk no desk can sell.",
+      "isClosed": true,
+      "firstChapter": 93
+    },
+    {
+      "title": "Dead Reckoning",
+      "question": "Can a name that exists nowhere on the board force a sealed rig to recognize a man?",
+      "goal": "Beck carries Tobin’s true name north on foot while Trask’s column hunts him and Voss waits at an unresponsive ghost rig; at the scale plate on Spur Seven-Eleven, Beck and Voss board the unclaimed rig as live weight rather than let Trask take the name, becoming unlogged cargo as the rig moves north.",
+      "author": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "plan": [
+        {
+          "title": "Off the Slate",
+          "summary": "Beck exits Relay Thirteen after Gant caps the inkwell, tucks Tobin’s true name on pine into his coat, turns down Mott’s washers at the gate, and sets out north on the cinder line, unlogged."
+        },
+        {
+          "title": "White Drift",
+          "summary": "Voss arrives coatless at the unknown rig on Spur Seven-Eleven, finds his own burned coat and stubs sealed in the boxcar beside it, and shouts at the amber ramp light until his breath turns to frost; the rig does not answer."
+        },
+        {
+          "title": "The Column",
+          "summary": "Trask halts his column of forty riders and one blank neck at Spur Seven-Eleven, spots Beck’s uncounted figure, demands his count, recognizes the pine block as Tobin’s true name, and reaches to seize it; Beck breaks between the ranks and runs."
+        },
+        {
+          "title": "Scale",
+          "summary": "Beck overtakes Voss at the rig’s ramp just as the self-heating cell clicks over, and they see the amber light will not drop until live weight presses the scale plate, so the rig answers only to a body, not a name."
+        },
+        {
+          "title": "Unclaimed",
+          "summary": "Beck and Voss mount the scale plate together, giving the rig the live weight it demands while Trask watches from the column; the ramp seals behind them with Tobin’s true name still inside Beck’s coat, and the unknown rig pulls north, leaving Trask with a blank count and two unclaimed bodies aboard a rig no board can touch."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 93
+      "firstChapter": 97
     }
   ],
   "chapter": {
-    "arc": 16,
-    "number": 96,
-    "title": "Blank Plate",
+    "arc": 17,
+    "number": 97,
+    "title": "Off the Slate",
     "beats": [
-      "At the low door, with the column's boots near and Amil already Trask's claimed blank, Amil asks Beck plainly—no raised voice—for the name he was born with; Beck folds and whispers it, just the two of them and no second witness, so nothing cuts and Amil is left holding the one name that could make the boy real.",
-      "Gant, knowing the Tobin bunk is a dead man's lie that washes at the bell, moves to sell it while it's still warm—offering the bunk and the boy to fill it to a runner off Trask's incoming column before the count turns to nothing—and Beck, hearing himself priced out loud, comes apart.",
-      "Gant states the rule flat, the way he reads a rate: a cutter with letters pays a letter, but a cutter with none left pays the rest—himself; the blank disc becomes the name's, and the nameless hand that cuts it belongs to it.",
-      "Coin changes hands and the column runner steps up to take the bunk, the bell now minutes out, and Beck is walked toward the coal locker with the cinder cough doubling him over—Amil's now-or-never.",
-      "Amil steps into the lamplight between Gant and Trask, says Beck's true name before the two of them, and cuts it into the blank disc; with no letter left to lose the cut empties the last of Amil, the steel now reads the boy's own name, Gant inks and strikes it, and Beck—pulled into the light—answers to himself and it holds.",
-      "The bell rings and the bunk is proved: Beck stays warm behind the wood under his own name, off any dead man's plate and out of Dray's book—while Trask, his blank-stock prize turned unsellable, takes the true blank instead, and Amil walks north in the middle of the column with a bare neck and no name, the boy's name riding north cut into steel in a stranger's keeping."
+      "Gant caps the inkwell at Relay Thirteen, closing the winter board, and Beck collects his proved bunk while the yard goes quiet.",
+      "Beck presses the pine block carrying Tobin’s true name into his coat, hiding it against his skin where no slate can read it.",
+      "Mott blocks the gate with washers and a coast chit, offering to buy Beck’s unspoken count before he walks.",
+      "Beck refuses Mott’s offer, shoves past him, and exits Relay Thirteen without a signature or a stamp.",
+      "Beck sets his boots north on the cinder line, unlogged and alone, while Trask’s column waits somewhere up the grade."
     ],
     "events": [
-      "Amil asks Beck for his true name at the low door; Beck whispers \"Amil\" with only them as witness, so the cutting rule doesn't trigger, leaving Amil blank-plated and holding the boy's true name while Trask claims them as blank stock and the column counts in for the bell.",
-      "Gant moved to sell the inked Tobin bunk together with Beck to a coast-tagged runner off Trask's column before the bell washes the name, and Beck, hearing himself priced as cargo, came apart in the frost.",
-      "Gant reads out the yard's rate — a letterless cutter who cuts a name pays with himself, the blank disc and the nameless cutting hand both becoming the property of the name cut — while the column runner digs out coin to buy the bunk and Gant sets pen to board.",
-      "Gant sold Beck's inked bunk and the boy himself to the coast-tagged runner for four steel and a chit, and a yard hand walked the coughing boy toward the coal locker with the bell minutes out.",
-      "Amil speaks Beck's true name — Amil, the cutter's own spent name — before Gant and Trask and cuts it into the blank disc; with no letter left to lose the cut empties the last of them, Gant strikes the false sale and inks the boy proved, and Beck answers to himself and it holds.",
-      "The bell rings, proving the board; Beck's bunk is secured under his true name Amil; Trask claims the cutter (now nameless) as blank stock to haul north; the cutter walks into the column with a bare throat and no name, while the boy's name rides north cut into steel in Trask's keeping."
+      "Gant caps the inkwell at Relay Thirteen, closing the winter board; Beck collects his proved bunk as Amil, second from the heat pipe, and lies awake with Tobin's true name cut into a pine block hidden in his coat pocket."
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 364596,
-  "passages": 600,
+  "words": 365026,
+  "passages": 601,
   "arcs": [
     {
       "number": 1,
@@ -98,6 +98,12 @@
       "title": "The Plate and the Bunk",
       "author": "ernie-5.5-flash-preview",
       "firstChapter": 93
+    },
+    {
+      "number": 17,
+      "title": "Dead Reckoning",
+      "author": "nemotron-3-ultra-550b-a55b",
+      "firstChapter": 97
     }
   ],
   "chapters": [
@@ -772,6 +778,13 @@
       "title": "Blank Plate",
       "words": 3531,
       "passages": 6
+    },
+    {
+      "number": 97,
+      "numeral": "XCVII",
+      "title": "Off the Slate",
+      "words": 430,
+      "passages": 1
     }
   ]
 }
