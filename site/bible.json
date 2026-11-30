@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "behind the barrier at Vetch Gap, unlined, off the sheet, facing winter"
+      "status": "Vetch Gap barrier, off the sheet, her bought hour almost gone"
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "a second card printed with her name in Rhea's hand, vouch box empty, and the only hand within forty miles is barred from filling it"
+      "status": "Vetch Gap barrier, holding her own card with an empty vouch box, plate still wired at her sternum"
     },
     {
       "name": "Cira",
@@ -1016,7 +1016,8 @@
     "events": [
       "Starling weighs in the first live card (HALLA SIM) from the requisition drum, activating a line-wide hold; the second card (INES MARROW) and the blank from behind Ansel Rusk remain unweighed in the tray, leaving the stack odd.",
       "Sabra Dunn and Hob Rill receive the live-crew print for Halla Sim at dead relay Marker 447, recognize the coast-roster rule that pays carriers of delivered names a winter bunk, and turn south toward Vetch Gap to deliver the name before the oh-eight-hundred bell.",
-      "Alone on the northbound forty miles out, Rhea drives with a pipe wrench because her hands won't close, thaws waxed fuel at a standpipe while the drum prints a second HALLA SIM card, works out that her barred Paragraph-nine name would void the card rather than vouch it, and sees a headlight coming up behind her with no crew box light and no ramp down."
+      "Alone on the northbound forty miles out, Rhea drives with a pipe wrench because her hands won't close, thaws waxed fuel at a standpipe while the drum prints a second HALLA SIM card, works out that her barred Paragraph-nine name would void the card rather than vouch it, and sees a headlight coming up behind her with no crew box light and no ramp down.",
+      "At the Vetch Gap barrier Halla pulls her printed card from the frost, Wren tells her the empty vouch box leaves her sellable by any desk on the line despite the plate still wired to her sternum, Calloway wipes the slate back to sixty as Miko's bought hour burns down, and two lamps come up the northbound road at a walk with one carrying paper."
     ]
   }
 }
