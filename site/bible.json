@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "on the apron ice at Vetch Gap, off the sheet, nothing chalked against her"
+      "status": "on Vetch Gap apron ice, provisional loader's badge in hand, blank common-stock card in pocket, no valid southbound passage"
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "on the apron ice beside Miko, card in fist, vouch box empty, name being read aloud on the north road"
+      "status": "on Vetch Gap apron ice, printed crew card in fist (crew box filled, vouch box empty), vouch box clamped to chest, claimed as coast-roster draw by Sabra, silent"
     },
     {
       "name": "Cira",
@@ -328,7 +328,7 @@
       "role": "coast-roster walker/trader",
       "wants": "a winter bunk draw on the board before the bell",
       "flaw": "treats every name as cargo and every person as a transaction, so she can't carry a name without calculating its weight",
-      "status": ""
+      "status": "on Vetch Gap apron ice, coast-roster walker with slate and burned name-stub for Miko, enforcing Halla's draw onto southbound rig"
     },
     {
       "name": "Hob Rill",
@@ -994,7 +994,8 @@
         "Rhea hauled her brother Ivo — a live ANZ R-11 cell ticking in his respirator, hours from cooking — from Culvert Nine to Vetch Gap by pedal-rail and ore rake, while at the Gap Miko burned her loader's badge for a southbound bunk and found it promised to Halla Sim, who wouldn't give her real name. Rhea reached the scale with the clock in single digits, and Dessa named her price: ride the requisition drum north as its hand and stand on Calloway's plate as live weight, or Ivo winters on a bicycle with a man who walks.",
         "Ines read the Gap rule aloud — the southbound carries whoever's written on the crew sheet when the hour shuts, and everything else winters behind the barrier. Miko sold her bunk to make Dessa's eleven cans count as freight, but the rig weighed 41,930, still seventy kilos shy of the gate's 42,000, so Calloway refused to weigh her, wiped the slate back to sixty minutes, and chalked a fresh northbound column: Rhea hand, Ivo hand, Silt points. Ivo's cell ticked down to four hours, and the requisition drum pushed a blank card up under its horse blanket, waiting on a hand.",
         "At Vetch Gap, Ines refused to sign Ivo onto the southbound without true paper. Rhea wrote her barred name into the requisition drum's crew column, Wren countersigned it bare-palmed, and the blind feed printed three cards — one blank that blew north, then HALLA SIM and INES MARROW, crew box filled, vouch box empty. Calloway weighed the women but not the names, so Dessa put Rhea on the throttle and jumped; Rhea drives north with the drum while Ines takes a hot saw to her brother.",
-        "Starling weighed Halla Sim and Ines Marrow as live crew at Kettering and signed the hold sheet binding their names to the line before oh-eight-hundred. Sabra and Hob left the dead relay to walk south and claim Halla for a bunk draw. Rhea drove north with the requisition drum while her brake line failed and a sealed headlight rig closed behind her, and Ines pulled the ticking cell from Ivo’s chest at the Vetch clinic."
+        "Starling weighed Halla Sim and Ines Marrow as live crew at Kettering and signed the hold sheet binding their names to the line before oh-eight-hundred. Sabra and Hob left the dead relay to walk south and claim Halla for a bunk draw. Rhea drove north with the requisition drum while her brake line failed and a sealed headlight rig closed behind her, and Ines pulled the ticking cell from Ivo’s chest at the Vetch clinic.",
+        "At Vetch Gap, Calloway weighs Dessa’s rig five kilos light and wipes the crew slate after the bell, ruling that anything behind the sheet winters at the Gap. Ines pays the shortfall with the medical kit and her dead seal ring, securing the rig’s departure while Miko and Halla are dumped onto the apron ice under the falling ramp. A coast-roster walker reaches them reading Halla Sim’s name as a bunk draw, and the sealed headlight rig behind Dessa closes its own ramp with its cell still ticking."
       ],
       "summary": "",
       "isClosed": false,
@@ -1003,19 +1004,19 @@
   ],
   "chapter": {
     "arc": 14,
-    "number": 85,
-    "title": "Every count due",
+    "number": 86,
+    "title": "Miko of Anza",
     "beats": [
-      "Calloway straps Ivo onto the scale platform to make up Dessa’s weight short, because a gate that won’t weigh out stays shut and a tollman who loses his gate loses his bunk; Ines arrives from the clinic with her hot saw and tallow drum and finds her brother on the plate instead of in his bed.",
-      "Ines trades the Kettering medical kit and Ospina’s dead red seal ring into the toll to pull Ivo off the southbound sheet, but Calloway accepts and demands one more live body before the bell, pointing to INES MARROW — HAND on his fresh northbound column.",
-      "Dessa hauls an unweighed runner out of the Gap culvert ice—no card, no plate, only a burned name-stub in the coat—and loads the body on her deck, yet the scale still reads light and the rig won’t clear the barrier.",
-      "Miko’s bought hour runs out; Calloway wipes his slate to nothing and drops the ramp on Dessa’s rig while Miko and Halla are still standing under it, the deck seventy kilos short, and the oh-eight-hundred bell strikes."
+      "Sabra Dunn catches Miko and Halla on the apron ice and reads Halla Sim’s name off her slate as a coast-roster bunk draw, claiming the printed name like cargo; Miko steps between them and offers her own provisional loader’s badge in trade, but Sabra produces a burned name-stub with Miko’s real name and says Anza’s board is closed.",
+      "Halla will not speak her node or her count, so Miko writes Halla Sim on a blank card and feeds it into the northbound requisition drum’s crew slot beneath the two printed cards, claiming the duplicate as her own passage; the drum accepts it and kicks back a receipt naming Rhea’s brother as the next drum hand.",
+      "Ines refuses Calloway’s chalked hand slot on the northbound drum and stays at the Vetch clinic with her brother in seat seven and the medical kit, trading her chalked slot back so the gate stays open long enough for the northbound to clear.",
+      "Rhea reaches the Vetch turnout with her brake line failing but is barred from every board, so she cannot sign the drum herself; she watches line-hands carry Ivo out on a clinic door and strap him to the resonator housing as the drum hand the receipt named, his respirator ticking against the cell’s twelve-hour count.",
+      "Miko, left with no name on any sheet, climbs aboard Dessa’s southbound rig under Halla Sim’s chalked count—the last open count on the slate—and rides aft of the eleven cans as the ramp comes down while Halla stays on the ice with her empty vouch box.",
+      "The northbound drum pulls out of Vetch Gap with Ivo strapped to the resonator as drum hand while Rhea’s brake line holds just long enough to clear the grade.",
+      "Rhea turns south on a coal rake with one printed card and no badge, Ines closes the clinic door with her brother breathing inside, and Miko rides south under a count that isn’t hers as the unknown rig’s hand lamp winks from the ore spur."
     ],
     "events": [
-      "Calloway straps the post-op Ivo onto the weigh deck as freight to cover Dessa's shortfall, and the rig comes up five kilos light with fifty minutes to the bell as Ines arrives from the clinic with the hot saw and tallow to find her brother on the plate.",
-      "Ines trades the Kettering medical kit and Ospina's dead seal ring to clear Ivo from the scale, but Calloway accepts only if she rides the requisition drum north as its logged hand.",
-      "Dessa retrieved a frozen runner from the culvert ice — no plate, no card, only a burned name-stub — and loaded him as weight, but the scale still reads 41,995 kilos, five kilos short of the 42,000 needed, with seven minutes until the bell.",
-      "Calloway wiped his slate blank, called Dessa's deck seventy kilos light because the uncarded runner counted as debt and not freight, dropped the ramp as Miko pulled Halla out from under it, and the oh-eight-hundred bell struck with a woman on the north road reading Halla Sim's name aloud."
+      "Sabra Dunn claims Halla Sim's printed name as a valid coast-roster bunk draw, produces a burned name-stub proving Miko's real identity and that Anza's board is closed, and demands Halla board the southbound rig while the ramp seals; Halla stays silent."
     ]
   }
 }

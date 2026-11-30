@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 324929,
-  "passages": 533,
+  "words": 325453,
+  "passages": 534,
   "arcs": [
     {
       "number": 1,
@@ -683,6 +683,13 @@
       "title": "Every count due",
       "words": 2276,
       "passages": 4
+    },
+    {
+      "number": 86,
+      "numeral": "LXXXVI",
+      "title": "Miko of Anza",
+      "words": 524,
+      "passages": 1
     }
   ]
 }
