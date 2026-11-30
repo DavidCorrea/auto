@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the boxcar roof at the crew-box end, pine block inside his shirt, both hands burned, cell at TRIP"
+      "status": "at crew-box port, has screamed names through the louvers"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "still sealed and wired in the crew box, port glowing red, not yet heard from"
+      "status": "wired to crew-box port latches, speaks for the first time since the drift"
     },
     {
       "name": "Silt",
@@ -1222,7 +1222,8 @@
     ],
     "events": [
       "Beck confirms the dead siding is just a longer oven as the cell nears TRIP.",
-      "Beck forced the roof hatch, crawled out into the wind and the cell's heat, nearly went into the coupling gap when the car hit a throw in the siding, dragged himself back up, and crawled on until he could see the crew box's glowing louvered port with something moving behind it."
+      "Beck forced the roof hatch, crawled out into the wind and the cell's heat, nearly went into the coupling gap when the car hit a throw in the siding, dragged himself back up, and crawled on until he could see the crew box's glowing louvered port with something moving behind it.",
+      "Beck reaches the crew-box port and finds Voss wired to the latches inside, then screams Tobin's name and Plate 4409 through the louvers until Voss rasps back the first words they have spoken to each other since the drift."
     ]
   }
 }
