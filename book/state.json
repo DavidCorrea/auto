@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "sealed in boxcar, drum copying her name, cell guarding void card"
+      "status": "she/her | drum has printed RHEA twice, third print imminent, targeted as live weight for the yard claw"
     },
     {
       "name": "Kass",
@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "pinned to the boxcar deck under locked print weight, gray and breathing shallow, sunk a notch lower"
+      "status": "they/them | pinned under the drum in the boxcar, gray and breathing shallow, drum finished with them and turned to Rhea"
     },
     {
       "name": "Gale",
@@ -1073,7 +1073,8 @@
     "events": [
       "Gale seals Rhea, Pike, and the printing drum inside the boxcar as one lot of yard stores and refuses to stop before the yard.",
       "Both exits fail — the sealed door won't shift and the brake-line hatch is pinned under Pike's deadweight legs — and Pike tells Rhea the drum is the only thing on this rake that makes doors, but it prints names, not destinations, as it spits another PIKE card and lifts a clean blank.",
-      "Rhea tests the drum and finds it copies her void card onto fresh blanks, then the cell flares and the ticks accelerate to stop her from destroying the card."
+      "Rhea tests the drum and finds it copies her void card onto fresh blanks, then the cell flares and the ticks accelerate to stop her from destroying the card.",
+      "Pike explains the drum’s three-strike rule and the clear-tallow burn limit, then a second RHEA card prints wet in the slot as the drum finishes with Pike and turns to Rhea."
     ]
   }
 }
