@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen's yard, disc now blank (last letter A cut), having traded the last of their name for Beck's bunk"
+      "status": "Relay Thirteen apron, plate blank, now carrying the pine block with Tobin's true name cut into it"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "still at the low door shouting Tobin into the cold, bunk held in ink as Tobin until the bell"
+      "status": "sent behind the low door out of the light, bunk still held warm till the bell"
     },
     {
       "name": "Calder Voss",
@@ -1130,7 +1130,8 @@
       "The tie-counter stops at the shelf and lays down his own ringed claim on a blank disc before the bell, revealing the buyer is already in the yard and that Amil’s last letter has bought Beck one night while selling herself into the dark."
     ],
     "events": [
-      "Amil speaks \"Tobin\" before Gant and the gray rider, the compulsion cuts the last letter A from their plate and leaves it blank, and Gant holds Beck's bunk warm as Tobin until the bell while Beck keeps shouting the name uselessly into the cold."
+      "Amil speaks \"Tobin\" before Gant and the gray rider, the compulsion cuts the last letter A from their plate and leaves it blank, and Gant holds Beck's bunk warm as Tobin until the bell while Beck keeps shouting the name uselessly into the cold.",
+      "Amil crossed to Beck at the low door, let him believe his shouting had counted him, took the pine block off him and pocketed it, and sent him inside as an unknown man's hand lamp stopped at the apron edge, counting something in the dark."
     ]
   }
 }
