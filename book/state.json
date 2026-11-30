@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "at the gate lever with one empty line on her slate and her pencil not down"
+      "status": "Sorrel Tank gate lever, hand on the bar, thirty-nine warm chests unread behind her"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "clamped to Beck's side as the second stove, no line in any book, her own heat failing"
+      "status": "reading slot, clamped to Beck, heat failing"
     },
     {
       "name": "Deller",
@@ -432,7 +432,7 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": ""
+      "status": "Sorrel Tank reader slot, bank at zero, bar down, Harl's plate marked cold on Merrit's slate"
     }
   ],
   "threads": [
@@ -1306,7 +1306,8 @@
     "events": [
       "Out of cycles, Merrit stopped waiting for a name, waved Trask's forty-one to the reading slot at a walk, and put Kellow and Beck into the second three with the gray plate warming between their chests — as the sweep's mounted reader came over the grade behind them and stood still.",
       "Merrit waved the file through the reading slot and Rudd read thirty-nine plates warm, spending the bank down to its last cycle, until only Beck and Kellow stood at the slot with Harl's warming copper between them.",
-      "Rudd read Beck's shared plate through its full ten seconds as warm, then ran the breath-fog second check and found no steam at all coming from the boy's coat-smothered mouth."
+      "Rudd read Beck's shared plate through its full ten seconds as warm, then ran the breath-fog second check and found no steam at all coming from the boy's coat-smothered mouth.",
+      "Rudd marks Harl's plate cold for want of breath-fog, which empties the reader's bank and shuts the bar on all forty, while the sweep's handless reader advances down the grade."
     ]
   }
 }
