@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "in the ditch at the tail of the cord, blank and uncounted, as the rig approaches."
+      "status": "laid the blank cut disc on the rail at the switch foot"
     },
     {
       "name": "Halla Sim",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "hand still flat on the throw bar at the switch stand, demanding a written order from a logged board."
+      "status": "switch stand, hand lifted off lever, points undecided as rig approaches"
     }
   ],
   "threads": [
@@ -1223,7 +1223,8 @@
       "Trask halts his column of forty riders at the dead switch north of Spur Seven-Eleven, chalks the count as 40, tethers the nameless Amil to the cord at the column's tail, and finds Jyn's switch lamp unanswered and unlit on the stand above.",
       "Trask climbs the switch stand and orders Jyn to throw the points, but she refuses without a written order from a logged board, and since every board up the line has been dark for nine days, no such paper can exist, leaving the column trapped.",
       "A rider speaks up for Beck, but Trask refuses to count him because he is not present, leaving the forty stuck at the dark switch.",
-      "A driverless sealed rig bearing a green ramp light overtakes Trask's column from the south without braking, forcing forty riders into the ditch while Jyn still refuses to throw the unlogged switch without a written order."
+      "A driverless sealed rig bearing a green ramp light overtakes Trask's column from the south without braking, forcing forty riders into the ditch while Jyn still refuses to throw the unlogged switch without a written order.",
+      "Amil lays a blank cut disc on the rail by the switch, Jyn lifts her hand from the lever without throwing it, and the points sit undecided as the sealed rig reaches the stand."
     ]
   }
 }
