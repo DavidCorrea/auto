@@ -321,6 +321,22 @@
       "wants": "to be the one who carries the word",
       "flaw": "repeats whatever is written down as though writing makes it true.",
       "status": "in warn-down shack, slate reading 37 minutes"
+    },
+    {
+      "name": "Sabra Dunn",
+      "pronouns": "she/her",
+      "role": "coast-roster walker/trader",
+      "wants": "a winter bunk draw on the board before the bell",
+      "flaw": "treats every name as cargo and every person as a transaction, so she can't carry a name without calculating its weight",
+      "status": ""
+    },
+    {
+      "name": "Hob Rill",
+      "pronouns": "he/him",
+      "role": "coast-roster walker, fourteen",
+      "wants": "a warm cage with his count chalked on a slate",
+      "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking",
+      "status": ""
     }
   ],
   "threads": [
@@ -998,7 +1014,8 @@
       "Ivo takes his first unassisted breath and asks for his sister; Ines steps out to the barrier with the saw still in her hand and hears her own name chalked on a northbound column for a rig she is not standing on, her brother graying in seat seven behind her, three hundred miles north Rhea hauls the humming drum into the dark with hands she can't feel and the lowboy's brake not holding."
     ],
     "events": [
-      "Starling weighs in the first live card (HALLA SIM) from the requisition drum, activating a line-wide hold; the second card (INES MARROW) and the blank from behind Ansel Rusk remain unweighed in the tray, leaving the stack odd."
+      "Starling weighs in the first live card (HALLA SIM) from the requisition drum, activating a line-wide hold; the second card (INES MARROW) and the blank from behind Ansel Rusk remain unweighed in the tray, leaving the stack odd.",
+      "Sabra Dunn and Hob Rill receive the live-crew print for Halla Sim at dead relay Marker 447, recognize the coast-roster rule that pays carriers of delivered names a winter bunk, and turn south toward Vetch Gap to deliver the name before the oh-eight-hundred bell."
     ]
   }
 }
