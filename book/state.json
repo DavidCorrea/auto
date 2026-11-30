@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "inside the sealed boxcar with a broken requisition drum, third strike prevented, still heavy from strike two, yard approaching"
+      "status": "inside sealed boxcar at yard approach, physically weighed by two drum strikes, door crimp turning from outside"
     },
     {
       "name": "Kass",
@@ -1075,7 +1075,8 @@
       "Both exits fail — the sealed door won't shift and the brake-line hatch is pinned under Pike's deadweight legs — and Pike tells Rhea the drum is the only thing on this rake that makes doors, but it prints names, not destinations, as it spits another PIKE card and lifts a clean blank.",
       "Rhea tests the drum and finds it copies her void card onto fresh blanks, then the cell flares and the ticks accelerate to stop her from destroying the card.",
       "Pike explains the drum’s three-strike rule and the clear-tallow burn limit, then a second RHEA card prints wet in the slot as the drum finishes with Pike and turns to Rhea.",
-      "Rhea breaks the drum's cell housing and feeds the third RHEA card into the clear tallow before it can strike, jamming the drum and stopping the ticking, though she remains heavy from the second strike as the yard lights close in."
+      "Rhea breaks the drum's cell housing and feeds the third RHEA card into the clear tallow before it can strike, jamming the drum and stopping the ticking, though she remains heavy from the second strike as the yard lights close in.",
+      "Rhea matches her void card to the drum’s printed card, realizes the drum has been registering her as live weight since the coupling, buckles under the accumulated weight as the yard approaches, and the door seal begins turning from outside."
     ]
   }
 }
