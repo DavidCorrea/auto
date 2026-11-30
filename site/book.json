@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 305367,
-  "passages": 503,
+  "words": 306081,
+  "passages": 504,
   "arcs": [
     {
       "number": 1,
@@ -646,8 +646,8 @@
       "number": 80,
       "numeral": "LXXX",
       "title": "The rate sheet",
-      "words": 1839,
-      "passages": 4
+      "words": 2553,
+      "passages": 5
     }
   ]
 }
