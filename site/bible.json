@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen's yard, claimed live by Trask's ring as a blank disc, to be hauled north with the forty riders."
+      "status": "Relay Thirteen yard apron, plate blank (no letters), claimed as Trask's blank disc stock, holding Beck's true name uncut"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "behind the low door at Relay Thirteen, warm and inked as Tobin, safe only till the bell."
+      "status": "Relay Thirteen yard low door, bunk ticket reads \"Tobin\" (inked by Gant), true name Amil spoken but uncut, warm till bell"
     },
     {
       "name": "Calder Voss",
@@ -368,7 +368,7 @@
       "role": "yard board-keeper at Relay Thirteen",
       "wants": "every bunk counted to a spoken, inked name he can hold or sell",
       "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
-      "status": "Relay Thirteen yard board, ink capped, board live green on the spur wire"
+      "status": "Relay Thirteen yard board, ink capped, board closed, \"inked washes at bell\""
     },
     {
       "name": "Mott",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": ""
+      "status": "Relay Thirteen yard, tie-counter, forty riders counting in, steel ring claimed Amil's blank disc, bell at oh-eight-hundred"
     }
   ],
   "threads": [
@@ -1118,7 +1118,8 @@
       ],
       "chapterSummaries": [
         "Amil walked Beck down the cinder line to Relay Thirteen's yard, where Gant keeps the board and takes names in ink only — chalk is arithmetic, ink is a man. The coast-roster walker Mott came up the line to buy Beck's unspoken count, and when Gant raised his voice Beck folded and read Tobin's true name off the pine block in front of two witnesses; Gant inked him a bunk second from the heat pipe. Amil, who must cut any name spoken before them and pay a letter of their own name for each cut, set the carbide point on the L with the lamp oil down to a finger.",
-        "Amil cut the L from her plate before Gant and Beck, leaving only A, and Gant inked Beck as Tobin to a warm bunk second from the pipe. Beck then shouted Tobin at the low door in the dark, but because he spoke it away from a cutter, the name did not bind and Amil’s plate stayed whole. Gant capped the board and offered to hold Beck’s bunk for one name spoken before him and the gray-haired rider—which would cost Amil her last letter—just as a tie-counter’s light came up the cinder line toward the yard."
+        "Amil cut the L from her plate before Gant and Beck, leaving only A, and Gant inked Beck as Tobin to a warm bunk second from the pipe. Beck then shouted Tobin at the low door in the dark, but because he spoke it away from a cutter, the name did not bind and Amil’s plate stayed whole. Gant capped the board and offered to hold Beck’s bunk for one name spoken before him and the gray-haired rider—which would cost Amil her last letter—just as a tie-counter’s light came up the cinder line toward the yard.",
+        "Amil cut Tobin's name into their plate before Gant, the gray rider, and the arriving tie-counter Trask, spending their last letter so Gant could ink Beck a warm bunk as \"Tobin,\" safe till the bell. Trask set his lamp on the shelf, lit the yard reader green, and claimed Amil's now-blank disc with his steel ring as the Cut's stock to haul north. Amil stands nameless on the apron while Trask counts ties in from the switch, forty riders close in the dark, and the bell still hasn't rung."
       ],
       "summary": "",
       "isClosed": false,
@@ -1127,23 +1128,18 @@
   ],
   "chapter": {
     "arc": 16,
-    "number": 95,
-    "title": "Plate-Knife",
+    "number": 96,
+    "title": "Blank Plate",
     "beats": [
-      "Gant’s trade stands: one name spoken before him and the gray-haired rider, Amil cuts her last letter A, and he holds Beck’s bunk warm till the bell; Beck remains at the low door shouting Tobin into the cold where no cutter can hear it.",
-      "Amil realizes Beck’s shouting changes nothing because a name must land on the cutter to bind, so she takes the pine block from him and prepares to speak Tobin herself before the two witnesses, knowing the compulsion will take her last letter.",
-      "Mott reveals the second line on his coast-roster slate—“a buyer for a blank disc. waiting at the bell”—and Amil sees that going blank does not keep her free; it makes her plate cargo someone has already purchased.",
-      "The tie-counter reaches the apron counting sleepers by hand lamp, and Gant identifies him as a spur master off the Cut with forty more riders, so Relay Thirteen’s board will reopen at the wire and every held bunk will be proved or washed regardless of Gant’s promise.",
-      "Amil steps to Gant and the gray-haired rider, speaks Tobin aloud before them both, and the hook takes her: the plate-knife bites the A, her disc goes blank, and Gant inks Beck as Tobin to the warm bunk line.",
-      "The tie-counter stops at the shelf and lays down his own ringed claim on a blank disc before the bell, revealing the buyer is already in the yard and that Amil’s last letter has bought Beck one night while selling herself into the dark."
+      "At the low door, with the column's boots near and Amil already Trask's claimed blank, Amil asks Beck plainly—no raised voice—for the name he was born with; Beck folds and whispers it, just the two of them and no second witness, so nothing cuts and Amil is left holding the one name that could make the boy real.",
+      "Gant, knowing the Tobin bunk is a dead man's lie that washes at the bell, moves to sell it while it's still warm—offering the bunk and the boy to fill it to a runner off Trask's incoming column before the count turns to nothing—and Beck, hearing himself priced out loud, comes apart.",
+      "Gant states the rule flat, the way he reads a rate: a cutter with letters pays a letter, but a cutter with none left pays the rest—himself; the blank disc becomes the name's, and the nameless hand that cuts it belongs to it.",
+      "Coin changes hands and the column runner steps up to take the bunk, the bell now minutes out, and Beck is walked toward the coal locker with the cinder cough doubling him over—Amil's now-or-never.",
+      "Amil steps into the lamplight between Gant and Trask, says Beck's true name before the two of them, and cuts it into the blank disc; with no letter left to lose the cut empties the last of Amil, the steel now reads the boy's own name, Gant inks and strikes it, and Beck—pulled into the light—answers to himself and it holds.",
+      "The bell rings and the bunk is proved: Beck stays warm behind the wood under his own name, off any dead man's plate and out of Dray's book—while Trask, his blank-stock prize turned unsellable, takes the true blank instead, and Amil walks north in the middle of the column with a bare neck and no name, the boy's name riding north cut into steel in a stranger's keeping."
     ],
     "events": [
-      "Amil speaks \"Tobin\" before Gant and the gray rider, the compulsion cuts the last letter A from their plate and leaves it blank, and Gant holds Beck's bunk warm as Tobin until the bell while Beck keeps shouting the name uselessly into the cold.",
-      "Amil crossed to Beck at the low door, let him believe his shouting had counted him, took the pine block off him and pocketed it, and sent him inside as an unknown man's hand lamp stopped at the apron edge, counting something in the dark.",
-      "Mott showed Amil the second line on his coast-roster slate — a buyer for a blank disc waiting at the bell — and Amil understood that going blank hadn't freed them but had turned their plate into merchandise already spoken for.",
-      "A tie-counter named Trask walked up the cinder line chalking sleepers, claimed the yard shelf as a spur master moving forty riders off the shut Cut, and brought Relay Thirteen's board live on the wire—meaning every bunk, including Beck's, must be proved with name, plate, and mouth before the bell or washed.",
-      "Amil speaks Tobin standing before Gant and the gray rider, the knife takes their last letter and leaves the disc blank, Gant inks Beck as Tobin to the warm bunk second from the pipe — and Trask's lamp turns off the board and settles on the blank plate.",
-      "Trask laid his spur ring on Amil's blank disc before the bell and claimed the nameless cutter as cargo, revealing himself as the buyer Mott's slate had named and that Amil's last letter bought Beck one warm night at the price of selling Amil into the Cut's dark."
+      "Amil asks Beck for his true name at the low door; Beck whispers \"Amil\" with only them as witness, so the cutting rule doesn't trigger, leaving Amil blank-plated and holding the boy's true name while Trask claims them as blank stock and the column counts in for the bell."
     ]
   }
 }
