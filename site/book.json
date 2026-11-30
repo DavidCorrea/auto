@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 290279,
-  "passages": 480,
+  "words": 290884,
+  "passages": 481,
   "arcs": [
     {
       "number": 1,
@@ -614,6 +614,13 @@
       "title": "The Tick Spaces Out",
       "words": 4110,
       "passages": 6
+    },
+    {
+      "number": 77,
+      "numeral": "LXXVII",
+      "title": "The Man the Heat Kept",
+      "words": 605,
+      "passages": 1
     }
   ]
 }
