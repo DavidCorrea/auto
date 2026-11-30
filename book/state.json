@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "still in the slot under Kellow's coat, \"Harl\" marked cold, no breath-fog to give, having said his own true name aloud"
+      "status": "inside Sorrel Tank's gate, logged warm as \"Harl,\" Harl's copper still wired to his chest"
     },
     {
       "name": "Calder Voss",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "Sorrel Tank reading slot, hand off his own slate and not replaced, facing the two costs together"
+      "status": "at Sorrel Tank's slot, slate closed at forty, the dash chalked on Harl's collar"
     },
     {
       "name": "Jyn",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank gate lever, hand on the bar, thirty-nine warm chests unread behind her"
+      "status": "at the gate lever, her mouth on the record, her stop kept"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "reading slot, clamped to Beck, heat failing"
+      "status": "through the slot clamped to Beck, arm still through his"
     },
     {
       "name": "Deller",
@@ -424,7 +424,7 @@
       "role": "Marrow Cut yard rider among Trask's forty-one bodies, slept under Harl's bunk three winters",
       "wants": "a counted bunk before the cold",
       "flaw": "warmed himself at Harl's fire for three winters and now can't look at or speak about what's being done with the man",
-      "status": "out of the pump shed holding Harl's cut collar, still silent, still not looking at the plate"
+      "status": "through the slot, collar surrendered, still silent"
     },
     {
       "name": "Rudd",
@@ -432,13 +432,12 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": "Sorrel Tank reader slot, bank at zero, bar down, Harl's plate marked cold on Merrit's slate"
+      "status": "at the reader housing, logged the cold plate warm on Trask's order"
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "an unknown person lifted and dropped the Relay Thirteen yard door latch during the night; their identity and intent are unknown",
-    "Forty names on Trask's slate against forty-one bodies in the column — a count the checker will hold.",
     "Coffey's consolidation is dissolving the Interior's off-schedule stops, and Sorrel Tank's fixed lights have already been pulled.",
     "The pine block cut with Tobin's true name lies unclaimed on the rail at the dead siding behind them.",
     "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and where the sweep's people are."
@@ -1308,7 +1307,8 @@
       "Merrit waved the file through the reading slot and Rudd read thirty-nine plates warm, spending the bank down to its last cycle, until only Beck and Kellow stood at the slot with Harl's warming copper between them.",
       "Rudd read Beck's shared plate through its full ten seconds as warm, then ran the breath-fog second check and found no steam at all coming from the boy's coat-smothered mouth.",
       "Rudd marks Harl's plate cold for want of breath-fog, which empties the reader's bank and shuts the bar on all forty, while the sweep's handless reader advances down the grade.",
-      "Beck fails the breath check with no fog to give, every way out dies on a rule, and Trask counts the witnesses and then looks from Harl's cut collar to the nameless cutter standing last in the file as the sweep's reader starts down the grade."
+      "Beck fails the breath check with no fog to give, every way out dies on a rule, and Trask counts the witnesses and then looks from Harl's cut collar to the nameless cutter standing last in the file as the sweep's reader starts down the grade.",
+      "Trask chalked a fresh dash on Harl's cut collar, called the dead man's name aloud over Beck with his own breath fogging the gap, and the nameless cutter cut HARL into their blank plate at a cost the rule could no longer collect — so Merrit echoed the name onto the strip, Rudd logged the plate warm, the gate went green and the column walked in as forty, and the sweep's handless reader rolled down onto the same copper and the housing strip began printing a second line no one was at."
     ]
   }
 }
