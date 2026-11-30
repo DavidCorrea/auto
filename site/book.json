@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 322036,
-  "passages": 528,
+  "words": 322653,
+  "passages": 529,
   "arcs": [
     {
       "number": 1,
@@ -674,8 +674,8 @@
       "number": 84,
       "numeral": "LXXXIV",
       "title": "What the drum weighs",
-      "words": 3649,
-      "passages": 6
+      "words": 4266,
+      "passages": 7
     }
   ]
 }

@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "northbound lowboy at the standpipe forty miles above Vetch Gap, hands useless, steering on palm heels, holding the second HALLA SIM card"
+      "status": "northbound lowboy at standpipe mile 40, brake line failing, drum printing HALLA SIM cards, headlight closing behind"
     },
     {
       "name": "Kass",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "Vetch Gap barrier, holding her own card with an empty vouch box, plate still wired at her sternum"
+      "status": "at Vetch Gap barrier holding own card with empty vouch box"
     },
     {
       "name": "Cira",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "at his plate, sixty minutes on the slate, his bunk over the shed staked on the northbound rolling"
+      "status": "wiped slate to 60 minutes fifth time, chalked northbound column with Rhea/Ines Marrow/Silt"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "Vetch Gap clinic, on the crate by the bench, saw in her fist, no local and no stores left, clinic good for nine days, live R-11 cell in a tallow drum in the drift outside the door"
+      "status": "at Vetch Gap barrier carrying hot saw and condensate drum, named on northbound hold sheet (RHEA — HAND, INES MARROW — HAND, SILT — POINTS)"
     },
     {
       "name": "Starling",
@@ -304,7 +304,7 @@
       "role": "night clerk, Kettering requisition floor",
       "wants": "the drum's stack to stay even and his chair to stay his",
       "flaw": "will weigh any card put in his hand, and the last card he weighed was blank",
-      "status": "Kettering requisition floor, night clerk, hold sheet printed with three names awaiting signature before oh-eight-hundred bell"
+      "status": "at Kettering requisition floor, hold sheet printed with RHEA/HALLA SIM/INES MARROW awaiting signature before oh-eight-hundred bell"
     },
     {
       "name": "Vell",
@@ -1019,7 +1019,8 @@
       "Alone on the northbound forty miles out, Rhea drives with a pipe wrench because her hands won't close, thaws waxed fuel at a standpipe while the drum prints a second HALLA SIM card, works out that her barred Paragraph-nine name would void the card rather than vouch it, and sees a headlight coming up behind her with no crew box light and no ramp down.",
       "At the Vetch Gap barrier Halla pulls her printed card from the frost, Wren tells her the empty vouch box leaves her sellable by any desk on the line despite the plate still wired to her sternum, Calloway wipes the slate back to sixty as Miko's bought hour burns down, and two lamps come up the northbound road at a walk with one carrying paper.",
       "Starling weighs Ines Marrow's card, balances the odd stack by consuming the blank card from behind Ansel Rusk, and a line-wide hold sheet prints with three names — Rhea, Halla Sim, Ines Marrow — requiring his signature before the oh-eight-hundred bell as the relief clerk arrives.",
-      "Ines counts the runaway cell's tick against her own pulse, clamps the assist off for the eight seconds it takes to cut the housing open, and lifts Rhea's cell out into a drum of tallow — leaving the housing scrap, her stores empty, and Ivo with no machine at all and his breath count already dropping."
+      "Ines counts the runaway cell's tick against her own pulse, clamps the assist off for the eight seconds it takes to cut the housing open, and lifts Rhea's cell out into a drum of tallow — leaving the housing scrap, her stores empty, and Ivo with no machine at all and his breath count already dropping.",
+      "Ivo breathes unassisted on the clinic bench and calls for Rhea; Ines carries the hot saw and condensate drum to the barrier, finds her own name on the northbound chalk column, and sees a headlight climbing the grade; Rhea drives the lowboy north with failing brakes, a humming drum printing HALLA SIM cards, and a headlight closing behind her."
     ]
   }
 }
