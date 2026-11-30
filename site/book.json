@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 380301,
-  "passages": 629,
+  "words": 380776,
+  "passages": 630,
   "arcs": [
     {
       "number": 1,
@@ -811,8 +811,8 @@
       "number": 101,
       "numeral": "CI",
       "title": "Unclaimed",
-      "words": 1241,
-      "passages": 3
+      "words": 1716,
+      "passages": 4
     }
   ]
 }
