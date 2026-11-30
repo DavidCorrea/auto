@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "on Vetch Gap apron ice, provisional loader's badge in hand, blank common-stock card in pocket, no valid southbound passage"
+      "status": "Vetch Gap apron ice, holding a void-copy receipt, no name on any sheet"
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "on Vetch Gap apron ice, printed crew card in fist (crew box filled, vouch box empty), vouch box clamped to chest, claimed as coast-roster draw by Sabra, silent"
+      "status": "Vetch Gap apron ice, spoke for the first time (\"That's not mine\"), vouch box empty"
     },
     {
       "name": "Cira",
@@ -1016,7 +1016,8 @@
       "Rhea turns south on a coal rake with one printed card and no badge, Ines closes the clinic door with her brother breathing inside, and Miko rides south under a count that isn’t hers as the unknown rig’s hand lamp winks from the ore spur."
     ],
     "events": [
-      "Sabra Dunn claims Halla Sim's printed name as a valid coast-roster bunk draw, produces a burned name-stub proving Miko's real identity and that Anza's board is closed, and demands Halla board the southbound rig while the ramp seals; Halla stays silent."
+      "Sabra Dunn claims Halla Sim's printed name as a valid coast-roster bunk draw, produces a burned name-stub proving Miko's real identity and that Anza's board is closed, and demands Halla board the southbound rig while the ramp seals; Halla stays silent.",
+      "Halla refuses to give her node or count, so Miko writes Halla Sim on a blank card and feeds the northbound drum's crew slot, which accepts the live name, voids the copy, and prints a receipt assigning the berth to Ivo as drum hand."
     ]
   }
 }
