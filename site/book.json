@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 292141,
-  "passages": 483,
+  "words": 292692,
+  "passages": 484,
   "arcs": [
     {
       "number": 1,
@@ -619,8 +619,8 @@
       "number": 77,
       "numeral": "LXXVII",
       "title": "The Man the Heat Kept",
-      "words": 1862,
-      "passages": 3
+      "words": 2413,
+      "passages": 4
     }
   ]
 }
