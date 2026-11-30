@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "locked in the lead boxcar with the self-printing requisition drum, her void card blistering and smoking as it duplicates the drum's output, a second name-card rising in the throat"
+      "status": "alone in lead boxcar with self-printing drum; unknown breather under deck."
     },
     {
       "name": "Kass",
@@ -1049,7 +1049,9 @@
           "summary": "The coal rake rolls past Relay Fifteen without stopping because no live weight was offloaded, Gale drops the boxcar at a siding, and Rhea steps onto the gravel with no card, no badge, and no name on any board."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Gale the brake-hand opened the sealed lead boxcar on the empty southbound coal rake and found it warm, empty of the four crates on his slate, and holding a requisition drum printing RHEA with no hand at the keys. Rhea matched the print to the void card in her pocket, which was blistering and smoking as the drum raised a second blank in its throat. Gale shut the door on the ticking and told her to jump to the gondolas or ride, because he isn't stopping before the yard."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 87
@@ -1057,21 +1059,19 @@
   ],
   "chapter": {
     "arc": 15,
-    "number": 87,
-    "title": "The Brake Wheel",
+    "number": 88,
+    "title": "The Third Name",
     "beats": [
-      "Rhea rides the rear gondola of the empty southbound coal rake, coat collar up against the freeze, her relay badge stripped and only a machine-printed void card in her pocket; she left her brother Ivo breathing on his own back at Vetch Gap and is running the line to disappear before anyone reads her name. Under the wind she hears a steady ticking coming up through the couplings from the lead boxcar ahead — quick, too quick, faster than a heart.",
-      "Rhea crawls forward along the frost-slick rake, hand over hand across the coupling pins, because she knows that ticking: it's a requisition drum's self-heating cell, the sealed cell that keeps a name-card printer warm enough to stamp, the same machine that printed her void card at Vetch Gap. A hand lamp swings up out of the dark ahead and a voice tells her to get back where she belongs.",
-      "She reaches the lead boxcar and meets Gale, the brake-hand, a man who trusts his brake wheel and his lockout over any signal or any person; they bicker while the cold bites — he will not make an unscheduled stop for anything, schedule or no schedule, and he's been ordered to keep this car locked till the yard. He admits the boxcar has ridden warm the whole run and he doesn't like a warm car he can't explain, so he thumbs the lockout to prove to her there's nothing in it.",
-      "The lead boxcar door swings open and warm air rolls out into the freeze like breath; Gale lifts his lamp across the decking and there sits the requisition drum alone, no hands at its keys, its glass cell housing glowing from the inside and ticking fast. Paper is already sliding out of the print slot.",
-      "Rhea leans into the lamplight and reads the card the drum has printed with no one standing there — her own name, RHEA, in wet machine ink — as her hand finds the void card in her coat gone strangely warm, and behind the first card a second blank begins to rise in the drum's throat, the ticking quickening to match."
+      "Gale drops the yellow lockout claw back on the hasp without keying it shut, orders Rhea to sit still and stay off his slate, and walks the car tops forward to hand-check the brake wheel and the switch ahead — leaving Rhea alone in the melt ring, counting the cell's ticks without meaning to, and hearing a second set of breathing under the deck.",
+      "The brake-line inspection hatch in the deck plate lifts and Pike climbs out of the trough, cooked and reeking of hot air, and Rhea has a fistful of their collar before they clear the sill; Pike, unbothered, says they rode from Vetch Gap under the floor and they want what the drum is handing out, and the second card drops into Rhea's palm heavier than paper has any business being.",
+      "Pike lays out the rule while Rhea tests it: three cell-ticks to a print, and every print puts weight on the name's owner and the card both, until the yard's gantry claw — the grab that lifts freight off a deck and drops it down a hopper — reads a body as live weight, punches a hole in it, and gives it a destination; Rhea hefts both cards in one hand and can measure the difference in her wrist.",
+      "Rhea tries to beat the count by feeding the slot a blank card cut from her coat lining, and the head strikes anyway on the next tick and spits the blank back unprinted — the drum doubles only what it has already read and never invents — while Pike hisses at her to stop, because every refusal advances the cycle and she is teaching it to count faster.",
+      "Gale comes back along the tops with his hourly seal wire crimped shut by nothing with hands, sees Pike standing in his warm empty car, refuses to log either of them, pulls the two finished cards to enter as yard stores, and takes the lamp forward again to the brake wheel, leaving the door standing open on its roller.",
+      "Pike pays the price to exist: they feed the drum a coast-roster slate shard with PIKE chalked on it in a walker's hand, the drum reads it, the third tick lands, and PIKE comes out of the slot heavy as a hinge — and when Pike turns to go back down the hatch, their own legs won't lift them into it.",
+      "The head lifts for another strike and a third blank starts up in the throat with PIKE already wet on it, while the tallow in the print chamber runs fully clear and the tick stumbles, skipping a beat it doesn't get back, with six hours of rail left and Gale's boots going forward instead of stopping."
     ],
     "events": [
-      "Rhea rides the rear gondola of an empty southbound coal rake and hears an unexplained, fast ticking coming through the couplings from the lead boxcar ahead.",
-      "Rhea crawled forward over the frost-slick couplings toward the lead boxcar, recognizing the ticking as a requisition drum's self-heating cell — the same machine that logged her brother as cargo at Vetch Gap — until a hand lamp swung up in the dark and a man's voice ordered her back where she belongs.",
-      "Gale unlocks the lead boxcar to prove it's empty, but the door swings open to reveal a warm requisition drum printing cards with no one at the keys.",
-      "Gale opened the locked lead boxcar and found it empty of the four consigned crates but for an unbolted requisition drum standing in a ring of meltwater, glass cell glowing, no hand at its keys, its lead seal still unbroken, already printing a card.",
-      "Rhea reads her own name freshly printed by the unattended drum while her void card heats and smokes in her pocket as a second card rises, then Gale slides the boxcar door shut, leaving her locked inside with the machine."
+      "Gale leaves Rhea alone in the boxcar with the ticking drum while he checks the brake wheel and switch, and she hears a second person breathing beneath the deck."
     ]
   }
 }

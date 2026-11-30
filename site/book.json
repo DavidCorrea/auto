@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 332485,
-  "passages": 545,
+  "words": 332972,
+  "passages": 546,
   "arcs": [
     {
       "number": 1,
@@ -703,6 +703,13 @@
       "title": "The Brake Wheel",
       "words": 3107,
       "passages": 5
+    },
+    {
+      "number": 88,
+      "numeral": "LXXXVIII",
+      "title": "The Third Name",
+      "words": 487,
+      "passages": 1
     }
   ]
 }
