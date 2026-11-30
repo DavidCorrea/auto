@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 297239,
-  "passages": 491,
+  "words": 298016,
+  "passages": 492,
   "arcs": [
     {
       "number": 1,
@@ -626,8 +626,8 @@
       "number": 78,
       "numeral": "LXXVIII",
       "title": "Throw It by Hand",
-      "words": 3176,
-      "passages": 5
+      "words": 3953,
+      "passages": 6
     }
   ]
 }
