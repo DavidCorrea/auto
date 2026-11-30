@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 342398,
-  "passages": 565,
+  "words": 342946,
+  "passages": 566,
   "arcs": [
     {
       "number": 1,
@@ -729,8 +729,8 @@
       "number": 91,
       "numeral": "XCI",
       "title": "Burn the Copy",
-      "words": 468,
-      "passages": 1
+      "words": 1016,
+      "passages": 2
     }
   ]
 }

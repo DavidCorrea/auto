@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "riding the uncoupled boxcar toward the yard, right hand burned, seed card still in pocket, leg still heavy"
+      "status": "holding void card, stepping toward drum, tallow bed skinning over at rim"
     },
     {
       "name": "Kass",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "palm burned by Rhea's seed card, driven back against the boxcar wall, denied the dead cell."
+      "status": "burned palm, standing by wall, objecting to Rhea's decision"
     }
   ],
   "threads": [
@@ -1081,7 +1081,8 @@
       "Rhea, reading the yard the way she'd read a wallowed screw, calls it out loud: the claw found no card to weigh, so there's no live weight to pull and the car won't stop at the sorting head — a blank car gets waved past and cut to a siding instead, and a siding car gets opened and gone through by hand, which means whatever's still breathing in here has about one stop before somebody throws the door."
     ],
     "events": [
-      "Rhea drives her hot seed card into Rook's palm, shoves the dead requisition drum between them, and reads that the cell is gone but a PIKE card is half-printed in the cooling tallow as the yard sorting claw approaches the car."
+      "Rhea drives her hot seed card into Rook's palm, shoves the dead requisition drum between them, and reads that the cell is gone but a PIKE card is half-printed in the cooling tallow as the yard sorting claw approaches the car.",
+      "Rhea realizes she has one throw to char her seed card in the cooling tallow before it sets, and steps toward the drum just as the sorting claw locks onto their coupling."
     ]
   }
 }
