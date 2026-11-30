@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "walking north as nameless blank stock on Trask's column with blank plate and empty cord"
+      "status": "at cord's end as blank stock, blank plate, empty cord, forty-first mouth on the rope"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "at the ramp of the unknown rig on Spur Seven-Eleven, pine block with Tobin's true name pinned inside coat, slate at hip, unlogged"
+      "status": "on the spur at the rig's ramp, pine block with Tobin's true name pinned inside coat, slate at hip, unlogged, forty-second body present, confronted by Trask"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "coatless at the ramp, hands damaged from burning coat, stubs burned (only Coombs's stub remains unburned), unlogged"
+      "status": "at the ramp, coatless, hands ruined, watching Trask approach Beck"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "hauling forty riders plus blank stock north from Relay Thirteen, holds cutter's disc and claims empty throat"
+      "status": "at the spur's switch stand, column halted, cutter's disc in hand, count complete at forty-one on cord, confronting Beck"
     }
   ],
   "threads": [
@@ -1175,7 +1175,8 @@
       "Beck breaks past Trask and down into the roped ranks of the forty, pine block hammered to his chest and slate slapping his hip, diving through the gap as the cord jerks taut and riders shout; Trask's voice cracks the spur open ordering the column shut, and behind Beck, forgotten at the ramp, Voss drags his dead hands toward the yellow release as the amber light begins, at last, to breathe."
     ],
     "events": [
-      "Beck and Voss confront each other at the ghost rig's ramp on Spur Seven-Eleven, both unlogged and uncounted; Voss explains the rig requires live weight on its scale plate to release the ramp, and reveals he burned his own coat and stubs — erasing every name he ever sold — while the rig waited eleven months for plate 4409's live weight; Beck isn't that plate, and Trask's column of forty roped riders approaches on the cinder line."
+      "Beck and Voss confront each other at the ghost rig's ramp on Spur Seven-Eleven, both unlogged and uncounted; Voss explains the rig requires live weight on its scale plate to release the ramp, and reveals he burned his own coat and stubs — erasing every name he ever sold — while the rig waited eleven months for plate 4409's live weight; Beck isn't that plate, and Trask's column of forty roped riders approaches on the cinder line.",
+      "Trask halts his column at the switch stand, counts his forty riders aloud and comes up thirty-nine twice — one short every time — then adds Amil as the fortieth on the cord, forty-first with the blank, and finds Beck standing unroped on the spur making forty-two mouths present where only forty-one are roped."
     ]
   }
 }
