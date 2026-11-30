@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "named as living crew on drum-printed card INES MARROW while performing surgery on Ivo at Vetch Gap clinic, brother in seat seven of southbound crew box"
+      "status": "card weighed in at Kettering, hold active, stack even via blank card consumption"
     },
     {
       "name": "Starling",
@@ -304,7 +304,7 @@
       "role": "night clerk, Kettering requisition floor",
       "wants": "the drum's stack to stay even and his chair to stay his",
       "flaw": "will weigh any card put in his hand, and the last card he weighed was blank",
-      "status": "Kettering requisition floor, night clerk, HALLA SIM weighed in and hold active, INES MARROW and blank card awaiting weigh-in, oh-eight-hundred deadline in ~4-5 hours"
+      "status": "Kettering requisition floor, night clerk, hold sheet printed with three names awaiting signature before oh-eight-hundred bell"
     },
     {
       "name": "Vell",
@@ -344,7 +344,6 @@
     "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
     "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
-    "Whether Vetch Gap ever gets its written toll, or goes into winter owing the southbound.",
     "The drum's blind feed printed Halla Sim and Ines Marrow as living crew — two names neither asked for — and the cards now run on the line for every reader to Kettering; what happens when those readers act on names the women never chose?"
   ],
   "facts": [
@@ -1017,7 +1016,8 @@
       "Starling weighs in the first live card (HALLA SIM) from the requisition drum, activating a line-wide hold; the second card (INES MARROW) and the blank from behind Ansel Rusk remain unweighed in the tray, leaving the stack odd.",
       "Sabra Dunn and Hob Rill receive the live-crew print for Halla Sim at dead relay Marker 447, recognize the coast-roster rule that pays carriers of delivered names a winter bunk, and turn south toward Vetch Gap to deliver the name before the oh-eight-hundred bell.",
       "Alone on the northbound forty miles out, Rhea drives with a pipe wrench because her hands won't close, thaws waxed fuel at a standpipe while the drum prints a second HALLA SIM card, works out that her barred Paragraph-nine name would void the card rather than vouch it, and sees a headlight coming up behind her with no crew box light and no ramp down.",
-      "At the Vetch Gap barrier Halla pulls her printed card from the frost, Wren tells her the empty vouch box leaves her sellable by any desk on the line despite the plate still wired to her sternum, Calloway wipes the slate back to sixty as Miko's bought hour burns down, and two lamps come up the northbound road at a walk with one carrying paper."
+      "At the Vetch Gap barrier Halla pulls her printed card from the frost, Wren tells her the empty vouch box leaves her sellable by any desk on the line despite the plate still wired to her sternum, Calloway wipes the slate back to sixty as Miko's bought hour burns down, and two lamps come up the northbound road at a walk with one carrying paper.",
+      "Starling weighs Ines Marrow's card, balances the odd stack by consuming the blank card from behind Ansel Rusk, and a line-wide hold sheet prints with three names — Rhea, Halla Sim, Ines Marrow — requiring his signature before the oh-eight-hundred bell as the relief clerk arrives."
     ]
   }
 }
