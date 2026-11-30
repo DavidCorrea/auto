@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "wiped slate to 60 minutes fifth time, chalked northbound column with Rhea/Ines Marrow/Silt"
+      "status": "holds Ines's name on northbound column as INES MARROW — HAND, gate conditional on drum departure"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "on the southbound ramp at Vetch Gap, blocked from the plate by Calloway's line-hands, carrying hot saw and tallow drum"
+      "status": "committed to northbound drum hand on Calloway's sheet, medical kit and dead ring surrendered as toll"
     },
     {
       "name": "Starling",
@@ -1012,7 +1012,8 @@
       "Miko’s bought hour runs out; Calloway wipes his slate to nothing and drops the ramp on Dessa’s rig while Miko and Halla are still standing under it, the deck seventy kilos short, and the oh-eight-hundred bell strikes."
     ],
     "events": [
-      "Calloway straps the post-op Ivo onto the weigh deck as freight to cover Dessa's shortfall, and the rig comes up five kilos light with fifty minutes to the bell as Ines arrives from the clinic with the hot saw and tallow to find her brother on the plate."
+      "Calloway straps the post-op Ivo onto the weigh deck as freight to cover Dessa's shortfall, and the rig comes up five kilos light with fifty minutes to the bell as Ines arrives from the clinic with the hot saw and tallow to find her brother on the plate.",
+      "Ines trades the Kettering medical kit and Ospina's dead seal ring to clear Ivo from the scale, but Calloway accepts only if she rides the requisition drum north as its logged hand."
     ]
   }
 }
