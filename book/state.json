@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "blank stock on Trask's cord at column's tail, nameless, unresponsive"
+      "status": "in the ditch at the tail of the cord, blank and uncounted, as the rig approaches."
     },
     {
       "name": "Halla Sim",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "off the stand, facing forty riders who remain on the cold ties"
+      "status": "at the switch stand, the sealed rig overtaking his column with forty riders in the ditch and Jyn still refusing to throw the points."
     },
     {
       "name": "Jyn",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "palm over the lever, refusing to throw without a verified written order from a logged board"
+      "status": "hand still flat on the throw bar at the switch stand, demanding a written order from a logged board."
     }
   ],
   "threads": [
@@ -1222,7 +1222,8 @@
     "events": [
       "Trask halts his column of forty riders at the dead switch north of Spur Seven-Eleven, chalks the count as 40, tethers the nameless Amil to the cord at the column's tail, and finds Jyn's switch lamp unanswered and unlit on the stand above.",
       "Trask climbs the switch stand and orders Jyn to throw the points, but she refuses without a written order from a logged board, and since every board up the line has been dark for nine days, no such paper can exist, leaving the column trapped.",
-      "A rider speaks up for Beck, but Trask refuses to count him because he is not present, leaving the forty stuck at the dark switch."
+      "A rider speaks up for Beck, but Trask refuses to count him because he is not present, leaving the forty stuck at the dark switch.",
+      "A driverless sealed rig bearing a green ramp light overtakes Trask's column from the south without braking, forcing forty riders into the ditch while Jyn still refuses to throw the unlogged switch without a written order."
     ]
   }
 }
