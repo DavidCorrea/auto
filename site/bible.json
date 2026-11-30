@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "at wreck site, yard's book open to Plate 4409, pen hovering over Voss's blank receiver line"
+      "status": "book open to Plate 4409, pen hovering over Voss's blank receiver line, refusing transfer to Beck"
     },
     {
       "name": "Tobin",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "standing at Dray's book with Tobin's pine block, choosing between claiming Plate 4409 or staying nameless as Trask's chalk is raised"
+      "status": "at wreck site on dead siding, blocked from claiming Plate 4409 by Dray and pressured by Trask to join the column as uncounted forty-one"
     },
     {
       "name": "Calder Voss",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "chalk raised over slate, column stalled at forty, waiting to mark Beck as forty-one or leave him behind"
+      "status": "chalk raised over slate, column of forty stalled between rock wall and rail awaiting Beck's status"
     },
     {
       "name": "Jyn",
@@ -1202,7 +1202,8 @@
       "chapterSummaries": [
         "Riding loose in the sealed boxcar, Beck pried up a deck plate and found the factory cooler's self-heating cell ticking toward a red line stenciled TRIP, while the rig blew straight past Marrow Cut's ninth-day green ramp light and refused to brake. Calder Voss, the only man aboard who knew how the rig thought, sat wired hand-to-port in the locked crew box ahead, unable to move or be heard. The needle kissed TRIP and heat punched up through the deck as Beck pressed the pine block to the viewport slot and screamed Tobin's name and Plate 4409.",
         "Trask halted his column of forty at the dead switch, but Jyn refused to throw the points without a written order off a logged board, and the sealed rig came roaring down the main with no brake. Beck inside jammed the pine block against the receiver and screamed Tobin's name, the points dropped on their own, and the rig swung onto the dead siding just as the self-heating cell hit trigger temperature. The forty are safe in the ditch, but Beck is sealed in a cooking boxcar with the cell at white heat and no way out.",
-        "Beck crawled out of the cooking boxcar, crossed the roof to the crew box, and learned from Voss that the rig is keyed to Plate 4409—sold by Dray eleven months ago and never delivered. He spoke Tobin's true name at the cab's reader, the rig accepted the plate, the crew-box port blew open, and Voss dumped the self-heating cell just before it hit trigger temperature. But Dray cut the brake line before the sale, so the rig is still running brakeless down the dead siding toward a concrete buffer, with Beck on the cab, Voss at the open port, and Trask's column of forty waiting in the ditch."
+        "Beck crawled out of the cooking boxcar, crossed the roof to the crew box, and learned from Voss that the rig is keyed to Plate 4409—sold by Dray eleven months ago and never delivered. He spoke Tobin's true name at the cab's reader, the rig accepted the plate, the crew-box port blew open, and Voss dumped the self-heating cell just before it hit trigger temperature. But Dray cut the brake line before the sale, so the rig is still running brakeless down the dead siding toward a concrete buffer, with Beck on the cab, Voss at the open port, and Trask's column of forty waiting in the ditch.",
+        "Beck and Calder Voss jumped from the brakeless rig onto the cinder shoulder seconds before it slammed into the concrete buffer at the end of the dead siding, destroying the boxcar and crew box. Dray arrives from Marrow Cut with his book and rules that Plate 4409 was sold to Voss but never delivered, so only Voss can claim it, while Trask demands Beck be counted as forty-one or his column of forty riders stays in the ditch."
       ],
       "summary": "",
       "isClosed": false,
@@ -1211,23 +1212,18 @@
   ],
   "chapter": {
     "arc": 18,
-    "number": 105,
-    "title": "The Trip and the Port",
+    "number": 106,
+    "title": "The Letter",
     "beats": [
-      "The port stands open and the wire has gone slack, but the crew box is still an oven; Voss claws his clumsy hands free of the sprung latches and drags himself out onto the roof to lie beside Beck, both of them flat on hot steel with the concrete buffer swelling ahead and no brake left in the world to pull.",
-      "Voss, who has read every rig that ever ran the line, tells Beck the only stops remaining are the wall or the ditch; Beck takes one look at the rock-strewn ditch where Trask's forty are packed and picks the soft cinder shoulder on the left instead, and Voss barks the rules of a moving jump—tuck, roll, don't fight it—while the buffer eats the last of the distance.",
-      "On Voss's count they shove off the nose together and drop into the cinders, tucking and rolling as the unmanned rig thunders past them down the throat, the pine block still whole and jammed against Beck's ribs the entire way down.",
-      "The rig slams the concrete buffer and the boxcar telescopes into the crew box in a gout of dust, sparks, and folding steel; Beck and Voss lie flattened and deaf in the cinders a safe span back, alive, watching the wreck settle and go quiet where the oven used to be.",
-      "Trask's forty come up out of the ditch, slate still reading forty, the nameless blank-stock cutter among them; Trask counts the wreck, finds the uncounted boy and a grown stranger at his side, and starts to raise the question of a forty-first over Beck's head while Beck's fist stays shut around the pine block and Voss says nothing.",
-      "A hand lamp swings out of the dark of Marrow Cut and comes down the ruined siding—Dray, ribs strapped in steel, the yard's book shut under his arm—and he stops at the tail of the smashed rig, looks at Beck, at the block, at the plate his bargain sold, and opens his mouth to rule."
+      "Beck steps out of the cinders toward Dray's open book to sign for Plate 4409, but Dray blocks him with the letter of the bargain—sold to Calder Voss and undelivered, so only Voss can receive it—while Trask raises his chalk over the slate and calls Beck an uncounted forty-one.",
+      "Beck argues that Tobin carried the plate wired to his sternum before Dray ever sold it and that he speaks Tobin's true name, but Dray replies that the reader is buried under wreckage and his shut book is the only law that stands.",
+      "Voss cuts in from the ash, dry and sharp: he bought a ghost plate and ghosts don't sign, so Beck cannot claim it through him, and Beck realizes accepting the plate means having his own name wired to a sternum like Tobin's and Halla's, logged and sellable.",
+      "Beck looks at Trask's forty riders frozen in the ditch between rock and rail, waiting to be counted, and at Voss, who burned his coat to erase every name he ever sold, and decides being blank is better than being owned.",
+      "Beck opens his fist, drops the pine block with Tobin's true name cut into it onto the rail between the steel lines, and turns his back on Dray's book.",
+      "Beck steps into Trask's column as the uncounted forty-first; Trask stares at his slate, then marks forty-one not as a name but as a body because his own rule won't let him leave a count unfinished, and the column begins north with forty names and one nameless boy."
     ],
     "events": [
-      "Voss frees himself from the crew box and joins Beck on the hot steel roof as their brakeless rig speeds toward the concrete buffer at the end of the dead siding.",
-      "Beck chooses the soft cinder shoulder over the rock-strewn ditch and Voss coaches him through the rules for jumping from a moving rig as the concrete buffer closes in.",
-      "Beck and Voss jump from the moving rig into the cinder shoulder, roll to safety, and watch the unmanned rig thunder past them toward the concrete buffer while Trask's forty wait visible in the ditch.",
-      "The brakeless rig slams the concrete buffer and wrecks, leaving Beck and Voss alive but deaf in the cinders as Trask's column begins to stir in the ditch behind them.",
-      "Trask confronts Beck as an uncounted forty-first rider while Voss stays silent and Amil stands among the forty with a blank plate.",
-      "Dray rules that Plate 4409 was sold to Calder Voss and never delivered, so it belongs to Voss or the ledger, not Beck, while Trask raises chalk to mark Beck as forty-one and Beck must decide whether to claim the plate or stay nameless."
+      "Beck steps toward Dray's book to sign for Plate 4409, but Dray blocks him under the letter of the bargain—sold to Voss and undelivered—while Trask demands Beck be marked as an uncounted forty-one or the column of forty riders leaves without him."
     ]
   }
 }
