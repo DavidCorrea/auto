@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 375961,
-  "passages": 620,
+  "words": 376316,
+  "passages": 621,
   "arcs": [
     {
       "number": 1,
@@ -804,8 +804,8 @@
       "number": 100,
       "numeral": "C",
       "title": "Scale",
-      "words": 313,
-      "passages": 1
+      "words": 668,
+      "passages": 2
     }
   ]
 }
