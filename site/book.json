@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 318387,
-  "passages": 522,
+  "words": 318703,
+  "passages": 523,
   "arcs": [
     {
       "number": 1,
@@ -669,6 +669,13 @@
       "title": "Live weight",
       "words": 4536,
       "passages": 6
+    },
+    {
+      "number": 84,
+      "numeral": "LXXXIV",
+      "title": "What the drum weighs",
+      "words": 316,
+      "passages": 1
     }
   ]
 }
