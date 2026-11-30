@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 388483,
-  "passages": 645,
+  "words": 389176,
+  "passages": 646,
   "arcs": [
     {
       "number": 1,
@@ -838,8 +838,8 @@
       "number": 104,
       "numeral": "CIV",
       "title": "The Name on the Block",
-      "words": 409,
-      "passages": 1
+      "words": 1102,
+      "passages": 2
     }
   ]
 }
