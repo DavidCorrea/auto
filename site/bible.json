@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "at the reader, hands off the answer plate; her false closure rejected, node exposed."
+      "status": "at the reader tray, RECEIVER card still blank, node logged responsive, counting the tick aloud"
     },
     {
       "name": "Cira",
@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "at the reader, hauler still unreachable across the hot apron."
+      "status": "shop doorway, slate pocketed, hauler still unreachable across the apron"
     },
     {
       "name": "Marshal Coffey",
@@ -248,7 +248,7 @@
       "role": "Relay Twelve's tender and board-keeper",
       "wants": "keep her node fed and off the printed network the way she always has, by never answering the line",
       "flaw": "treats silence as safety, so her standing order not to answer is the very thing that marks Relay Twelve as an open slot and keeps the rig coming",
-      "status": "off the board at the tray, disclosed that the RECEIVER-name chain took Tavis south three winters back."
+      "status": "Relay Twelve shop, law broken by her own hand's silence, off the board and looking at the door gap"
     },
     {
       "name": "Simona \"Sim\" Ardagh",
@@ -264,7 +264,7 @@
       "role": "Relay Twelve's switchman",
       "wants": "keep the points where he set them and his hands busy",
       "flaw": "would rather fight the automation with a pry bar than talk to anyone, and his stubbornness nearly gets him crushed when he goes to hand-throw a switch the rig is already taking",
-      "status": "Relay Twelve shop doorway, pry bar back in hand, points confirmed locked for the warm grate"
+      "status": "shop doorway, points confirmed locked for the warm grate, iron ruled out while the box has power"
     },
     {
       "name": "Tavis",
@@ -904,7 +904,8 @@
       "Teague and Sim counted the rig's tick against the pit's and pinned down the line's law — fast means early, widening means the end is coming — but found wide spacing can't tell a safe spent bead from a rupture, and then the tick jumped to five seconds and a rivet cracked off the flank.",
       "Bram confirmed the auto has lined and locked the points for the warm grate and re-runs them home on every two-minute poll, so a hand-throw must land in the gap and iron is useless while the box has current, leaving only the junction feed — and the stand's target swung over to point the rig at Twelve's door.",
       "Sim keyed a stock-closed line onto Relay Twelve's answer roll with the receiver's stud left unpressed, breaking Ondine's law and putting the node on the wire for the first time in three winters; the tape cut, the lamp turned amber, and a fresh card reading CONFIRM dropped into the tray.",
-      "Sim's stock-closure fudge is rejected as false paper — the receive roll prints the slot back to OPEN/UNANSWERED and drops a RECEIVER card demanding a name, the exact chain that took Tavis — breaking Twelve's silence, and the roll reclassifies the node as responsive."
+      "Sim's stock-closure fudge is rejected as false paper — the receive roll prints the slot back to OPEN/UNANSWERED and drops a RECEIVER card demanding a name, the exact chain that took Tavis — breaking Twelve's silence, and the roll reclassifies the node as responsive.",
+      "The cell ticked to its widest yet with the grate bowing and the feed's jacket burning through, leaving waiting, iron, and the wire all closed off, until Teague—slate pocketed, watching the heat shimmer with his own eyes—saw a man-shaped figure drag itself up out of the ditch and start toward the switch stand."
     ]
   }
 }
