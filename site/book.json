@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 405789,
-  "passages": 675,
+  "words": 406343,
+  "passages": 676,
   "arcs": [
     {
       "number": 1,
@@ -879,8 +879,8 @@
       "number": 109,
       "numeral": "CIX",
       "title": "A Dead Man's Name",
-      "words": 643,
-      "passages": 1
+      "words": 1197,
+      "passages": 2
     }
   ]
 }
