@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 315377,
-  "passages": 518,
+  "words": 315859,
+  "passages": 519,
   "arcs": [
     {
       "number": 1,
@@ -667,8 +667,8 @@
       "number": 83,
       "numeral": "LXXXIII",
       "title": "Live weight",
-      "words": 1526,
-      "passages": 2
+      "words": 2008,
+      "passages": 3
     }
   ]
 }

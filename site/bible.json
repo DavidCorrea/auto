@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at the requisition drum on Dessa's northbound lowboy, price named, thirty-eight minutes to decide before the scale deck glazes"
+      "status": "on the northbound road running to find Wren Cardoso for the countersign, 34 minutes until sheet shuts"
     },
     {
       "name": "Kass",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "Vetch Gap scale, holding northbound column with three chalked names (Rhea hand, Ivo hand, Silt points), 51 minutes on slate"
+      "status": "holding the northbound ramp at Vetch Gap, awaiting the countersign"
     },
     {
       "name": "Eb Calloway",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "Vetch Gap clinic, committed to cutting Ivo while her brother fades in seat seven of southbound crew box (51 minutes until sheet shuts)"
+      "status": "at clinic door, bone saw ready, Ivo on bench, 34 minutes to southbound sheet shut"
     },
     {
       "name": "Starling",
@@ -997,7 +997,8 @@
     ],
     "events": [
       "Rhea brings Ivo to Ines's clinic at Vetch Gap with the ANZ R-11 cell ticking in his respirator (four hours to critical), and Ines agrees to cut the live cell out only if Rhea works the requisition drum's crank to generate true paper that will force Calloway to weigh them both onto the northbound, while Ines's own brother fades in seat seven of the stuck southbound with fifty-one minutes left on the crew sheet.",
-      "Rhea went out to the requisition drum on Dessa's empty northbound lowboy, read the rule off its own maker's plate, and Dessa named her price — Rhea hauls the drum north before the deck glazes, but cranking it prints the whole blind-feed queue true, names she doesn't get to choose."
+      "Rhea went out to the requisition drum on Dessa's empty northbound lowboy, read the rule off its own maker's plate, and Dessa named her price — Rhea hauls the drum north before the deck glazes, but cranking it prints the whole blind-feed queue true, names she doesn't get to choose.",
+      "Dessa writes RHEA — DRUM HAND in the drum's crew column, making Rhea both cargo and crew on the northbound manifest, and Rhea runs to find Wren for the countersign while Ines warns the southbound sheet shuts in thirty-four minutes."
     ]
   }
 }
