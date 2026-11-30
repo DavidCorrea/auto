@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "at cord's end as blank stock, blank plate at sternum, turned toward shape of own cutting"
+      "status": "blank cutter, blank plate, disc at wrist, standing as witness one"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the weigh plate at Spur Seven-Eleven, pine block with Tobin's true name still in coat, amber at pulse 10 of 40"
+      "status": "on weigh plate at Spur Seven-Eleven, silent, pine block with Tobin's true name against chest, cycle at pulse 24 of 40"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "on the weigh plate beside Beck, hands ruined, counting pulses, ramp dropping"
+      "status": "on weigh plate beside Beck, hands ruined and useless, unable to work lever"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "column of forty riders and the blank cutter arrived on the spur's last flat, counting from one"
+      "status": "at plate's edge with Amil (witness one) and Mara Venn (witness two), demanding the name be spoken"
     }
   ],
   "threads": [
@@ -1181,7 +1181,8 @@
       "Beck mounts the weigh plate and loads it with rail and his proved slate, but the amber light holds steady while Trask’s column closes up behind them.",
       "Voss steps onto the weigh plate, triggering the live-weight sensor; he explains the plate reads heat and pulse like the Vetch Gap scale, requiring forty pulses (about two minutes) of sustained live weight to drop and seal the ramp.",
       "Voss works the rig's cruel arithmetic out loud — the plate needs forty stone of live weight held through forty fresh pulses, more than he and Beck can supply, and because it sits on the ramp's hinge line whoever holds it down can't board — while Trask's column reaches the last flat and he quietly restarts his count at one.",
-      "Two riders break from Trask's column to seize the pine block, but Beck stands his ground on the weigh plate and declares that anyone stepping on it becomes live weight logged to the rig — off Trask's board and count. The riders recognize the rule, abort, and rejoin the column; the amber light quickens and the ramp drops further as the cycle advances to pulse ten."
+      "Two riders break from Trask's column to seize the pine block, but Beck stands his ground on the weigh plate and declares that anyone stepping on it becomes live weight logged to the rig — off Trask's board and count. The riders recognize the rule, abort, and rejoin the column; the amber light quickens and the ramp drops further as the cycle advances to pulse ten.",
+      "Trask brings Amil and Mara Venn as witnesses and demands Beck speak Tobin's true name aloud, which would force Amil to cut it despite having no letters left; Beck refuses, losing precious seconds as the cycle continues toward the twentieth pulse with the plate still six stone short."
     ]
   }
 }
