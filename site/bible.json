@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Thirteen yard low door, bunk ticket reads \"Tobin\" (inked by Gant), true name Amil spoken but uncut, warm till bell"
+      "status": "Relay Thirteen yard low door, slid down into the frost, bunk ticket crushed, undone after hearing himself priced as fill for the bunk; true name Amil still uncut."
     },
     {
       "name": "Calder Voss",
@@ -368,7 +368,7 @@
       "role": "yard board-keeper at Relay Thirteen",
       "wants": "every bunk counted to a spoken, inked name he can hold or sell",
       "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
-      "status": "Relay Thirteen yard board, ink capped, board closed, \"inked washes at bell\""
+      "status": "Relay Thirteen yard board, inkwell reopened, moving to sell the Tobin bunk and the boy together to a runner off Trask's incoming column before the bell."
     },
     {
       "name": "Mott",
@@ -1139,7 +1139,8 @@
       "The bell rings and the bunk is proved: Beck stays warm behind the wood under his own name, off any dead man's plate and out of Dray's book—while Trask, his blank-stock prize turned unsellable, takes the true blank instead, and Amil walks north in the middle of the column with a bare neck and no name, the boy's name riding north cut into steel in a stranger's keeping."
     ],
     "events": [
-      "Amil asks Beck for his true name at the low door; Beck whispers \"Amil\" with only them as witness, so the cutting rule doesn't trigger, leaving Amil blank-plated and holding the boy's true name while Trask claims them as blank stock and the column counts in for the bell."
+      "Amil asks Beck for his true name at the low door; Beck whispers \"Amil\" with only them as witness, so the cutting rule doesn't trigger, leaving Amil blank-plated and holding the boy's true name while Trask claims them as blank stock and the column counts in for the bell.",
+      "Gant moved to sell the inked Tobin bunk together with Beck to a coast-tagged runner off Trask's column before the bell washes the name, and Beck, hearing himself priced as cargo, came apart in the frost."
     ]
   }
 }
