@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "driving northbound lowboy with drum, brake line failing, barred from signing, thirty miles to Relay Eleven"
+      "status": "southbound on the empty coal rake below Vetch Gap, one void drum-printed card, no badge, barred on every board"
     },
     {
       "name": "Kass",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "holding barrier up on scale plate at Vetch Gap, trading her chalked slot for northbound clearance"
+      "status": "Vetch Gap clinic, struck off Calloway's column, door shut on her brother"
     },
     {
       "name": "Starling",
@@ -312,7 +312,7 @@
       "role": "Vetch Gap line-hand running the warn-down north",
       "wants": "the warn delivered to the junction before the bell so no node sends a rig into a shut gate",
       "flaw": "trusts a chalked slate over anything a person says.",
-      "status": ""
+      "status": "driving the lowboy and the drum north to Relay Eleven, not on any column, to turn the stack by hand"
     },
     {
       "name": "Piet",
@@ -1021,7 +1021,8 @@
       "Ines refused Calloway's chalked hand slot and bought it struck by standing as live weight on the scale plate, holding the barrier up while the northbound cleared — and the drum had already filled the column with her brother's name.",
       "Rhea arrives at Vetch Gap with the failing-brake lowboy and watches line-hands strap her brother Ivo into the drum's resonator housing as the live drum hand, the receipt having named him; she cannot sign the drum herself due to her barred status.",
       "Sabra closed her coast-roster draw by chalking Miko's bare palm as Halla Sim, Miko went in under the southbound's falling ramp with no name of her own, Halla stayed on the ice with her empty vouch box, and the unweighed body lashed aft of the cans coughed and spoke.",
-      "Rhea clears the grade marker with a failing brake line; the drum accepts Ivo as live hand; Vell, a Vetch Gap line-hand, rides the lowboy north to monitor the drum and the ticking cell, warning that Relay Eleven is dark."
+      "Rhea clears the grade marker with a failing brake line; the drum accepts Ivo as live hand; Vell, a Vetch Gap line-hand, rides the lowboy north to monitor the drum and the ticking cell, warning that Relay Eleven is dark.",
+      "Rhea took Ivo off the northbound drum and left Vell driving it to dark Relay Eleven, carried him back down on an empty coal rake to Ines's clinic, and rode south herself with the drum's void card in her coat and no badge while a hand lamp winked on the ore spur."
     ]
   }
 }

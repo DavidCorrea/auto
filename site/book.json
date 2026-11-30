@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 328496,
-  "passages": 539,
+  "words": 329378,
+  "passages": 540,
   "arcs": [
     {
       "number": 1,
@@ -688,8 +688,8 @@
       "number": 86,
       "numeral": "LXXXVI",
       "title": "Miko of Anza",
-      "words": 3567,
-      "passages": 6
+      "words": 4449,
+      "passages": 7
     }
   ]
 }
