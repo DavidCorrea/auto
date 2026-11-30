@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "plate reads only A after cutting L; Relay Thirteen yard apron, lamp oil low"
+      "status": "Relay Thirteen yard, hand flat on Mott's slate, one letter (A) left on the disc, refused to speak or sell Beck's name"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Thirteen warm end, inked as Tobin but now chalked to two on the roll (Stroud, open since spring), bunk second from the pipe contested."
+      "status": "Relay Thirteen warm end, asleep sitting up against the heat pipe with the pine block across his knees, name unspoken but priced"
     },
     {
       "name": "Calder Voss",
@@ -1132,7 +1132,8 @@
     "events": [
       "Amil cuts the L from their plate to satisfy the cutter's rule after Beck speaks Tobin's name before two witnesses, leaving Amil's plate reading only A; Gant rules the plate isn't a valid witness across the yard, devaluing Amil's future cuts by half, and caps the board until the morning bell when Relay Nine's wire will determine if Beck's bunk holds.",
       "The yard lamp's oil died; Gant rang the closing bell, capped the board, read the inked lines back by hand lamp, and laid down the first-ink rule that will wash Beck's Tobin bunk when Relay Nine reads out at the oh-eight-hundred wire.",
-      "In Relay Thirteen's warm end Beck folds and gives the near-wall crew the false name Stroud, already chalked open on the yard roll from a spring walkout, so the second-from-pipe bunk is now counted to two and Gant owns the slack to sell or hold before the morning wire."
+      "In Relay Thirteen's warm end Beck folds and gives the near-wall crew the false name Stroud, already chalked open on the yard roll from a spring walkout, so the second-from-pipe bunk is now counted to two and Gant owns the slack to sell or hold before the morning wire.",
+      "Mott silently lays his coast-roster slate under the lamp so Amil can read Beck's real name, the buyout price beside it, and a saucer-sized ring in the margin marking the line already sold to a buyer who settles at the bell — and Amil covers the slate and refuses the trade."
     ]
   }
 }
