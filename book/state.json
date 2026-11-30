@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "sealed in the lead boxcar as yard stores with Pike and the drum, heading to the yard with no scheduled stop"
+      "status": "sealed in the lead boxcar, both exits tried and failed, carrying a wet PIKE card and her smoking void card"
     },
     {
       "name": "Kass",
@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "pinned under print weight inside the sealed boxcar"
+      "status": "pinned to the boxcar deck under locked print weight, gray and breathing shallow, sunk a notch lower"
     },
     {
       "name": "Gale",
@@ -1071,7 +1071,8 @@
       "Rhea matches the new card against her void card — identical blistered ink, same destination — and understands the drum has been stacking her own live weight since it first printed her at the coupling, so the yard claw will read her as the heaviest thing on the deck; her knees buckle as the weight finally lands in her body and the gantry light floods the doorway."
     ],
     "events": [
-      "Gale seals Rhea, Pike, and the printing drum inside the boxcar as one lot of yard stores and refuses to stop before the yard."
+      "Gale seals Rhea, Pike, and the printing drum inside the boxcar as one lot of yard stores and refuses to stop before the yard.",
+      "Both exits fail — the sealed door won't shift and the brake-line hatch is pinned under Pike's deadweight legs — and Pike tells Rhea the drum is the only thing on this rake that makes doors, but it prints names, not destinations, as it spits another PIKE card and lifts a clean blank."
     ]
   }
 }
