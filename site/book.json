@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 312366,
-  "passages": 514,
+  "words": 313036,
+  "passages": 515,
   "arcs": [
     {
       "number": 1,
@@ -660,8 +660,8 @@
       "number": 82,
       "numeral": "LXXXII",
       "title": "The Gap rule",
-      "words": 2277,
-      "passages": 4
+      "words": 2947,
+      "passages": 5
     }
   ]
 }
