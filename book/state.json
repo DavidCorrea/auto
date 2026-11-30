@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "at the reader tray, RECEIVER card still blank, node logged responsive, counting the tick aloud"
+      "status": "Relay Twelve shop, hand on the receiver tray, offering her name for the RECEIVER rule"
     },
     {
       "name": "Cira",
@@ -248,7 +248,7 @@
       "role": "Relay Twelve's tender and board-keeper",
       "wants": "keep her node fed and off the printed network the way she always has, by never answering the line",
       "flaw": "treats silence as safety, so her standing order not to answer is the very thing that marks Relay Twelve as an open slot and keeps the rig coming",
-      "status": "Relay Twelve shop, law broken by her own hand's silence, off the board and looking at the door gap"
+      "status": "Relay Twelve shop at the answer plate, rag back over it, refusing any claim"
     },
     {
       "name": "Simona \"Sim\" Ardagh",
@@ -904,7 +904,8 @@
       "A coatless, nameless man walked up Relay Twelve's apron inside the waste-heat shadow of the ticking rig, dropped at the switch stand, and would give neither Bram nor Teague a name — then asked whether the reader is taking names.",
       "Teague and Bram found the deck too hot to cross, hauled the nameless man two hundred feet round by the ditch into Relay Twelve's shop, where he sat unable to stand with frostbitten fingers and still gave no card, plate, node, or name while the tick held at seven and the receive roll began to index.",
       "The receive roll printed the nameless man's standing as LIVE CREW, UNLOGGED, IN TRANSIT and dropped a blank gray line-stock card ruled for NAME and RECEIVER into the tray, the pilot lamp went amber and ready to take letters, and the roll began re-arming for the next poll in about forty seconds.",
-      "Ondine lays out the trap — an unclaimed rig carrying live crew won't cook out, so the nameless man rides wherever the rig is sent (reclaimed north to be broken, or sealed south in a pod the way Tavis went under Ondine's own signature), and the only way to keep him is to claim the delivery through the reader with a receiver's name on the card and a hand standing behind it."
+      "Ondine lays out the trap — an unclaimed rig carrying live crew won't cook out, so the nameless man rides wherever the rig is sent (reclaimed north to be broken, or sealed south in a pod the way Tavis went under Ondine's own signature), and the only way to keep him is to claim the delivery through the reader with a receiver's name on the card and a hand standing behind it.",
+      "Ondine re-covers the answer plate and holds to silence, Sim insists the man will die off the heat and puts her own name forward as receiver, and Teague's slate finds no line that saves a nameless man."
     ]
   }
 }
