@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "leading forty-one bodies north toward an unlogged lamp, having chalked Beck as body forty-one with no name beside it."
+      "status": "rear of the column, hand flat on his slate, over Harl's body"
     },
     {
       "name": "Jyn",
@@ -400,7 +400,7 @@
       "role": "old Marrow Cut yard rider, one of Trask's forty",
       "wants": "a bunk and to outlast his cough to the thaw",
       "flaw": "hides how far gone his chest is so no one leaves him behind, so no one knows he's dying until he already has",
-      "status": "dead in the lee of Sorrel Tank, plate air-cold on his chest, glove in Kellow's coat, still on Merrit's slate as unwritten"
+      "status": "dead in the lee of Sorrel Tank, plate air-cold, name still unwritten on Merrit's slate"
     },
     {
       "name": "Merrit",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "stopped at the housing door, hand on it, not yet running the cycle"
+      "status": "Sorrel Tank housing, reader awake and green, one blank line left in the cycle, two cycles of current in the cell"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "kneeling at the rear of the column with the dead man, having spoken the copper rule aloud to Merrit"
+      "status": "rear of the column, holding Harl's folded glove"
     }
   ],
   "threads": [
@@ -1288,7 +1288,8 @@
     "events": [
       "With Merrit's back turned at the reader housing, Harl walked himself into the lee of the tank, told Kellow the rear of a column is the warmest place to freeze, folded his bloody glove onto his knee and sat down on purpose, and by the lamp's next two swings the rear of the file was empty.",
       "Merrit came down the file, held her palm over Harl's copper and got no heat, said \"Forty\" into her slate, and Kellow told her she was a gate that writes down what its own hand got; Merrit ordered them out of her lee and revealed the sweep's crew had taken her lamp heads and will return with a reader that needs no human hand.",
-      "Kellow felt Harl's plate go from blood-warm to air-cold under her palm as Harl said the hard number to the column, thanked Merrit for counting him honestly, and died, leaving her to say aloud that copper takes whatever is put against it while Merrit stops at the housing door."
+      "Kellow felt Harl's plate go from blood-warm to air-cold under her palm as Harl said the hard number to the column, thanked Merrit for counting him honestly, and died, leaving her to say aloud that copper takes whatever is put against it while Merrit stops at the housing door.",
+      "Merrit woke the reading gate and worked the arithmetic out loud — thirty-nine lines entered, Harl's line still blank, one slot the cycle will fill with the first warm plate while she speaks whatever name is on her slate — leaving a dead man's name spendable and one unplated chest as the only unclaimed heat on the grade."
     ]
   }
 }
