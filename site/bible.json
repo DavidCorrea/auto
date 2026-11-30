@@ -400,7 +400,7 @@
       "role": "old Marrow Cut yard rider, one of Trask's forty",
       "wants": "a bunk and to outlast his cough to the thaw",
       "flaw": "hides how far gone his chest is so no one leaves him behind, so no one knows he's dying until he already has",
-      "status": "dead body stowed in the pump shed off Sorrel Tank's shoulder, out of the reader's reach, plate still wired to his chest; copper not yet transferred"
+      "status": "buried nameless in the ash hollow inside Sorrel Tank, no plate, mark, or spoken name"
     },
     {
       "name": "Merrit",
@@ -424,7 +424,7 @@
       "role": "Marrow Cut yard rider among Trask's forty-one bodies, slept under Harl's bunk three winters",
       "wants": "a counted bunk before the cold",
       "flaw": "warmed himself at Harl's fire for three winters and now can't look at or speak about what's being done with the man",
-      "status": "through the slot, collar surrendered, still silent"
+      "status": "inside Sorrel Tank, first words since the crossing, refusing to leave the cairn"
     },
     {
       "name": "Rudd",
@@ -1285,7 +1285,8 @@
         "Trask's column climbed the last dark grade to Sorrel Tank and found its nine fixed lamp heads cut off and carried away. Merrit came down the shoulder swinging a hand lamp, counted forty-one bodies, and offered forty through her reading gate — a thermopile that reads only heat off copper yard plates — with the unplated boy left in the pump shed. Then her lamp went back to the rear and found old Harl's plate gone gray as the slag, its heat lying flat and going out.",
         "Old Harl sat down in the lee of Sorrel Tank and died, and Merrit read his copper at a hand's width, got nothing, and spoke the flat number forty over the one blank line on her slate. She showed how the reader keeps the coldest ten seconds and how her own mouth supplies the name, then named three prices for it. Beck pried the dead man's plate loose and pressed it to his bare chest and said read me — and Trask, hand flat on his slate, said no.",
         "Trask's forty-one reached Sorrel Tank, where Merrit's plate-heat reader passes only living chests, and old Harl died on the final grade. Beck now wears Harl's dead copper wired warm on his sternum with Kellow clamped to his side as a second stove, the plan being to walk the boy through under Harl's name. But Trask refused to spend Harl's true name into the cutter's knife, Merrit's reader is down to its last cycle, and the sweep's handless reader is climbing the line behind with no time left.",
-        "Trask spent Harl's name as a chalk dash on the dead man's collar, the cutter cut HARL into their blank plate, and Rudd read Beck's plate warm and lifted the bar so the forty passed green. Then an unmanned trolley with a copper-jawed paddle stopped over the second file and began counting Beck without a name, while the dead log strip started printing a second line on its own."
+        "Trask spent Harl's name as a chalk dash on the dead man's collar, the cutter cut HARL into their blank plate, and Rudd read Beck's plate warm and lifted the bar so the forty passed green. Then an unmanned trolley with a copper-jawed paddle stopped over the second file and began counting Beck without a name, while the dead log strip started printing a second line on its own.",
+        "Merrit and Rudd forced the gate green by reading Trask's chalked collar-dash in the bank window as a notch, entering Beck onto the slate as Harl — warm, living, this hand — and the forty passed through the slot as the lockout pin dropped behind them, so nobody comes back out. But the handless trolley then read the nameless cutter's blank steel and printed a forty-first line — a dash, a count, NOT, no name — and the take-up spool wound the whole night up with that unmatched line on top. A card rose in the tray: sweep read due on the next frame down, direction not given."
       ],
       "summary": "",
       "isClosed": false,
@@ -1294,21 +1295,18 @@
   ],
   "chapter": {
     "arc": 19,
-    "number": 111,
-    "title": "The Clean Count",
+    "number": 112,
+    "title": "The Line Reopens",
     "beats": [
-      "Merrit throws the gate lever down and seizes the spooling log strip, ripping the half-printed name out of the housing before the unattended jaw can finish its count and drop the bar a second time.",
-      "Rudd plants the paddle across the housing and refuses to validate a hand-written entry: the bank reads zero notches, the wire seal is intact, and breaking it to write by hand is exactly the fraud Coffey's sweep is hunting.",
-      "Trask presses Harl's cut collar against the bank window, using the chalk dash in the fur as a manual notch, and Merrit strikes Harl's death-line from the slate and writes Beck as Harl, warm, living, in her own hand.",
-      "Rudd runs the paddle over the collar-notch, the window holds green, the bar lifts, and the remaining thirty-nine warm bodies surge through the slot while the trolley's jaw chatters over an unmatched plate it cannot assign.",
-      "The last chest clears the gate; Merrit drops the bar, the trolley locks it down, and the spool retains the unattended second line—a discrepancy with no name attached, waiting for Coffey's auditor."
+      "Inside Sorrel Tank, out of the wind off the slag and out of any reader's reach, Trask's riders lay old Harl in a hollow and stack coal-slag over him into a nameless cairn, Deller hauling the heaviest blocks in silence — and when the last stone is set there is no plate, no mark, no name on the man at all, only the dead man's name wired warm to Beck's chest, and Trask says flat that a mark is the one thing that gets a fed stop dissolved.",
+      "A rider from the forty who never knew about the switch comes up to \"Harl\" and thanks him for an old kindness — the fire Harl let him warm at, a shift Harl covered — and Beck, who never met the man under the slag, has to stand and take it, covering the crack in his voice with sass, until the rider pledges to vouch for \"Harl\" to the auditor himself and Beck understands he's inherited a dead man's friends along with his name.",
+      "Merrit counts the stop's stores and lays down the law for the audit — only she and Rudd speak, the slate stays in her coat, the boy keeps his coat open at the throat so the copper reads — then turns her hand lamp north up the reopened line to watch for the frame, while Rudd says the sweep-read rule out loud and the torn tape sits warm in her pocket over the forty-first line that has no name in front of it.",
+      "Coffey's auditor comes down on the frame with a hand lamp and reads the take-up spool aloud in the yard, line by line, Rudd answering forty warm names in his own hand until the reader hits the forty-first — a dash, a count, NOT, nothing to say — and Merrit puts up the slate marked warm, living, this hand while Rudd calls it the desk's own jaw and its own error; the auditor lets it stand but writes the stop number down, and the lie is now on a record Coffey's people can hold to a lamp.",
+      "Having counted Sorrel Tank kept and fed through winter, the auditor does the thing that damns it — marks the stop provable on the consolidation route and tells Merrit the sweep will now run its consolidated cargo through her plate-heat gate, every sealed rig that comes needing a living chest to count it warm — then says the first shipment is already inbound on the line, due now.",
+      "The first thing the sweep sends is a sealed factory rig no reader can call warm or cold: driverless, crew box shut, a self-heating cell ticking under the deck so it throws heat with no chest behind it and no copper plate wired to any sternum — and at the gate the jaw finds a warmth it can't hang a name on, chatters over nothing, and the bar will not move, leaving Beck with a dead man's copper on his chest standing face to face with the one thing the whole system has no word for."
     ],
     "events": [
-      "Merrit threw the gate lever, tore the spooling log strip from the housing to stop the unattended jaw from finishing its unmatched count, and Rudd warned that tearing the paper doesn't tear the wire — a nameless discrepancy is already on Kettering's desk — as the trolley reset and began printing again.",
-      "Rudd laid Merrit's cold paddle in the reading jaw to stall the count and refused to cut the numbered wire seal or write Beck in by hand — calling it precisely the fraud Coffey's sweep hunts — until the wheel-song of the desk's handless reader came up the grade from the south.",
-      "Trask laid Harl's cut collar against the bank window so the chalk dash read as a manual notch with no seal broken and no ink used, and Merrit struck Harl's death-line from her slate and wrote Beck in as \"Harl, warm, living, this hand,\" saying the dead man's name over the living boy as the handless reader's headlight came over the crest.",
-      "Rudd read the chalk dash in Harl's collar as a manual notch, raised the bank to an even forty so the window held green and the bar lifted, and the thirty-nine surged through while the handless trolley's jaw chattered over the cutter's blank plate and printed an unmatched line reading forty-one.",
-      "Beck crossed last under Harl's name, Merrit dropped and locked the gate for the winter, and the trolley's spool retained the unattended second line as a nameless discrepancy with a sweep read due on the next frame down."
+      "Inside Sorrel Tank the riders bury Harl nameless under a cairn of warm coal-slag, forbidden by Trask to speak or mark any name, while his copper cools on Beck's chest and the trolley keeps chattering on the far side of the dropped pin."
     ]
   }
 }

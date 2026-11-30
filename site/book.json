@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 416605,
-  "passages": 691,
+  "words": 417298,
+  "passages": 692,
   "arcs": [
     {
       "number": 1,
@@ -895,6 +895,13 @@
       "title": "The Clean Count",
       "words": 3747,
       "passages": 5
+    },
+    {
+      "number": 112,
+      "numeral": "CXII",
+      "title": "The Line Reopens",
+      "words": 693,
+      "passages": 1
     }
   ]
 }
