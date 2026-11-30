@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen yard lamplight, nameless, cut the last of themself into their blank disc, now claimed by Trask as the true blank stock"
+      "status": "nameless, blank plate, walking north in Trask's column as claimed blank stock; no letters, no name, carbide point cooling in hand"
     },
     {
       "name": "Halla Sim",
@@ -368,7 +368,7 @@
       "role": "yard board-keeper at Relay Thirteen",
       "wants": "every bunk counted to a spoken, inked name he can hold or sell",
       "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
-      "status": "Relay Thirteen yard board, inkwell reopened, moving to sell the Tobin bunk and the boy together to a runner off Trask's incoming column before the bell."
+      "status": "board closed, inkwell capped; roster set for winter"
     },
     {
       "name": "Mott",
@@ -384,15 +384,14 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "Relay Thirteen yard, tie-counter, forty riders counting in, steel ring claimed Amil's blank disc, bell at oh-eight-hundred"
+      "status": "hauling forty riders plus blank stock (the cutter) north; holds the disc cut with the boy's name"
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
-    "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
-    "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
-    "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat."
+    "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat.",
+    "The cutter walks north as blank stock — what happens when a nameless cutter reaches a node that demands a name?"
   ],
   "facts": [
     "The requisition drum printed a card bearing Ansel Rusk in machine ink with no hand at the keys; Tobin claimed it as his own name.",
@@ -1142,7 +1141,8 @@
       "Gant moved to sell the inked Tobin bunk together with Beck to a coast-tagged runner off Trask's column before the bell washes the name, and Beck, hearing himself priced as cargo, came apart in the frost.",
       "Gant reads out the yard's rate — a letterless cutter who cuts a name pays with himself, the blank disc and the nameless cutting hand both becoming the property of the name cut — while the column runner digs out coin to buy the bunk and Gant sets pen to board.",
       "Gant sold Beck's inked bunk and the boy himself to the coast-tagged runner for four steel and a chit, and a yard hand walked the coughing boy toward the coal locker with the bell minutes out.",
-      "Amil speaks Beck's true name — Amil, the cutter's own spent name — before Gant and Trask and cuts it into the blank disc; with no letter left to lose the cut empties the last of them, Gant strikes the false sale and inks the boy proved, and Beck answers to himself and it holds."
+      "Amil speaks Beck's true name — Amil, the cutter's own spent name — before Gant and Trask and cuts it into the blank disc; with no letter left to lose the cut empties the last of them, Gant strikes the false sale and inks the boy proved, and Beck answers to himself and it holds.",
+      "The bell rings, proving the board; Beck's bunk is secured under his true name Amil; Trask claims the cutter (now nameless) as blank stock to haul north; the cutter walks into the column with a bare throat and no name, while the boy's name rides north cut into steel in Trask's keeping."
     ]
   }
 }
