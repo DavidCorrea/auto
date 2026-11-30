@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 366790,
-  "passages": 604,
+  "words": 367458,
+  "passages": 605,
   "arcs": [
     {
       "number": 1,
@@ -783,8 +783,8 @@
       "number": 97,
       "numeral": "XCVII",
       "title": "Off the Slate",
-      "words": 2194,
-      "passages": 4
+      "words": 2862,
+      "passages": 5
     }
   ]
 }
