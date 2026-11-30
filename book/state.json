@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "on the platform at Vetch Gap, offering her southbound seat, C9-047 badge burned"
+      "status": "off the crew sheet and off the scale platform at Vetch Gap, unlined, her ~63 kilos refused by Calloway"
     },
     {
       "name": "the man in the pod",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "eleven cans ready to be inked as freight if swap accepted"
+      "status": "eleven cans loaded and weighed as counted freight on the OH-800 sheet; her rate sheet is 230 kilos light"
     },
     {
       "name": "Eb Calloway",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "chalk hovering, willing to edit sheet before hour closes"
+      "status": "at his plate with sixty chalked minutes and seventy kilos still owed, watching the culvert"
     },
     {
       "name": "Ines Marrow",
@@ -997,7 +997,8 @@
     "events": [
       "Ines Marrow reads the Gap rule aloud on the scale platform — southbound takes only those on the crew sheet when the hour strikes, everything else winters behind the barrier — while the rig sits 3,000 kilos short, her brother holds seat seven with a way-bill, and Ivo's ANZ R-11 cell ticks down on Rhea's stretcher awaiting Ines's clinic bench.",
       "Rhea realizes her Paragraph nine bar leaves only the northbound drum's crew column as an option, but that runs away from Ines's clinic where Ivo needs the cell cut out; Silt warns the scale is a trap door that will open and consume whatever weight hits true, and Calloway prepares to chalk the sheet with his eyes on the culvert's hidden weight.",
-      "Miko offers to trade her southbound bunk for Dessa's eleven unlisted cans to be written as counted freight; Ines considers the offer with her pen hovering over the crew sheet."
+      "Miko offers to trade her southbound bunk for Dessa's eleven unlisted cans to be written as counted freight; Ines considers the offer with her pen hovering over the crew sheet.",
+      "Ines struck Miko from the crew sheet and inked Dessa's eleven cans in as counted freight, Calloway weighed the rig at 41,930 — seventy kilos short of the 42,000 the gate needs — refused to weigh Miko herself, and wiped the hour to chalk sixty fresh minutes, the first time he has ever bent his own clock."
     ]
   }
 }
