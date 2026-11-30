@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the weigh plate at Spur Seven-Eleven, live weight, still unlogged, Tobin's name-block inside his coat"
+      "status": "on the weigh plate at Spur Seven-Eleven, pine block with Tobin's true name still in coat, amber at pulse 10 of 40"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "on the weigh plate beside Beck, coatless, hands ruined and unable to grip or work the lever"
+      "status": "on the weigh plate beside Beck, hands ruined, counting pulses, ramp dropping"
     },
     {
       "name": "Silt",
@@ -1180,7 +1180,8 @@
       "Beck reaches the unknown rig's lowering ramp and learns from Voss that the amber light signals a self-heating cell cycle — a sealed chemical can, trigger thrown, unshuttable from outside — but Voss doesn't explain what the rig is waiting for.",
       "Beck mounts the weigh plate and loads it with rail and his proved slate, but the amber light holds steady while Trask’s column closes up behind them.",
       "Voss steps onto the weigh plate, triggering the live-weight sensor; he explains the plate reads heat and pulse like the Vetch Gap scale, requiring forty pulses (about two minutes) of sustained live weight to drop and seal the ramp.",
-      "Voss works the rig's cruel arithmetic out loud — the plate needs forty stone of live weight held through forty fresh pulses, more than he and Beck can supply, and because it sits on the ramp's hinge line whoever holds it down can't board — while Trask's column reaches the last flat and he quietly restarts his count at one."
+      "Voss works the rig's cruel arithmetic out loud — the plate needs forty stone of live weight held through forty fresh pulses, more than he and Beck can supply, and because it sits on the ramp's hinge line whoever holds it down can't board — while Trask's column reaches the last flat and he quietly restarts his count at one.",
+      "Two riders break from Trask's column to seize the pine block, but Beck stands his ground on the weigh plate and declares that anyone stepping on it becomes live weight logged to the rig — off Trask's board and count. The riders recognize the rule, abort, and rejoin the column; the amber light quickens and the ramp drops further as the cycle advances to pulse ten."
     ]
   }
 }
