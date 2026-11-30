@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "remained Culvert Nine's provisional loader, refused the warm cage, chalk dust on her cuffs."
+      "status": "at Vetch Gap gatehouse, burned badge C9-047 traded to Ines, one seat written on crew sheet, second seat promised to unknown party"
     },
     {
       "name": "the man in the pod",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "in gatehouse, barrier down, holding to rate sheet"
+      "status": "barrier down, OH-800 HELD TO THE HOUR, 40 minutes to sheet-shut, 3,000 kilos short"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "at culvert edge, way-bill in pocket"
+      "status": "took burned badge for way-bill, wrote Miko on crew sheet, capped pen over second line, walked to culvert edge where Dessa crouches"
     },
     {
       "name": "Starling",
@@ -979,7 +979,8 @@
     ],
     "events": [
       "Rhea loads Ivo onto the pedal-rail at Culvert Nine's siding with eleven hours on his respirator cell, needs Silt to hand-throw frozen points for three hundred miles; Silt refuses until Rhea shows the reader's countdown, then takes the point-hook.",
-      "Rhea cranks the pedal-rail up the grade out of Culvert Nine with Ivo slung beneath, Silt hand-throwing points ahead; they make six klicks an hour on frozen rail, but the math shows Ivo's cell has eleven hours and the Gap is three hundred miles away — the rail will never make it, and Rhea has no engine that will take a barred mechanic and a ticking man."
+      "Rhea cranks the pedal-rail up the grade out of Culvert Nine with Ivo slung beneath, Silt hand-throwing points ahead; they make six klicks an hour on frozen rail, but the math shows Ivo's cell has eleven hours and the Gap is three hundred miles away — the rail will never make it, and Rhea has no engine that will take a barred mechanic and a ticking man.",
+      "Miko burns her provisional badge C9-047 at Vetch Gap and trades it to Ines Marrow for two southbound crew seats, but Ines writes only Miko's name and caps the pen over the second line — the last place is already promised to someone else."
     ]
   }
 }
