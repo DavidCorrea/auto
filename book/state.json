@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "at the rig's nose on the crew-box slope, cell dumped, rig brakeless and rolling toward buffer"
+      "status": "on the crew box roof, riding a brakeless rig toward a concrete buffer"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "freed from wired latches inside crew box, rig still moving"
+      "status": "free of the crew box, lying beside Beck on the hot steel roof"
     },
     {
       "name": "Silt",
@@ -1201,7 +1201,8 @@
       ],
       "chapterSummaries": [
         "Riding loose in the sealed boxcar, Beck pried up a deck plate and found the factory cooler's self-heating cell ticking toward a red line stenciled TRIP, while the rig blew straight past Marrow Cut's ninth-day green ramp light and refused to brake. Calder Voss, the only man aboard who knew how the rig thought, sat wired hand-to-port in the locked crew box ahead, unable to move or be heard. The needle kissed TRIP and heat punched up through the deck as Beck pressed the pine block to the viewport slot and screamed Tobin's name and Plate 4409.",
-        "Trask halted his column of forty at the dead switch, but Jyn refused to throw the points without a written order off a logged board, and the sealed rig came roaring down the main with no brake. Beck inside jammed the pine block against the receiver and screamed Tobin's name, the points dropped on their own, and the rig swung onto the dead siding just as the self-heating cell hit trigger temperature. The forty are safe in the ditch, but Beck is sealed in a cooking boxcar with the cell at white heat and no way out."
+        "Trask halted his column of forty at the dead switch, but Jyn refused to throw the points without a written order off a logged board, and the sealed rig came roaring down the main with no brake. Beck inside jammed the pine block against the receiver and screamed Tobin's name, the points dropped on their own, and the rig swung onto the dead siding just as the self-heating cell hit trigger temperature. The forty are safe in the ditch, but Beck is sealed in a cooking boxcar with the cell at white heat and no way out.",
+        "Beck crawled out of the cooking boxcar, crossed the roof to the crew box, and learned from Voss that the rig is keyed to Plate 4409—sold by Dray eleven months ago and never delivered. He spoke Tobin's true name at the cab's reader, the rig accepted the plate, the crew-box port blew open, and Voss dumped the self-heating cell just before it hit trigger temperature. But Dray cut the brake line before the sale, so the rig is still running brakeless down the dead siding toward a concrete buffer, with Beck on the cab, Voss at the open port, and Trask's column of forty waiting in the ditch."
       ],
       "summary": "",
       "isClosed": false,
@@ -1210,23 +1211,18 @@
   ],
   "chapter": {
     "arc": 18,
-    "number": 104,
-    "title": "The Name on the Block",
+    "number": 105,
+    "title": "The Trip and the Port",
     "beats": [
-      "The rig straightens on the dead siding and runs on with no brake, the dark throat of the spur ahead offering no lights and no stop. Beck finds the deck too hot to kneel on and the rear hatch burning to the touch; through the viewport a dead signal's arm hangs frozen as cinders blur past. The cell's tick has quickened to a rattle, the needle riding the red TRIP line—the mark where the self-heating cell lets go all at once and cooks the car—a hair under the pin, and he works out that the siding is not safety, only a longer oven.",
-      "He forces the roof hatch and hauls out into wind that hits like a swung bat, crawling forward on his belly over the hot steel with the pine block jammed in his coat and the cell's heat rising through the roof under his chest. At the coupling gap between boxcar and crew box the car lurches over a throw in the siding and his legs drop toward the rushing wheels; he hangs by his fingers over the dark, drags himself up, and keeps going.",
-      "The crew box is a squat steel locker ahead of the boxcar, its louvered port—the wired vent that is the box's only opening—glowing dull red from the heat behind it. Voss's face is pressed to the grille, his hands wired to the port latches so he can reach them but not work them, and when Beck screams Tobin's true name and Plate 4409 through the louvers the older man only rasps at him to shut up and listen—the first words out of either of them since the drift.",
-      "Voss tells him the rig is keyed to Plate 4409, a plate Dray sold out of his book eleven months back and never handed over, and that Voss himself is the buyer who paid and never took delivery, so the plate has been running the line wired to a name no one is holding. He says the cab takes only a name that matches the plate; the half Beck jammed at the switch made the rig flinch onto the siding, but the cab never accepted it, and the car is running the throat toward a dead buffer with the dark of Marrow Cut past it.",
-      "Voss tells him why the word on the wood is the only one that will land: 4409 was wired to Tobin's chest before the sale, so Tobin's true name is the name the plate carries, and the cab will lock and pop the crew-box port—the latch that dumps the live cell—on that whole name spoken plain at its pickup, the cab's name-reader at the very nose of the rig. When Voss barks at him to pass the block through the grille, Beck's hands actually start to obey—then stop, because the wire holds Voss's fingers to the latches and there is no one else on this rig to carry the word forward.",
-      "The cell crosses the red line and the louvers spit a jet of hot air into Beck's face; the steel under Voss's box begins to smoke and the ticking stops being a tick and becomes one long scream. Voss says the port dumps the instant the cab takes 4409 and not one second before, and the pickup is over the top of his box and down the far side, straight through the worst of the heat. Beck looks at the pine block, at Tobin's name cut clean and deep into the grain, sets his boot on the crew-box roof, and starts forward."
+      "The port stands open and the wire has gone slack, but the crew box is still an oven; Voss claws his clumsy hands free of the sprung latches and drags himself out onto the roof to lie beside Beck, both of them flat on hot steel with the concrete buffer swelling ahead and no brake left in the world to pull.",
+      "Voss, who has read every rig that ever ran the line, tells Beck the only stops remaining are the wall or the ditch; Beck takes one look at the rock-strewn ditch where Trask's forty are packed and picks the soft cinder shoulder on the left instead, and Voss barks the rules of a moving jump—tuck, roll, don't fight it—while the buffer eats the last of the distance.",
+      "On Voss's count they shove off the nose together and drop into the cinders, tucking and rolling as the unmanned rig thunders past them down the throat, the pine block still whole and jammed against Beck's ribs the entire way down.",
+      "The rig slams the concrete buffer and the boxcar telescopes into the crew box in a gout of dust, sparks, and folding steel; Beck and Voss lie flattened and deaf in the cinders a safe span back, alive, watching the wreck settle and go quiet where the oven used to be.",
+      "Trask's forty come up out of the ditch, slate still reading forty, the nameless blank-stock cutter among them; Trask counts the wreck, finds the uncounted boy and a grown stranger at his side, and starts to raise the question of a forty-first over Beck's head while Beck's fist stays shut around the pine block and Voss says nothing.",
+      "A hand lamp swings out of the dark of Marrow Cut and comes down the ruined siding—Dray, ribs strapped in steel, the yard's book shut under his arm—and he stops at the tail of the smashed rig, looks at Beck, at the block, at the plate his bargain sold, and opens his mouth to rule."
     ],
     "events": [
-      "Beck confirms the dead siding is just a longer oven as the cell nears TRIP.",
-      "Beck forced the roof hatch, crawled out into the wind and the cell's heat, nearly went into the coupling gap when the car hit a throw in the siding, dragged himself back up, and crawled on until he could see the crew box's glowing louvered port with something moving behind it.",
-      "Beck reaches the crew-box port and finds Voss wired to the latches inside, then screams Tobin's name and Plate 4409 through the louvers until Voss rasps back the first words they have spoken to each other since the drift.",
-      "Voss reveals he bought Plate 4409 from Dray eleven months ago but never took delivery; the rig is keyed to the plate which still carries Tobin's name wired to his chest, and only Tobin's true name spoken at the cab's nose pickup will trigger the crew-box port to dump the overheating cell — but Voss's hands are wired to the port latches and he cannot reach the pickup himself.",
-      "Beck starts to pass the pine block through the crew-box grille to Voss, then stops when he realizes Voss's hands are wired to the latches and he cannot carry the word forward, leaving Beck as the only one who can take it to the nose.",
-      "Beck speaks Tobin's true name at the cab's name-reader, tripping the crew-box port so Voss can dump the live cell, but the rig has no brakes and is still rolling toward a concrete buffer at the end of the siding."
+      "Voss frees himself from the crew box and joins Beck on the hot steel roof as their brakeless rig speeds toward the concrete buffer at the end of the dead siding."
     ]
   }
 }
