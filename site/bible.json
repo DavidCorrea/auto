@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "inside lead boxcar, void card smoking in hip pocket, answering the cell's cook cycle"
+      "status": "inside the lead boxcar, right hand burned gripping the cell's live terminals, left hand locked on the pry bar, one plan away from grounding the cell into the rail"
     },
     {
       "name": "Kass",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "hasp jammed open with pry bar, cell still cooking inside the drum"
+      "status": "in the boxcar, hauling the far end of the same pry bar, robbed of the cell as it swings to Rhea"
     }
   ],
   "threads": [
@@ -1083,7 +1083,8 @@
       "Rook enters the sealed boxcar and demands the cooking self-heating cell, warning Rhea that a dry cell dumps its charge all at once.",
       "Rhea diagnoses the requisition drum's self-heating cell as unstoppable and realizes her void card in her pocket is answering its cook cycle, becoming a live seed for the coming dump.",
       "Gale locks the brake from the catwalk and threatens to cut Rhea's car loose on the grade, while Rook jams the door hasp open with a pry bar and gantry lights rise down the yard.",
-      "Rook levers the self-heating cell free, and it swings off the drum onto Rhea as the nearest seed, starting the third strike without a print head while her cards harden and her body goes heavy."
+      "Rook levers the self-heating cell free, and it swings off the drum onto Rhea as the nearest seed, starting the third strike without a print head while her cards harden and her body goes heavy.",
+      "Rhea grabs the swinging cell's terminals with one hand and the steel pry bar with the other, stalls Rook, and realizes the freight frame grounds through its trucks to the rail so the whole charge can be dumped into the line instead of her body, just as the cell winds up to dump on its own."
     ]
   }
 }
