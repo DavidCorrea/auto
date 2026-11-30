@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "Relay Twelve shop apron, slate dropped and abandoned lit on the concrete, holding the nameless man clear of the line"
+      "status": "Relay Twelve throat, sleeve cut free, refused to drive the dark stub for a switch spring"
     },
     {
       "name": "Marshal Coffey",
@@ -264,7 +264,7 @@
       "role": "Relay Twelve's switchman",
       "wants": "keep the points where he set them and his hands busy",
       "flaw": "would rather fight the automation with a pry bar than talk to anyone, and his stubbornness nearly gets him crushed when he goes to hand-throw a switch the rig is already taking",
-      "status": "Relay Twelve switch stand, arm free, sleeve left in the point machine, points locked spur-side"
+      "status": "Relay Twelve switch stand, right arm splinted to a bench batten, shredded sleeve kept in his coat pocket, wants the door where he can watch the points"
     },
     {
       "name": "Tavis",
@@ -903,7 +903,8 @@
       "Far off at the Kettering desk the requisition drum, no hand at the keys, prints the next name clean and feeds it out as living crew, and out on the dark Interior an unpiloted rig with a live self-heating cell wakes its ramp-light and turns off the main line toward the next node that has gone quiet and won't answer — Relay Twelve dark and fed behind it, the problem not ended but only moved down the line."
     ],
     "events": [
-      "At first light Ondine counted Relay Twelve's four shelves onto a ten-day ration for five mouths, forbade anyone leaving or walking, ruled the nameless burned man stays and fed him from Tavis's mug without asking his name, then cut a fifth mark in the doorframe with no letter beside it and went running when Teague started calling for her at the switch stand."
+      "At first light Ondine counted Relay Twelve's four shelves onto a ten-day ration for five mouths, forbade anyone leaving or walking, ruled the nameless burned man stays and fed him from Tavis's mug without asking his name, then cut a fifth mark in the doorframe with no letter beside it and went running when Teague started calling for her at the switch stand.",
+      "Teague cut Bram's sleeve out of the point machine's boot and splinted his broken right arm to a bench batten, Bram kept the shredded sleeve instead of burning it, and the freed points crept off their seat to sit between the two lines with a bent rod run nothing on the node can straighten before spring."
     ]
   }
 }
