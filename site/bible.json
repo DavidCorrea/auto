@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "in the shed-light under Kellow's arm, Harl's copper now warming toward readable on his sternum"
+      "status": "second three at Sorrel Tank slot, Harl's copper warm under Kellow's coat, chalk dash on collar"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank reading gate, pencil on her slate's blank bottom line, committed to logging Beck as Harl and leaving no line for the dead man"
+      "status": "Sorrel Tank reading gate, out of cycles, file walking to the slot"
     },
     {
       "name": "Kellow",
@@ -1275,7 +1275,8 @@
       ],
       "chapterSummaries": [
         "Trask's column climbed the last dark grade to Sorrel Tank and found its nine fixed lamp heads cut off and carried away. Merrit came down the shoulder swinging a hand lamp, counted forty-one bodies, and offered forty through her reading gate — a thermopile that reads only heat off copper yard plates — with the unplated boy left in the pump shed. Then her lamp went back to the rear and found old Harl's plate gone gray as the slag, its heat lying flat and going out.",
-        "Old Harl sat down in the lee of Sorrel Tank and died, and Merrit read his copper at a hand's width, got nothing, and spoke the flat number forty over the one blank line on her slate. She showed how the reader keeps the coldest ten seconds and how her own mouth supplies the name, then named three prices for it. Beck pried the dead man's plate loose and pressed it to his bare chest and said read me — and Trask, hand flat on his slate, said no."
+        "Old Harl sat down in the lee of Sorrel Tank and died, and Merrit read his copper at a hand's width, got nothing, and spoke the flat number forty over the one blank line on her slate. She showed how the reader keeps the coldest ten seconds and how her own mouth supplies the name, then named three prices for it. Beck pried the dead man's plate loose and pressed it to his bare chest and said read me — and Trask, hand flat on his slate, said no.",
+        "Trask's forty-one reached Sorrel Tank, where Merrit's plate-heat reader passes only living chests, and old Harl died on the final grade. Beck now wears Harl's dead copper wired warm on his sternum with Kellow clamped to his side as a second stove, the plan being to walk the boy through under Harl's name. But Trask refused to spend Harl's true name into the cutter's knife, Merrit's reader is down to its last cycle, and the sweep's handless reader is climbing the line behind with no time left."
       ],
       "summary": "",
       "isClosed": false,
@@ -1284,23 +1285,18 @@
   ],
   "chapter": {
     "arc": 19,
-    "number": 109,
-    "title": "A Dead Man's Name",
+    "number": 110,
+    "title": "No Breath-Fog",
     "beats": [
-      "With the cell down to its last cycles and the sweep's no-hand reader due up the reopened line, Kellow quits arguing numbers and starts building the lie — she and the man who slept under Harl's bunk carry the body out of the lee and stow it in the pump shed where no reader looks, and Merrit lifts her hand lamp and turns it away, choosing not to watch.",
-      "They strip the four dead twists of wire off Harl's plate and lash it flat and tight to Beck's bare sternum under his coat so his working chest pushes heat up into the copper — copper only takes what's against it and gives the rest to the night — but the warmth climbs in slow, and when Merrit holds her palm a hand's width off it the number already sags toward cold.",
-      "Merrit puts the price plain to the whole file: the boy alone will dip inside the ten seconds and read going out, so a rider has to walk the crossing chest to his shoulder and feed him heat the whole way, and the book pays that rider nothing for the doing of it — and the threes go quiet, because nobody wants to spend themselves on a stranger.",
-      "Kellow takes it — the one who's said the hard thing all night steps up against Beck's side and gives her own crossing over to keeping him warm, no line in the book for it, and the man who slept under Harl can't meet her eye while Beck, for once, has nothing smart to say.",
-      "Merrit chooses her stop over the truth: Harl's name has been on her slate since Thirteen and she only reads what's written, so she'll say \"Harl\" over the copper and enter the fortieth line clean to keep Sorrel Tank fed and off Coffey's dissolve-list — then she looks at the pump shed and says out loud that she doesn't see it.",
-      "Every price is paid but the name, and the name is Trask's chalk, the last true mark left on his board — he stands with his hand flat over the slate while the whole file waits and the cell hums down toward its final cycle, Beck upright in the light with a dead man's copper warming slow and nowhere near enough against his chest, and no name on him to answer to."
+      "Out of cycles and out of road, Merrit stops waiting for a name to be handed her and waves the file to the gate to beat the sweep's reader now rolling up the grade behind them — Kellow walks Beck onto the crossing clamped under her coat, the gray plate warming between their two chests, the threes falling in behind.",
+      "The reader starts taking the column three at a time: Merrit's clerk reads each copper plate warm through its ten seconds while Merrit's mouth feeds the name off her slate, the green ticking plate by plate down the second column until only Beck's pair is left standing at the slot.",
+      "At the gate the gray plate holds its full ten seconds on the two stoves — but the clerk runs the second check every warm plate has to pass, watching the man behind the copper for the fog of breath in this cold, and finds the boy's mouth smothered under the shared coat throwing nothing at all.",
+      "The clerk's pencil comes up: warm copper, no breath-fog, which by the rule reads a live stove clamped over a dead man — he starts to mark \"Harl\" cold, and Merrit sees plain that a cold mark doesn't fail one boy, it logs all forty of them out into the dark with no bunk to any of them.",
+      "Nobody on the file can make a living boy fog on command, and the arithmetic goes round again until Trask looks down at the cut collar in Deller's fist and across at the nameless cutter standing blank in his own ranks — the two costs he swore he'd never pay, the last true name in his column and the knife that takes it, stacked together in one place.",
+      "Trask breaks the rule he has kept his whole life: he takes Harl's collar, chalks a fresh dash on it, presses his hand flat to the copper on Beck's chest and calls the dead man's name aloud over the boy — the cutter's hand moves to take it, Merrit's mouth echoes it onto the empty line, and the green floods back — while north, at the top of the grade, the sweep's cold reader stops square over the same plate with no hand on it, come to read it a second time."
     ],
     "events": [
-      "Kellow quit arguing the count and, with Deller, carried old Harl's body out of the lee to stow it in the pump shed with its plate still wired to him, while Merrit turned her lamp away and said she saw nothing, the reader's cell shedding a cycle toward its last.",
-      "Kellow cut Harl's plate off the dead man and wired it bare to Beck's sternum, but the copper warmed too slowly and Merrit, reading it at a hand's width, found it already sagging toward cold — not enough to pass the gate.",
-      "Merrit names the price to the whole column — a rider must cross the whole way chest-to-shoulder warming Beck for no bunk or count of his own — and the forty riders, standing in their threes, fall silent, each hoping another will pay it.",
-      "Kellow gives up her own unlogged crossing to clamp against Beck's side and become the second stove, warming Harl's dead plate to a readable heat while Deller can't bring himself to face it and Beck, for once, has nothing smart to say — and the sweep's no-hand reader shows its steady light coming up the reopened line.",
-      "Merrit declares she'll read the warm copper as Harl and enter forty clean to keep Sorrel Tank fed and off Coffey's dissolve-list, sets the terms (Harl's marked collar on Beck, the count-holder naming him aloud), and says a second time, on the record and in front of everyone, that she doesn't see the pump shed — then waits on Trask for the name.",
-      "Trask refuses to chalk Harl's name onto Beck or let the boy walk down, Deller silently offers Harl's cut collar, and the reader's cell enters its last cycle as the sweep's unhand reader reaches the top of the grade."
+      "Out of cycles, Merrit stopped waiting for a name, waved Trask's forty-one to the reading slot at a walk, and put Kellow and Beck into the second three with the gray plate warming between their chests — as the sweep's mounted reader came over the grade behind them and stood still."
     ]
   }
 }
