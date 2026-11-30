@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 339135,
-  "passages": 558,
+  "words": 339511,
+  "passages": 559,
   "arcs": [
     {
       "number": 1,
@@ -717,6 +717,13 @@
       "title": "The Stub",
       "words": 2960,
       "passages": 6
+    },
+    {
+      "number": 90,
+      "numeral": "XC",
+      "title": "Cell Chamber",
+      "words": 376,
+      "passages": 1
     }
   ]
 }

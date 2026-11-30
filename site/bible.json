@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "inside sealed boxcar at yard approach, physically weighed by two drum strikes, door crimp turning from outside"
+      "status": "inside sealed boxcar with Rook, leg stiff from prior strike, void card smoking in her pocket"
     },
     {
       "name": "Kass",
@@ -353,6 +353,14 @@
       "wants": "to get the rake to the yard without an unscheduled stop",
       "flaw": "trusts the brake wheel and the lockout over any signal or person",
       "status": "forward on car tops, brake set for downhill run, not returning"
+    },
+    {
+      "name": "Rook",
+      "pronouns": "they/them",
+      "role": "dead-relay scavenger",
+      "wants": "the self-heating cell for their dead relay",
+      "flaw": "will let a cell dump rather than lose it",
+      "status": ""
     }
   ],
   "threads": [
@@ -1051,7 +1059,8 @@
       ],
       "chapterSummaries": [
         "Gale the brake-hand opened the sealed lead boxcar on the empty southbound coal rake and found it warm, empty of the four crates on his slate, and holding a requisition drum printing RHEA with no hand at the keys. Rhea matched the print to the void card in her pocket, which was blistering and smoking as the drum raised a second blank in its throat. Gale shut the door on the ticking and told her to jump to the gondolas or ride, because he isn't stopping before the yard.",
-        "Gale found the requisition drum printing Rhea's name with no hand at the keys, took her cards as \"yard stores,\" and walked forward to the brake wheel. A stowaway, Pike, climbed out of the brake-line trough and fed their own slate to the drum, which locked a crushing weight to their body and now pins them to the deck. The cell stutters out a PIKE card every few minutes from a shrinking tray of blanks, and Gale's seal wire carries a round thumb-bite no hand of his made."
+        "Gale found the requisition drum printing Rhea's name with no hand at the keys, took her cards as \"yard stores,\" and walked forward to the brake wheel. A stowaway, Pike, climbed out of the brake-line trough and fed their own slate to the drum, which locked a crushing weight to their body and now pins them to the deck. The cell stutters out a PIKE card every few minutes from a shrinking tray of blanks, and Gale's seal wire carries a round thumb-bite no hand of his made.",
+        "Gale sealed Rhea, Pike, and the requisition drum inside the lead boxcar as \"yard stores\" and rode on with the lockout set, refusing any stop before the yard. Pike explained the drum copies a seed card and locks a name as live weight on the third strike; Rhea smashed the cell window and burned the third RHEA card in the clear tallow, jamming the printer and stopping its tick, but strike two left her heavy, her void-card seed still smokes in her pocket, and the yard claw is opening. The chapter ends with the plum-thumb seal on the door turning from the outside."
       ],
       "summary": "",
       "isClosed": false,
@@ -1060,23 +1069,18 @@
   ],
   "chapter": {
     "arc": 15,
-    "number": 89,
-    "title": "The Stub",
+    "number": 90,
+    "title": "Cell Chamber",
     "beats": [
-      "Gale comes back along the car tops, hauls the boxcar door shut on its roller, and crimps a fresh seal through the hasp, locking Rhea, Pike, and the drum in as one lot of yard stores; when Rhea demands he unschedule a stop he says the rake doesn't stop before the yard for anyone — and the lead sitting in his press already carries a round thumb-bite that isn't his square-jaw mark.",
-      "Rhea tries the only two ways out and both fail: the sealed door won't shift a hair, and the brake-line hatch is pinned shut under Pike's deadweight legs; Pike, gray and breathing shallow, tells her the one thing on this rake that makes doors is the drum, and it won't print her a destination.",
-      "Rhea tests the rule herself — she feeds the drum a bare blank and it strikes it back blank, then holds her smoking void card near the throat and the next blank rises already ghosted RHEA before she's fed it anything; the void card is the seed, and when she moves to tear it up the cell flares and the ticks jump faster, guarding it.",
-      "Pike counts the shrinking tray and the quickening ticks out loud and names the limit: weight only locks on the third strike, and paper only truly burns in the cell's clear tallow, so a name burned before its strike never sets — then the next blank rises wet with RHEA, the drum finished with Pike and turned to her.",
-      "Rhea sets her wrench against the drum's cracked glass cell housing, the one place paper dies, as the tunnel spits the rake toward the first gantry light and Gale's brake wheel holds them on a downhill run with no stop; the print head lifts over the fresh RHEA blank.",
-      "Rhea matches the new card against her void card — identical blistered ink, same destination — and understands the drum has been stacking her own live weight since it first printed her at the coupling, so the yard claw will read her as the heaviest thing on the deck; her knees buckle as the weight finally lands in her body and the gantry light floods the doorway."
+      "The plum-thumb seal turns the rest of the way and a scavenger in wired goggles rolls in off the brake line, a pry bar already seated in the drum's frame; they set that crimp two cars back to keep the drum's cooking cell for their dead relay and want the cell, not Rhea — and they tell her the cell's near cooked dry, and a dry cell doesn't quit, it lets go all at once.",
+      "Rhea reads the machine the way she'd read a knocking pump: the print gears are sheared dead, but the self-heating cell behind the broken glass is still cooking, its lead frame too hot to hold; she works out loud that it can't be switched off, only run to empty, and that a full dump will strike whatever card still carries the seed, drum or no drum — then her hip pocket goes hot, the void card answering.",
+      "Gale hammers the hasp from the catwalk, having felt the car ride light then heavy and heard the cell, and shouts no stop before the yard, the claw's set to sort by the card in her hand, and if she can't kill the cell he'll cut the car loose on the grade; the scavenger jams the pry bar through the hasp so no one can shut them in, and rows of gantry lights come up down the line.",
+      "The scavenger levers the cell up out of its cradle to carry it off, and the second it clears the drum it swings off the drum and onto the nearest seed — Rhea — starting the third strike with no print head at all; her legs go heavy as wet sand and the two RHEA cards in her pocket stiffen to sheet steel while the loose cell's tick climbs into a whine synced to her pulse.",
+      "She can't out-carry a locked card in a sealed car, so she stalls the scavenger with sass, gets one hand on the cell's terminals and the other on the steel pry bar, and remembers a freight frame is bonded to the rail through its trucks — one place to send a whole charge that isn't her body — as the whine peaks and the cell readies to dump on its own.",
+      "Rhea clamps the pry bar across the cell's terminals and jams its far end into the frame, grounding the cell into the rail; it dumps its whole charge in one blue flash that browns out the boxcar, the strike fizzles to nothing, the ticking stops for good, and the heaviness eases but doesn't lift — the seed's still in her pocket — as up front Gale throws the uncoupling lever, the car lurches loose toward the yard lights, and in the dark the scavenger, robbed of a winter's heat, comes for her wrench."
     ],
     "events": [
-      "Gale seals Rhea, Pike, and the printing drum inside the boxcar as one lot of yard stores and refuses to stop before the yard.",
-      "Both exits fail — the sealed door won't shift and the brake-line hatch is pinned under Pike's deadweight legs — and Pike tells Rhea the drum is the only thing on this rake that makes doors, but it prints names, not destinations, as it spits another PIKE card and lifts a clean blank.",
-      "Rhea tests the drum and finds it copies her void card onto fresh blanks, then the cell flares and the ticks accelerate to stop her from destroying the card.",
-      "Pike explains the drum’s three-strike rule and the clear-tallow burn limit, then a second RHEA card prints wet in the slot as the drum finishes with Pike and turns to Rhea.",
-      "Rhea breaks the drum's cell housing and feeds the third RHEA card into the clear tallow before it can strike, jamming the drum and stopping the ticking, though she remains heavy from the second strike as the yard lights close in.",
-      "Rhea matches her void card to the drum’s printed card, realizes the drum has been registering her as live weight since the coupling, buckles under the accumulated weight as the yard approaches, and the door seal begins turning from outside."
+      "Rook enters the sealed boxcar and demands the cooking self-heating cell, warning Rhea that a dry cell dumps its charge all at once."
     ]
   }
 }
