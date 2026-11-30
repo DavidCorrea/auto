@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "at Vetch Gap toll gate, rig held on weigh-deck, 3,300 kilos short on winter rate, hour started"
+      "status": "in cab, watched the exchange, did the weight math, sees Ines turn toward the culvert"
     },
     {
       "name": "Eb Calloway",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "in gatehouse, barrier down, chalk mark made, enforcing Gap rule"
+      "status": "holding barrier down, enforcing Gap rule (full weight or Kettering doors stay shut), chalk capped, 47 minutes on the clock"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": ""
+      "status": "at Vetch Gap gatehouse, way-bill pocketed, brother in southbound crew box seat seven, clinic bunk waiting, 47 minutes until sheet shuts, walking toward meltwater culvert"
     },
     {
       "name": "Starling",
@@ -975,7 +975,8 @@
       "Dessa tells Calloway she'll find the weight; he trusts the sheet over her face and won't lift the barrier, only chalks her held to the hour, so she steps off the deck and walks toward the culvert counting heads — the first promise anyone's kept on the Interior in a month — while a housing far to the north ticks down with her."
     ],
     "events": [
-      "Dessa Lund's rig weighs in at 38,700 kilos at Vetch Gap — 3,300 short of the 42,000 winter minimum — and Eb Calloway drops the barrier, chalks her plate, and starts the hour."
+      "Dessa Lund's rig weighs in at 38,700 kilos at Vetch Gap — 3,300 short of the 42,000 winter minimum — and Eb Calloway drops the barrier, chalks her plate, and starts the hour.",
+      "Ines Marrow arrives demanding her brother be added to the southbound way-bill, but Calloway refuses — the rig is 3,300 kilos short of the 42,000 minimum, and a name only rides free behind full weight; the crew box with her brother in seat seven adds just over 1,000 kilos, still leaving them 2,000 short; with 47 minutes until the sheet shuts, Ines realizes she's short too and her brother is stuck breathing in a crew box that can't roll."
     ]
   }
 }
