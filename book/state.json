@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "walking nameless into the white drift past the unknown rig on Spur Seven-Eleven, coatless, no plate, no card."
+      "status": "Spur Seven-Eleven, at the ramp of the unknown rig, coatless, cardless, unlogged, two fingers blistered"
     },
     {
       "name": "Silt",
@@ -1153,7 +1153,9 @@
           "summary": "Beck and Voss mount the scale plate together, giving the rig the live weight it demands while Trask watches from the column; the ramp seals behind them with Tobin’s true name still inside Beck’s coat, and the unknown rig pulls north, leaving Trask with a blank count and two unclaimed bodies aboard a rig no board can touch."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Beck pried out of Relay Thirteen's barred yard door at dawn, left Gant's proved bunk and heat pipe behind, and turned down Mott's four washers and coast chit at the gate. He went north up the cinder line unlogged, Tobin's true name cut into pine against his sternum and his slate at his waistband. Trask's column is somewhere up the tangent, counting every mouth it can chalk."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 97
@@ -1161,21 +1163,20 @@
   ],
   "chapter": {
     "arc": 17,
-    "number": 97,
-    "title": "Off the Slate",
+    "number": 98,
+    "title": "White Drift",
     "beats": [
-      "Gant caps the inkwell at Relay Thirteen, closing the winter board, and Beck collects his proved bunk while the yard goes quiet.",
-      "Beck presses the pine block carrying Tobin’s true name into his coat, hiding it against his skin where no slate can read it.",
-      "Mott blocks the gate with washers and a coast chit, offering to buy Beck’s unspoken count before he walks.",
-      "Beck refuses Mott’s offer, shoves past him, and exits Relay Thirteen without a signature or a stamp.",
-      "Beck sets his boots north on the cinder line, unlogged and alone, while Trask’s column waits somewhere up the grade."
+      "Voss comes down out of the white drift onto Spur Seven-Eleven following a ticking he can feel through the rail before he can hear it, and finds the rig standing dead still with its ramp up, its ramp-light burning amber, its crew box dark, and heat leaking off one flank into the frost.",
+      "He walks the rig's whole length twice with bare hands, working his fingers into the iced ramp seam until the steel takes skin off, offering the machine the only currency he has left — a name, any name, his own — and learns the rig has no board, no reader, and nothing a name can be written on.",
+      "He goes at the hardware instead: hammers the crew box hatch with his heel, shims the ramp actuator with a charred stub, hauls the manual release over until it snaps off in his fist, and the cell under the deck only ticks faster while the amber light holds steady.",
+      "Behind the rig he finds a boxcar coupled on the spur, its door seam packed with fresh tallow wax and its latch wired shut with coast-roster tag wire; he cuts the wire, drags the door back a shoulder's width, and gets in out of the wind.",
+      "On a tarp inside, dry and untouched: his own coat burned to the lining and the stubs he stood and watched catch — edges black, plate numbers still standing up out of the tallow — swept up and boxed by somebody who came through after he walked off, which means his erasure stopped halfway.",
+      "He works out the rule by doing it: cold tallow holds its print and warm tallow gives it back, so he cups a stub against the rig's warm flank to read it, and the heat that lifts the numbers kills the feeling in his fingers, and he has to put the lamp down to turn the stub over.",
+      "The last stub he warms is a delivery chit in his own handwriting — plate 4409, released to Spur Seven-Eleven eleven months ago, never collected — so the thing with its ramp up and its light on has been standing over the plate he bought and never took.",
+      "Below on the main the oh-eight-hundred runs through northbound with lit crew windows and does not slow for his shouting; then, up the cinder line behind him, boots on frozen ballast, someone coming down the grade — and the cell under the deck ticks louder."
     ],
     "events": [
-      "Gant caps the inkwell at Relay Thirteen, closing the winter board; Beck collects his proved bunk as Amil, second from the heat pipe, and lies awake with Tobin's true name cut into a pine block hidden in his coat pocket.",
-      "Beck presses Tobin's true name on the pine block against his chest under his coat while someone tests the Relay Thirteen yard door latch in the night and leaves.",
-      "Mott intercepts Beck at the Relay Thirteen gate, offering four washers and a coast chit to buy Beck's unspoken count and log him south on a hauler, while Trask's column approaches from the north.",
-      "Beck refuses Mott's offer, shoves past him at the gate, and exits Relay Thirteen without a signature or stamp, the pine block with Tobin's true name pressed against his chest.",
-      "Beck refuses Mott's offer and walks north on the cinder line, unlogged, carrying Tobin's true name in a pine block against his chest, while Trask's column moves somewhere ahead on the grade."
+      "Voss follows a self-heating cell's ticking down out of the white drift onto Spur Seven-Eleven and finds the unclaimed rig standing dead still with its ramp up, its light amber, its crew box dark, and heat leaking off one flank — and a small, still-wet handprint pressed into the frost beside him."
     ]
   }
 }
