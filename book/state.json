@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Vetch Gap barrier, off the sheet, her bought hour almost gone"
+      "status": "in crew box bunk, bought hour nearly expired, Halla Sim in second bunk"
     },
     {
       "name": "the man in the pod",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "departed lowboy at Vetch Gap, northbound rolling with drum and Rhea aboard"
+      "status": "on her rig at Vetch Gap, seven minutes to bell, still five kilos light, runner loaded but ice-claimed weight insufficient"
     },
     {
       "name": "Eb Calloway",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "holds Ines's name on northbound column as INES MARROW — HAND, gate conditional on drum departure"
+      "status": "in pit, beam reading 41,995, gate will not clear, holding Ines to northbound column"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "committed to northbound drum hand on Calloway's sheet, medical kit and dead ring surrendered as toll"
+      "status": "at ramp top, medical kit and dead ring on plate, told she must ride drum north as INES MARROW — HAND"
     },
     {
       "name": "Starling",
@@ -320,7 +320,7 @@
       "role": "Vetch Gap warn-down boy, reads the slate",
       "wants": "to be the one who carries the word",
       "flaw": "repeats whatever is written down as though writing makes it true.",
-      "status": "in warn-down shack, slate reading 37 minutes"
+      "status": "in warn-down shack, slate clean, calling seven minutes"
     },
     {
       "name": "Sabra Dunn",
@@ -1013,7 +1013,8 @@
     ],
     "events": [
       "Calloway straps the post-op Ivo onto the weigh deck as freight to cover Dessa's shortfall, and the rig comes up five kilos light with fifty minutes to the bell as Ines arrives from the clinic with the hot saw and tallow to find her brother on the plate.",
-      "Ines trades the Kettering medical kit and Ospina's dead seal ring to clear Ivo from the scale, but Calloway accepts only if she rides the requisition drum north as its logged hand."
+      "Ines trades the Kettering medical kit and Ospina's dead seal ring to clear Ivo from the scale, but Calloway accepts only if she rides the requisition drum north as its logged hand.",
+      "Dessa retrieved a frozen runner from the culvert ice — no plate, no card, only a burned name-stub — and loaded him as weight, but the scale still reads 41,995 kilos, five kilos short of the 42,000 needed, with seven minutes until the bell."
     ]
   }
 }

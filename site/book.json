@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 323810,
-  "passages": 531,
+  "words": 324294,
+  "passages": 532,
   "arcs": [
     {
       "number": 1,
@@ -681,8 +681,8 @@
       "number": 85,
       "numeral": "LXXXV",
       "title": "Every count due",
-      "words": 1157,
-      "passages": 2
+      "words": 1641,
+      "passages": 3
     }
   ]
 }
