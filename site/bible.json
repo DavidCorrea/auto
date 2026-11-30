@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Vetch Gap apron, badge gone, reader at 9:41, Dessa's price named and unanswered"
+      "status": "at platform edge with Ivo on stretcher, ANZ R-11 cell ticking in his respirator"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Vetch Gap apron, outside the crew box, one line written on a sheet that shuts in 34 minutes, her bunk welded to a rig held at the barrier."
+      "status": "off to side, badge burned, southbound bunk promised to Halla Sim"
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "Vetch Gap crew box lower bunk, still holding her third name behind her teeth, wires at her sternum not pulsing."
+      "status": "in second bunk of crew box, third name held behind teeth, Relay Twelve name unspoken"
     },
     {
       "name": "Cira",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "Vetch Gap apron with Ivo's stretcher, point-hook still in hand, arguing against the scale"
+      "status": "beside Rhea, burned hand bandaged, point-hook in hand"
     },
     {
       "name": "Teague",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "Vetch Gap apron, crouched at the meltwater culvert lip, rig chalked OH-800 HELD TO THE HOUR, 41 minutes to sheet-shut, 380 live kilos counted against 2,920 short"
+      "status": "crouched at culvert lip, rig OH-800 held, 37 minutes to sheet-shut"
     },
     {
       "name": "Eb Calloway",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "barrier down, OH-800 HELD TO THE HOUR, 40 minutes to sheet-shut, 3,000 kilos short"
+      "status": "at scale, chalk in pocket, eyes on culvert ice shape"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "took burned badge for way-bill, wrote Miko on crew sheet, capped pen over second line, walked to culvert edge where Dessa crouches"
+      "status": "on scale platform at Vetch Gap, way-bill in hand, brother in seat seven of southbound crew box"
     },
     {
       "name": "Starling",
@@ -320,7 +320,7 @@
       "role": "Vetch Gap warn-down boy, reads the slate",
       "wants": "to be the one who carries the word",
       "flaw": "repeats whatever is written down as though writing makes it true.",
-      "status": ""
+      "status": "in warn-down shack, slate reading 37 minutes"
     }
   ],
   "threads": [
@@ -994,6 +994,8 @@
       "Now unlined and behind the barrier, Miko and Sim face wintering as the two bodies the sheet won't carry; Rhea quietly asks Sim for the third name she keeps behind her teeth as a possible line, Sim refuses until someone she trusts asks, and Ivo's reader ticks past a single digit.",
       "Calloway — who reads a face as tonnage and hasn't stopped looking at the unweighed shape in the culvert ice — carries his chalk to a fresh column headed NORTHBOUND that isn't his gate's to write and hands three names into it, Rhea, Ivo, and Silt, counting them out of the cold no southbound will take; behind him the drum pushes up the edge of a blank card."
     ],
-    "events": []
+    "events": [
+      "Ines Marrow reads the Gap rule aloud on the scale platform — southbound takes only those on the crew sheet when the hour strikes, everything else winters behind the barrier — while the rig sits 3,000 kilos short, her brother holds seat seven with a way-bill, and Ivo's ANZ R-11 cell ticks down on Rhea's stretcher awaiting Ines's clinic bench."
+    ]
   }
 }
