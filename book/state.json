@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "alone in lead boxcar with self-printing drum; unknown breather under deck."
+      "status": "inside Gale's sealed boxcar, holding her void card and a heavy printed RHEA card, drum ticking faster and refusing blanks"
     },
     {
       "name": "Kass",
@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "holding a printed card heavy as live weight, exposed to the gantry claw at Relay Fifteen or the yard"
+      "status": "standing in the boxcar, warning Rhea, their own name not yet printed heavy"
     },
     {
       "name": "Gale",
@@ -1073,7 +1073,8 @@
     "events": [
       "Gale leaves Rhea alone in the boxcar with the ticking drum while he checks the brake wheel and switch, and she hears a second person breathing beneath the deck.",
       "Pike climbs out from under the deck, Rhea grabs them, and the drum’s second card drops heavy into Rhea’s palm.",
-      "Rhea weighs her void card against Pike’s newly printed card and learns the drum’s rule: three cell-ticks imprint a name with physical weight that the yard’s gantry claw reads as live cargo."
+      "Rhea weighs her void card against Pike’s newly printed card and learns the drum’s rule: three cell-ticks imprint a name with physical weight that the yard’s gantry claw reads as live cargo.",
+      "Rhea tries to feed the drum blank scraps from her coat lining, but the drum strikes anyway and rejects them unprinted, ticking faster with each refusal while Pike warns her that she is teaching the machine to count."
     ]
   }
 }
