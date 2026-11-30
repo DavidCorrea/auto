@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "at the controls of the northbound lowboy hauling the requisition drum, bound for Kettering as drum hand, hands raw from cranking, brother Ivo in surgery at Vetch Gap clinic with 3.5 hours on live ANZ R-11 cell"
+      "status": "northbound lowboy at the standpipe forty miles above Vetch Gap, hands useless, steering on palm heels, holding the second HALLA SIM card"
     },
     {
       "name": "Kass",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "named as living crew on drum-printed card HALLA SIM while standing at Vetch Gap barrier, third name still unspoken"
+      "status": "a second card printed with her name in Rhea's hand, vouch box empty, and the only hand within forty miles is barred from filling it"
     },
     {
       "name": "Cira",
@@ -1015,7 +1015,8 @@
     ],
     "events": [
       "Starling weighs in the first live card (HALLA SIM) from the requisition drum, activating a line-wide hold; the second card (INES MARROW) and the blank from behind Ansel Rusk remain unweighed in the tray, leaving the stack odd.",
-      "Sabra Dunn and Hob Rill receive the live-crew print for Halla Sim at dead relay Marker 447, recognize the coast-roster rule that pays carriers of delivered names a winter bunk, and turn south toward Vetch Gap to deliver the name before the oh-eight-hundred bell."
+      "Sabra Dunn and Hob Rill receive the live-crew print for Halla Sim at dead relay Marker 447, recognize the coast-roster rule that pays carriers of delivered names a winter bunk, and turn south toward Vetch Gap to deliver the name before the oh-eight-hundred bell.",
+      "Alone on the northbound forty miles out, Rhea drives with a pipe wrench because her hands won't close, thaws waxed fuel at a standpipe while the drum prints a second HALLA SIM card, works out that her barred Paragraph-nine name would void the card rather than vouch it, and sees a headlight coming up behind her with no crew box light and no ramp down."
     ]
   }
 }
