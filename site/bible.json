@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "southbound on foot along the culvert line, no card, no badge, no name on any board, a crossing lamp tracking her from the ditch"
+      "status": "walking south on foot on the culvert line toward Vetch Gap, nameless and unlogged."
     },
     {
       "name": "Kass",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "off the grate lip, logged a warm bunk on Coombs’s chalk slate beside Tobin, pine block still hidden in his coat."
+      "status": "cinder line above Relay Thirteen, chalk count smearing off his palm, pine block still in his coat"
     },
     {
       "name": "Calder Voss",
@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "chalked as Toll, logged and riding north on the eight-hundred, spoke up for Rhea as the one who walked on"
+      "status": "logged as “Toll,” riding north on the eight-hundred, warm and breathing."
     },
     {
       "name": "Gale",
@@ -352,7 +352,7 @@
       "role": "brake-hand on the empty coal rake",
       "wants": "to get the rake to the yard without an unscheduled stop",
       "flaw": "trusts the brake wheel and the lockout over any signal or person",
-      "status": "on catwalk, brake locked, refusing any stop before the yard"
+      "status": "left the sealed boxcar at Relay Fifteen siding as yard stores; no stop before the yard was made."
     },
     {
       "name": "Rook",
@@ -360,7 +360,15 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "gone north up the culvert line with Rhea's two blank cards"
+      "status": "at large in the dark with two blank cards, headed for the culvert line."
+    },
+    {
+      "name": "Gant",
+      "pronouns": "he/him",
+      "role": "yard board-keeper at Relay Thirteen",
+      "wants": "every bunk counted to a spoken, inked name he can hold or sell",
+      "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
+      "status": ""
     }
   ],
   "threads": [
@@ -368,15 +376,10 @@
     "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
     "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
-    "the tallow in the drum has gone clear at the edges and the cell is still ticking faster than a heart",
-    "The drum’s cell is ticking faster than a heart and its tallow has gone clear at the edges, waiting for the next print."
+    "Amil’s plate reads A and L; Wren wrote L for Amil, and Amil wants to remember the name they cut off their own chest.",
+    "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat."
   ],
   "facts": [
-    "Cira's count in the cut below reached one hundred and ended.",
-    "Tobin wrote Vossler Kray on a Relay Nine common-stock card; Wren Cardoso countersigned it and Adisa Bale stamped it Kettering red as living crew.",
-    "Coombs caged Voss north under the stub name Calder Voss and logged Tobin as drum hand and Beck as a warm bunk on his chalk slate at Relay Nine.",
-    "Ospina dropped their dead red seal authority ring into Relay Nine’s swept blank-stock drawer, surrendering Bay Four Shift Two authority and making the drawer common stock.",
-    "Amil Sorge’s chest plate reads only A and L; Wren wrote the letter L onto common-stock paper for them, and Amil set their plate-knife down flat.",
     "The requisition drum printed a card bearing Ansel Rusk in machine ink with no hand at the keys; Tobin claimed it as his own name.",
     "Adisa Bale voided his own oh-eight-hundred coast-roster hold by declaring the drum’s blind-feed confirmation false paper because no person stood behind it.",
     "Rhea entered her name and badge ANZ-MECH-112 into Fenn's book under Paragraph nine and is permanently ineligible for relay work at any node on the line.",
@@ -411,7 +414,12 @@
     "Miko and Halla Sim rode south on the southbound under Sabra Dunn's chalked substitution, with Halla listed for bunk seven Vetch Gap to Kettering.",
     "Ines Marrow remains at the Vetch Gap clinic with Ivo breathing on his own after the cell was removed and placed in a lead bucket.",
     "Rhea is barred from every relay board on the line (ANZ-MECH-112, Paragraph nine) but carries a machine-printed card bearing her name.",
-    "A hand lamp winks on the ore spur toward Culvert Nine, unanswered."
+    "A hand lamp winks on the ore spur toward Culvert Nine, unanswered.",
+    "Rhea dropped her ANZ-MECH-112 badge in the ash of Relay Fifteen’s boxcar and is walking south nameless with no board, no card, and no name.",
+    "Pike accepted the name “Toll” from the yard boss’s slate and rides north logged on the eight-hundred with a warm bunk.",
+    "Rook escaped the sealed boxcar with two blank requisition cards and is headed toward the culvert line in the dark.",
+    "The requisition drum is jammed dead; its self-heating cell is grounded and cold, its tallow gray, and Gale sealed the car as yard stores with four twists and a bite before thaw.",
+    "The yard boss logged “one woman, no name given” on thin paper at Relay Fifteen; the desk will want a name by morning bell."
   ],
   "arcs": [
     {
@@ -1062,32 +1070,55 @@
         "Gale found the requisition drum printing Rhea's name with no hand at the keys, took her cards as \"yard stores,\" and walked forward to the brake wheel. A stowaway, Pike, climbed out of the brake-line trough and fed their own slate to the drum, which locked a crushing weight to their body and now pins them to the deck. The cell stutters out a PIKE card every few minutes from a shrinking tray of blanks, and Gale's seal wire carries a round thumb-bite no hand of his made.",
         "Gale sealed Rhea, Pike, and the requisition drum inside the lead boxcar as \"yard stores\" and rode on with the lockout set, refusing any stop before the yard. Pike explained the drum copies a seed card and locks a name as live weight on the third strike; Rhea smashed the cell window and burned the third RHEA card in the clear tallow, jamming the printer and stopping its tick, but strike two left her heavy, her void-card seed still smokes in her pocket, and the yard claw is opening. The chapter ends with the plum-thumb seal on the door turning from the outside.",
         "On the runaway boxcar, Rhea grounded the loose self-heating cell through the steel frame into the rail, dumping its charge and killing the tick — but the seed card still carried her name as live weight, and Gale cut the car loose to roll into the sodium-lit yard. Rook, robbed of the dead cell, went for the burning card in Rhea's pocket as the yard's sorting claw came up on the lights.",
-        "Rook grabbed for the seed card in Rhea's pocket, but Rhea jammed the dead drum's strike platen down with her wrench and fed her void card and Pike's half-formed PIKE card into the cooling tallow, burning both names to ash and killing the machine. The crushing \"live weight\" lifted—Rhea's stiff leg came back and Pike's chest rose—while her two printed RHEA cards went blank; then the boxcar switched off the main onto a siding, slowed to a walk, and a hand-gang's knock came through the door with a voice asking, \"How many breathing in there?\""
+        "Rook grabbed for the seed card in Rhea's pocket, but Rhea jammed the dead drum's strike platen down with her wrench and fed her void card and Pike's half-formed PIKE card into the cooling tallow, burning both names to ash and killing the machine. The crushing \"live weight\" lifted—Rhea's stiff leg came back and Pike's chest rose—while her two printed RHEA cards went blank; then the boxcar switched off the main onto a siding, slowed to a walk, and a hand-gang's knock came through the door with a voice asking, \"How many breathing in there?\"",
+        "At Relay Fifteen siding, the yard boss opens the sealed boxcar and offers Rhea, Pike, and Rook a choice: give a name and ride north logged and warm, or take “no name given” and sit cold. Pike accepts the name “Toll” and rides north; Rook steals two blank cards and vanishes into the dark toward the culvert line. Rhea drops her ANZ-MECH-112 badge in the ash, refuses a name, and steps out alone into the dark, walking south toward Vetch Gap."
       ],
+      "summary": "Rhea rode south on an empty coal rake with a requisition drum printing her name with no hand at the keys, marking her and stowaway Pike as live weight. She smashed the drum's self-heating cell, burned her seed card and Pike's print in the tallow, and jammed the printer. At Relay Fifteen siding, Pike took the name \"Toll\" and rode north logged; Rook escaped with blank cards into the dark; Rhea dropped her badge and walked south nameless toward her brother Ivo at Vetch Gap.",
+      "isClosed": true,
+      "firstChapter": 87
+    },
+    {
+      "title": "The Plate and the Bunk",
+      "question": "Can Amil get Beck a bunk counted under his own name without speaking a name aloud and losing the last letter of her own plate?",
+      "goal": "Amil takes Beck to Relay Thirteen’s yard so he can be counted on the board instead of the coal locker; when Beck folds under pressure and speaks a stolen name, Amil must cut it and pay with her own letters, then decide whether to speak a second name to give Beck back his own bunk before night.",
+      "author": "baidu/ernie-5.5-flash-preview:free",
+      "plan": [
+        {
+          "title": "The Cinder Line",
+          "summary": "Amil walks Beck to Relay Thirteen's yard carrying a pine block with Tobin's name cut into it; Beck wants his bunk counted in ink, not chalk, but Amil refuses to speak a name aloud because each name spoken before her must be cut into her plate, taking another letter."
+        },
+        {
+          "title": "The Yard Board",
+          "summary": "Gant tells Beck that no spoken name means no counted bunk; when Gant raises his voice, Beck folds and reads the name off the pine block before Amil and Gant."
+        },
+        {
+          "title": "Plate-Knife",
+          "summary": "Amil cuts the spoken name into her plate with her plate-knife before Gant and Beck, losing the letter L; Gant inks Beck as Tobin and assigns him the warm bunk."
+        },
+        {
+          "title": "Blank Plate",
+          "summary": "Gant tries to sell Beck's real count to another runner; Amil speaks Beck's true name to reclaim the bunk, forcing herself to cut the last letter A and leaving her plate blank."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 87
+      "firstChapter": 93
     }
   ],
   "chapter": {
-    "arc": 15,
-    "number": 92,
-    "title": "The Yard",
+    "arc": 16,
+    "number": 93,
+    "title": "The Cinder Line",
     "beats": [
-      "The hand-gang boss throws the boxcar door from the siding and sodium light floods in over the dead drum, the gray ash, and the two blank cards; through the widening gap Rhea catches the tail of the coal rake sliding past Relay Fifteen's lit platform down the main—no brake shoe biting, no live weight to make it stop—and knows the last warm reach is going away from her as the boss's lamp settles on three faces and he asks his count again, slate ready.",
-      "The boss lays out his two chalk lines: give a name and ride north logged and warm, or give nothing and take \"no name given,\" thin paper, held till the desk reads it by the morning bell—and Rhea says the arithmetic out loud, that a chalked line is exactly how a name gets back onto the boards she just burned hers off of, while Pike stares at the slate like it's a bunk.",
-      "Pike steps into the lamplight and gives the boss a name of their own choosing, taking the thing Rhea threw away, and the boss chalks it clean with a grunt of satisfaction; Rhea refuses to give hers, tells Pike a board is just a shorter leash, and the boss swings the lamp toward the far side of the car—where Rook already has a hand on the other door.",
-      "Rook, robbed of the cell and out of patience, scoops Rhea's two blank cards off the floorboards as \"what I can carry\" and slips out the far side into the dark before the lamp comes back; the boss marks the count dropping but doesn't leave the rake to chase one runner into the ditch, and turns to Rhea as the last warm body in the car.",
-      "Rhea gives the boss nothing to write—cards gone with Rook, and she drops her dead ANZ-MECH-112 badge into the coal where no desk can read it—so he chalks \"one woman, no name given\" in thin pencil, warns her the desk will want a name by the bell and the ditch outside is cold enough to kill, and she tells him the desk can want, then puts her boot on the door sill.",
-      "Rhea steps down onto the cold gravel of the siding—the boxcar ticking as it cools behind her, the gang's lamp moving to seal it, Pike's voice rising inside to give the desk a name to keep—pats two empty pockets and the bare skin where a badge rode, finds no line anywhere with her name on it, and picks a direction that isn't the desk's and starts walking, stiff leg and all, into a dark that's cold but hers."
+      "Amil walks Beck down the cinder line toward Relay Thirteen's yard, the pine block with Tobin's true name cut into it hidden in Beck's coat; Beck coughs in the cold and begs her to speak the name so Gant will ink his bunk, and Amil refuses, laying out the rule: any name spoken aloud before her must be cut into her plate before two witnesses, and every cut takes another letter of her own name.",
+      "They reach Relay Thirteen's apron where Gant keeps the yard board, marking ink beside spoken names and telling Beck that no spoken name means no counted bunk, only the coal locker and a chalk count that the rain washes off by morning.",
+      "Beck pulls out the pine block and shows Amil Tobin's true name cut into the wood, offering to read it himself so Gant and Amil can witness without her speaking, but Amil closes his hand over it—her chest plate reads only A and L, two letters left before she is blank.",
+      "Gant raises his voice over the wind and gives Beck until the bell to speak up or lose the bunk to the next runner; Beck flinches, his mouth opening around the first syllable, and Amil realizes she cannot silence him without speaking a name herself.",
+      "Beck shouts Tobin's name at Gant before Amil can cover his mouth; the yard goes still as the rule locks in, and Amil steps forward with her plate-knife as the chapter ends on the hook that she has one letter left to pay before her plate is blank."
     ],
     "events": [
-      "The hand-gang boss opens the boxcar door on the siding, sodium light floods in revealing the dead drum, ash, and blank cards; Rhea sees the coal rake passing Relay Fifteen without stopping, and the boss demands names for his slate with the threat of \"no name given\" thin paper.",
-      "The hand-gang boss laid out his two chalk lines — a name for a warm logged bunk north, or \"no name given\" on thin paper held till the morning bell — and Rhea named the arithmetic out loud, that the chalk line is how a name gets back onto the boards she just burned hers off of, while Pike stared at the slate like it was a bunk.",
-      "Pike takes the name Toll on the boss's slate while Rook's hand rests on the far door latch, ready to open it into the siding dark.",
-      "Rook snatched Rhea's two blank cards out of the ash and escaped out the far door into the siding dark, the boss chalked the count down to two and refused to chase, then turned his lamp and his slate on Rhea as the last warm body in the cooling boxcar.",
-      "Rhea discards her ANZ-MECH-112 badge, refuses to give her name, and prepares to step onto the siding as “no name given.”",
-      "Rhea steps off the sealed boxcar onto the siding with no cards, no badge and no name on any line, walks south up the culvert line toward Vetch Gap, and finds her own thin-paper description already relayed ahead of her by wire to a lamp waiting at the plank crossing."
+      "On the walk to Relay Thirteen, Amil refuses to speak Tobin's name to buy Beck an inked bunk and shows him the two letters left on their plate, while Beck's chalk count smears off his hand — and at the top of the rise they see a man at the yard board already holding Coombs's notched tally slate as the close bell rings."
     ]
   }
 }

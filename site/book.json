@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 348541,
-  "passages": 576,
+  "words": 349219,
+  "passages": 577,
   "arcs": [
     {
       "number": 1,
@@ -92,6 +92,12 @@
       "title": "Dead Card",
       "author": "nemotron-3.5-super-vl",
       "firstChapter": 87
+    },
+    {
+      "number": 16,
+      "title": "The Plate and the Bunk",
+      "author": "ernie-5.5-flash-preview",
+      "firstChapter": 93
     }
   ],
   "chapters": [
@@ -738,6 +744,13 @@
       "title": "The Yard",
       "words": 3166,
       "passages": 6
+    },
+    {
+      "number": 93,
+      "numeral": "XCIII",
+      "title": "The Cinder Line",
+      "words": 678,
+      "passages": 1
     }
   ]
 }
