@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "shop doorway, slate pocketed, hauler still unreachable across the apron"
+      "status": "Relay Twelve shop doorway side, slate flat and unmarked, one eye on the tick"
     },
     {
       "name": "Marshal Coffey",
@@ -901,7 +901,8 @@
       "The man lifts his head and gives the tray a name anyway, smooth and easy, a reflex, the way a man who's handled names for a living hands one over — and the amber reader takes the first stud of it; the tick jumps, and Ondine's hand comes down flat over Sim's before the next stud lands, the crew frozen between a false name riding out into the chain and a nameless man going cold on the floor."
     ],
     "events": [
-      "A coatless, nameless man walked up Relay Twelve's apron inside the waste-heat shadow of the ticking rig, dropped at the switch stand, and would give neither Bram nor Teague a name — then asked whether the reader is taking names."
+      "A coatless, nameless man walked up Relay Twelve's apron inside the waste-heat shadow of the ticking rig, dropped at the switch stand, and would give neither Bram nor Teague a name — then asked whether the reader is taking names.",
+      "Teague and Bram found the deck too hot to cross, hauled the nameless man two hundred feet round by the ditch into Relay Twelve's shop, where he sat unable to stand with frostbitten fingers and still gave no card, plate, node, or name while the tick held at seven and the receive roll began to index."
     ]
   }
 }
