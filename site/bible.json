@@ -32,7 +32,7 @@
       "role": "sedated cargo loader, name unknown",
       "wants": "unknown",
       "flaw": "unknown",
-      "status": "awake on Teodoro’s couch at Anza, shoulder to be splinted, memory returning."
+      "status": "Relay Twelve shop floor on the tarp, drank from Tavis's mug, still nameless and unasked"
     },
     {
       "name": "Teodoro",
@@ -248,7 +248,7 @@
       "role": "Relay Twelve's tender and board-keeper",
       "wants": "keep her node fed and off the printed network the way she always has, by never answering the line",
       "flaw": "treats silence as safety, so her standing order not to answer is the very thing that marks Relay Twelve as an open slot and keeps the rig coming",
-      "status": "Relay Twelve shop doorway, counting five mouths against four shelves"
+      "status": "Relay Twelve shop doorway, standing order card in her pocket, five marks cut in the frame, winter rule set that nobody leaves and nobody is turned out"
     },
     {
       "name": "Simona \"Sim\" Ardagh",
@@ -882,7 +882,8 @@
         "Teague backed his empty hauler onto Relay Twelve's dark apron at 0800 chasing eleven cans his slate swore were waiting, but the node wouldn't answer his channel, and a driverless rig with a live self-heating cell ticked up the ore stub, took the switch before he could throw it, and settled cooking on the warm grate. The slate marked the delivery \"unclaimed\" and ran a third line to 0900, and deep in the doorway the requisition reader's pilot lamp came up steady green.",
         "On Relay Twelve's dark apron, Sim and Teague read the feed and worked out the line's rule — an unanswered node reads as an open slot, so the network routes unclaimed rigs to whichever node won't speak — while Ondine forbade any answer and told how her own signature three winters back sent her relief loader Tavis south in a sealed pod. Bram's bar sheared against a point machine already locked to hold the live-cell rig on the warm grate, and Sim found the dead cinder spur and its cell-sump where the tick could cook itself out — if the widening spacing ends quiet and not in rupture.",
         "The cell's tick walked out from three seconds to seven, the grate dished and the junction feed's jacket caught, and the point machine kept lining the rig at the warm apron on every poll. Sim keyed the reader to close the stock, but with no receiver's name behind it the slot read \"Responsive,\" and the silence that had kept Relay Twelve dark for three winters was broken. As Teague watched the heat-shimmer bend the far end of the apron, a man-height shape came up out of the ditch and started walking toward the switch stand.",
-        "The nameless man who walked in behind the cooking rig, kept alive by its waste heat, can't stand and won't give a name, and when Sim offered to claim the delivery through the reader he pressed the T stud and said \"Tavis\" — a dead loader Ondine signed south in a pod three winters back. The cell's tick has collapsed from seven seconds toward three, the T sits jammed amber in the reader's throat waiting on a second letter, and the man's mouth is already open to give it one."
+        "The nameless man who walked in behind the cooking rig, kept alive by its waste heat, can't stand and won't give a name, and when Sim offered to claim the delivery through the reader he pressed the T stud and said \"Tavis\" — a dead loader Ondine signed south in a pod three winters back. The cell's tick has collapsed from seven seconds toward three, the T sits jammed amber in the reader's throat waiting on a second letter, and the man's mouth is already open to give it one.",
+        "Sim pulled the brass bar and killed Relay Twelve's current — reader, lights, heater — so the point machine couldn't re-align the points, and Bram threw the switch onto the cinder spur by hand, leaving his sleeve in the machine's boot. Teague finally saw the apron instead of his slate, dropped it, and dragged the burned man clear as the rig rolled down the spur and cooked its cell empty in the pit, no rupture. Relay Twelve is dark, off the network, no resupply till the thaw — five mouths, four shelves — and the man keeps offering a dead loader's name to a reader that can't print."
       ],
       "summary": "",
       "isClosed": false,
@@ -891,25 +892,18 @@
   ],
   "chapter": {
     "arc": 13,
-    "number": 78,
-    "title": "Throw It by Hand",
+    "number": 79,
+    "title": "The Next Silent Node",
     "beats": [
-      "The tick drops to a knock with almost no gap, the jammed T sits amber in the reader's throat, and the man draws breath to feed it a second letter — so Sim pulls her hand off the tray and says the reader has to die now, because a half-printed name finishes itself and a live reader takes the hand behind it.",
-      "Bram lays out the interlock at the door: the reader's drop sends the poll up the line that the point machine follows, so as long as the reader lives the auto keeps re-lining the rig onto the warm grate and throws any hand-set points back — and takes your hand doing it, his sheared bar still lying out on the apron as proof.",
-      "Sim says the only way to make the points hold is to kill the reader's drop, and names the price out loud — fully dark, off the printed network, no auto-resupply all winter, and the wall heater that's the only warm room on the node dies with it — while Ondine plants herself between Sim and the plate because three winters of dark is what's kept them fed and nameless, until Sim claims the hand as hers: she closed the stock, she'll kill it.",
-      "Bram goes out onto the dished griddle apron to the switch stand and starts fighting the points over by hand while the reader is still live and polling, and the point machine cycles under his bar and nearly takes his arm off the stand.",
-      "Sim pulls the reader's current at the plate — pilot lamp green to amber to dark, answer plate dead with the T still in its throat, the heater's hum gone and the room already going cold — and out on the apron the polls stop, freezing the points where Bram throws them, onto the cinder spur.",
-      "Teague, who's read this whole deck off his slate since oh-eight-hundred, finally lifts his head and sees the actual apron — the man lurching off the bin toward the last heat as the rig begins to move — drops the slate and hauls him back over the curb, clear of the line.",
-      "The in-transit rig rolls off the warm grate and down the cinder spur with no reader left to call it back, the live cell knocking solid, and drops into the cell-sump pit to cook itself empty — the knock breaking up into a hiss and then nothing, no rupture — leaving the crew in a dark, cooling node with a nameless man breathing on borrowed time and the winter's cost settled over all of them."
+      "First light in the currentless shop: Ondine counts the four shelves aloud and lays out the winter's arithmetic — five mouths, no heater, no rig up the stub till the thaw, and everyone has to stay whole or the node starves — then breaks her hoarding instinct and rules the burned stranger stays, spending the last of her silence on a man she can't name.",
+      "Teague cuts Bram's right sleeve out of the point machine's boot, where the ram left it folded like a hand in a pocket, and splints the arm to a bench batten; Bram keeps the shredded sleeve instead of burning it, a note to himself that the line put his arm in iron and the node had to kill the line to get it back.",
+      "Teague sits the man up to log him and can't — the palms have gone tallow-hard and won't close on a pencil stub, and the only name on offer, \"Tavis,\" is a dead loader's that \"isn't being used\" — so the man lets it drop and settles into being no one at all, which is the one thing he walked into the cold to become.",
+      "Teague climbs down the cinder spur into the sump and hauls the dead rig's scattered kit up out of the pit — stock, tools, a coil of good line — tallying it against the eleven cans his slate swore were waiting and closing the count a way the slate never could; he leaves the slate lying face-up and lit on the concrete and does not look back.",
+      "Sim goes to the reader to be sure it's dead, the blank card still standing in the slot with nothing left on the node to print on it, and reckons that she — who could never leave a channel open — is the one who finally killed the mouth; as she reaches for the card the reader twitches once, a single dry mechanical jump with no current in it and no hand anywhere near.",
+      "Far off at the Kettering desk the requisition drum, no hand at the keys, prints the next name clean and feeds it out as living crew, and out on the dark Interior an unpiloted rig with a live self-heating cell wakes its ramp-light and turns off the main line toward the next node that has gone quiet and won't answer — Relay Twelve dark and fed behind it, the problem not ended but only moved down the line."
     ],
     "events": [
-      "Sim pulled her hand off the claim tray and told the crew the reader had to be killed before the nameless man finished his name, because a half-printed name completes itself out of the line's records and a live reader takes the hand behind the claim — and she stopped with the T still amber in the reader's throat as the man drew breath to give it a second letter.",
-      "Bram lays out the interlock from the doorway — the live reader's four-second poll is the only thing the point machine obeys, so any hand-set points get rammed back onto the warm grate and the ram takes whatever's on the lever, his sheared bar still lying out on the apron as proof — and the machine cycles twice on cue while the man chooses not to spend his breath on a second letter.",
-      "Sim named the price of killing the reader's drop — full dark, no resupply till thaw, the heater dead with a nameless man depending on it — Ondine blocked the plate, and Sim claimed the kill as hers and took the hot rag.",
-      "Bram went out onto the dished apron, armed himself with his own sheared bar, and started fighting the switch stand's lever toward the past-center notch before Sim could kill the reader — and the point machine's ram cycled on the poll and pinned his forearm between the lever and the post.",
-      "Sim pulled the north-wall plate between polls, killing the reader, the lights and the heater, and with the polls stopped Bram worked his arm free and dog-dogged the points onto the cinder spur.",
-      "Teague lifted his head from his slate, saw the actual apron for the first time, and hauled the nameless man back over the curb clear of the line as the rig began to roll, leaving the man with hands too burned to write the name he wouldn't give.",
-      "The cooking rig rolled off Relay Twelve's grate and down the cinder spur into the cell-sump pit, where the live cell cooked itself empty with no rupture, leaving the crew in a dark, heaterless node with a nameless burned man breathing on heat already gone into the ground."
+      "At first light Ondine counted Relay Twelve's four shelves onto a ten-day ration for five mouths, forbade anyone leaving or walking, ruled the nameless burned man stays and fed him from Tavis's mug without asking his name, then cut a fifth mark in the doorframe with no letter beside it and went running when Teague started calling for her at the switch stand."
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 298741,
-  "passages": 493,
+  "words": 299498,
+  "passages": 494,
   "arcs": [
     {
       "number": 1,
@@ -628,6 +628,13 @@
       "title": "Throw It by Hand",
       "words": 4678,
       "passages": 7
+    },
+    {
+      "number": 79,
+      "numeral": "LXXIX",
+      "title": "The Next Silent Node",
+      "words": 757,
+      "passages": 1
     }
   ]
 }
