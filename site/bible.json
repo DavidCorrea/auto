@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "turning to run north up Spur Seven-Eleven, unlogged, carrying pine block with Tobin's true name crushed to his sternum, slate at hip"
+      "status": "running north up the spur unlogged, pine block with Tobin's true name hammered to chest, slate at hip, having broken through Trask's column"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "at unknown rig's ramp, ruined hands curled at sides, watching"
+      "status": "at the unknown rig's ramp, coatless with ruined hands, has thrown the yellow release lever; rig's amber light pulsing and ramp lowering toward weigh plate"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at spur switch stand, column halted, cutter's disc dangling from wrist, shouting at full pitch as Beck breaks"
+      "status": "at spur switch stand, column locked down and holding, cutter's disc dangling from wrist, having ordered the column shut to prevent Beck escaping the count"
     }
   ],
   "threads": [
@@ -1179,7 +1179,8 @@
       "Trask halts his column at the switch stand, counts his forty riders aloud and comes up thirty-nine twice — one short every time — then adds Amil as the fortieth on the cord, forty-first with the blank, and finds Beck standing unroped on the spur making forty-two mouths present where only forty-one are roped.",
       "Trask confronts Beck with the discrepancy between the proved name on his slate (Amil) and the blank cutter walking the cord's end (also Amil), demanding to know which count is real while the column watches in silence.",
       "Trask recognizes the pine block under Beck's coat as a true name cut in wood, demands it, and Amil — walking as blank stock at the cord's end — turns toward the block that holds the name they cut from their own chest to give away.",
-      "Beck refuses to surrender the pine block with Tobin's true name, crushes it to his chest, and turns to run north up the spur as Trask shouts at full pitch."
+      "Beck refuses to surrender the pine block with Tobin's true name, crushes it to his chest, and turns to run north up the spur as Trask shouts at full pitch.",
+      "Beck breaks through the roped column and runs north up the spur while Trask orders the column to hold the line; Voss activates the rig's yellow release and the ramp begins to lower as the amber light pulses alive."
     ]
   }
 }
