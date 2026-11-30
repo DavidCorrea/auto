@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "dragged off weigh plate by Trask's cord, coat torn, now on cold steel at plate's edge; nameless blank cutter with disc at wrist"
+      "status": "at plate's far side, empty cord loop at wrist, blank plate at throat, designated as blank stock"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the weigh plate, pine block against sternum, watching the rig pull away, Trask and column behind him"
+      "status": "on the weigh plate at Spur Seven-Eleven, rig departing north, pine block in coat, Trask offering bunk for block"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "sealed in crew box, wrists wired to port, blackened hands flat to metal"
+      "status": "sealed in crew box aboard departing rig, hands wired to port"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at plate's edge with column of forty riders and Amil as blank stock, cord taut in hand"
+      "status": "at plate's edge, column halted behind him, offering bargain"
     }
   ],
   "threads": [
@@ -1177,7 +1177,8 @@
       "Inside the boxcar Beck rides north beside the only proof Voss ever existed, two unclaimed bodies on a rig no board can chalk and no node can claim, while ahead the spur runs toward Marrow Cut, dark and silent nine days, its ramp light burning green."
     ],
     "events": [
-      "The rig grinds onto the north tangent with Voss sealed in the crew box at the wired port, the cab dark and closed, while the coupled boxcar rolls behind with its door standing open; Trask calls from the weigh plate edge as the column holds the cinders."
+      "The rig grinds onto the north tangent with Voss sealed in the crew box at the wired port, the cab dark and closed, while the coupled boxcar rolls behind with its door standing open; Trask calls from the weigh plate edge as the column holds the cinders.",
+      "Trask offers Beck his proven bunk at Relay Thirteen in exchange for the pine block bearing Tobin's true name, pressing him with the memory of how Beck folded under pressure at Relay Thirteen; Beck's grip slackens but he hasn't released the block."
     ]
   }
 }
