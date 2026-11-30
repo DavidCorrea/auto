@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "standing among Trask's forty riders with a blank plate, saying nothing"
+      "status": "blank plate on a cord, read as a dash by the trolley, still nameless blank stock inside Sorrel Tank."
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Sorrel Tank apron, coat open, Harl's copper read flat with no difference left to read"
+      "status": "logged as bunk two, warm, under Harl’s name; Harl’s copper plate wired to his sternum; standing in Sorrel Tank’s doorway with coat open as the ticking rig arrives."
     },
     {
       "name": "Calder Voss",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "inside Sorrel Tank with his slate closed at forty"
+      "status": "forty riders fed through winter; Harl’s name spent as a chalk dash on a collar; grave left unmarked; Sorrel Tank reopened to consolidated rig traffic."
     },
     {
       "name": "Jyn",
@@ -400,7 +400,7 @@
       "role": "old Marrow Cut yard rider, one of Trask's forty",
       "wants": "a bunk and to outlast his cough to the thaw",
       "flaw": "hides how far gone his chest is so no one leaves him behind, so no one knows he's dying until he already has",
-      "status": "buried nameless in the ash hollow inside Sorrel Tank, no plate, mark, or spoken name"
+      "status": "dead, buried nameless in Sorrel Tank’s north ash hollow, no plate or mark, his heat loaned to Beck’s chest."
     },
     {
       "name": "Merrit",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank north slot, both hands on a bar that will not lift, sixteen days of stores"
+      "status": "Sorrel Tank kept and fed through thaw; holds Vann’s stamped discrepancy tape in her pocket; exposed to Coffey’s sweep as the stop’s address."
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "Sorrel Tank apron, off Beck's ribs, cooling"
+      "status": "pressed to Beck’s side as his second stove to keep Harl’s plate warm through the gate read."
     },
     {
       "name": "Deller",
@@ -424,7 +424,7 @@
       "role": "Marrow Cut yard rider among Trask's forty-one bodies, slept under Harl's bunk three winters",
       "wants": "a counted bunk before the cold",
       "flaw": "warmed himself at Harl's fire for three winters and now can't look at or speak about what's being done with the man",
-      "status": "inside Sorrel Tank, first words since the crossing, refusing to leave the cairn"
+      "status": "laid Harl in the ash hollow and set the coal-slag blocks; refuses to leave the cairn."
     },
     {
       "name": "Rudd",
@@ -440,7 +440,7 @@
       "role": "Marrow Cut yard rider, bunk twenty-six, one of Trask's forty",
       "wants": "to pay a dead man's kindness out loud before the cold settles in",
       "flaw": "settles debts in public, in front of whoever is counting",
-      "status": "inside Sorrel Tank, still owing a name at the gate"
+      "status": "silenced at the tank doorway; did not speak Harl’s name to Vann; returned to bunk twenty-six."
     },
     {
       "name": "Auditor Vann",
@@ -448,26 +448,16 @@
       "role": "consolidation auditor on Coffey's sweep",
       "wants": "to sign one clean count and carry his own record back up the line unread",
       "flaw": "cannot strike a line he didn't print, so he places it instead, and a placed discrepancy is a findable one",
-      "status": "Sorrel Tank apron, stop stamped kept/fed/provable, refusing to strike the placed forty-first line"
+      "status": "stamped Sorrel Tank provable, placed the forty-first line stamped with the node’s number, and waits on the north grade as the first consignment arrives."
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "an unknown person lifted and dropped the Relay Thirteen yard door latch during the night; their identity and intent are unknown",
-    "Coffey's consolidation is dissolving the Interior's off-schedule stops, and Sorrel Tank's fixed lights have already been pulled.",
     "The pine block cut with Tobin's true name lies unclaimed on the rail at the dead siding behind them.",
-    "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and where the sweep's people are.",
-    "The unmatched second count already went up the wire on the trolley's first jaw-shut; a nameless discrepancy stamped with Sorrel Tank's stop number now sits on Kettering's desk, and tearing the tape cannot recall it."
+    "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and where the sweep's people are."
   ],
   "facts": [
-    "The unknown rig’s sealed factory cooler began ticking as it moved north up the ore spur, its self-heating cell trigger live with no crew box light or ramp down.",
-    "At Kettering remand hall, the coast puller delivered Ansel Rusk’s unsigned plate-4409 card and left without signing; the requisition drum then printed Ansel Rusk as live crew with no hand at the keys, and a second card began to rise.",
-    "Relay Twelve is dark and off-network for winter after Sim pulled the main link and Bram threw the points by hand; Ondine removed the “NO REPLY” strip and cut a fifth mark into the doorframe.",
-    "Bram Tulley’s right arm is broken in two places, splinted to a bench batten, and he keeps his shredded sleeve in his coat pocket.",
-    "Teague made eleven trips up the pit ladder and salvaged forty protein bricks, two condensate drums, medical kit KTR-MED-7744, grounding strap, a spare ramp actuator, and tarred line from the dead rig.",
-    "A nameless burned man remains on Relay Twelve’s floor as the fifth mouth, unlogged; Teague wrote “ONE MORE MOUTH. NO NAME GIVEN. FIVE ON THE NODE. TEN DAYS” on the slate but left it unclosed, and the slate then went dark.",
-    "Sim read a name on the dead reader’s ribbon but lied about knowing it; she and Ondine burned the ribbon in the stove, and forty matches remain.",
-    "At Kettering, the requisition drum printed a name as living crew with no hand at the keys, and a second card began to rise behind it.",
     "A driverless sealed rig rolled off the main onto an off-book spur toward Marrow Cut with its ramp-light amber and cell ticking; Marrow Cut has not answered a channel in nine days.",
     "Calloway's Vetch Gap scale required live weight to hold the barrier; Ines Marrow stood on the plate and paid with her medical kit and dead seal ring.",
     "Miko fed a blank card to the requisition drum at Vetch Gap, but the blind feed logged Ivo ANZ as drum hand for the resonator housing on the northbound lowboy.",
@@ -499,7 +489,15 @@
     "Trask's column departed the dead siding as forty-one bodies: forty named riders plus Beck, who wears a chalk dash on his collar and carries no plate, card, or name.",
     "Calder Voss remains at the dead siding in the ash, burned, wire-marked, nameless, and without any counterfoils or stubs to prove the names he once sold.",
     "The brakeless ghost rig wrecked against the concrete buffer; its sealed factory cooler and live self-heating cell remain inside the wreckage, unopened and unclaimed.",
-    "Jyn stood at the switch stand with her lamp low, threw no points, wrote nothing down, and let forty-one people pass without her name touching the act."
+    "Jyn stood at the switch stand with her lamp low, threw no points, wrote nothing down, and let forty-one people pass without her name touching the act.",
+    "Sorrel Tank’s plate-heat gate admitted forty bodies under forty names by reading Beck’s chest wearing Harl’s copper plate wired to his sternum; the gate bar then dropped and will not lift again without one warm, named chest per rig.",
+    "Harl died on the final grade to Sorrel Tank and was buried in the north ash hollow under coal-slag blocks with no plate, collar, chalk, or mark; his name survives only on Beck’s chest and Merrit’s slate.",
+    "Auditor Vann of Kettering’s consolidation desk stamped Sorrel Tank “Kept. Fed through thaw. Provable,” but placed the unmatched forty-first line stamped with Sorrel Tank’s stop number, making the discrepancy findable by the desk.",
+    "Merrit holds the torn tape strip bearing the unmatched forty-first line folded in three inside her coat pocket.",
+    "Sorrel Tank is now a provable stop on Coffey’s consolidated route and must pass sealed factory rigs one chest at a time; the first crewless rig arrived with ramp light amber, a dark crew box, and a live self-heating cell ticking under the deck.",
+    "Beck is logged as Harl, bunk two, warm, standing in the tank doorway with his coat open and Harl’s copper plate cooling at the rim; Kellow is his assigned second stove.",
+    "Amil, the nameless cutter, stands inside the tank with a blank plate on a cord and was read by the trolley as a dash; they remain nameless blank stock.",
+    "A second light approaches up the north grade behind the first sealed rig; the trolley jaw remains open over the apron."
   ],
   "arcs": [
     {
@@ -1302,10 +1300,11 @@
         "Old Harl sat down in the lee of Sorrel Tank and died, and Merrit read his copper at a hand's width, got nothing, and spoke the flat number forty over the one blank line on her slate. She showed how the reader keeps the coldest ten seconds and how her own mouth supplies the name, then named three prices for it. Beck pried the dead man's plate loose and pressed it to his bare chest and said read me — and Trask, hand flat on his slate, said no.",
         "Trask's forty-one reached Sorrel Tank, where Merrit's plate-heat reader passes only living chests, and old Harl died on the final grade. Beck now wears Harl's dead copper wired warm on his sternum with Kellow clamped to his side as a second stove, the plan being to walk the boy through under Harl's name. But Trask refused to spend Harl's true name into the cutter's knife, Merrit's reader is down to its last cycle, and the sweep's handless reader is climbing the line behind with no time left.",
         "Trask spent Harl's name as a chalk dash on the dead man's collar, the cutter cut HARL into their blank plate, and Rudd read Beck's plate warm and lifted the bar so the forty passed green. Then an unmanned trolley with a copper-jawed paddle stopped over the second file and began counting Beck without a name, while the dead log strip started printing a second line on its own.",
-        "Merrit and Rudd forced the gate green by reading Trask's chalked collar-dash in the bank window as a notch, entering Beck onto the slate as Harl — warm, living, this hand — and the forty passed through the slot as the lockout pin dropped behind them, so nobody comes back out. But the handless trolley then read the nameless cutter's blank steel and printed a forty-first line — a dash, a count, NOT, no name — and the take-up spool wound the whole night up with that unmatched line on top. A card rose in the tray: sweep read due on the next frame down, direction not given."
+        "Merrit and Rudd forced the gate green by reading Trask's chalked collar-dash in the bank window as a notch, entering Beck onto the slate as Harl — warm, living, this hand — and the forty passed through the slot as the lockout pin dropped behind them, so nobody comes back out. But the handless trolley then read the nameless cutter's blank steel and printed a forty-first line — a dash, a count, NOT, no name — and the take-up spool wound the whole night up with that unmatched line on top. A card rose in the tray: sweep read due on the next frame down, direction not given.",
+        "Auditor Vann arrived from Kettering on a self-propelled frame, stamped Sorrel Tank “Kept. Fed through thaw. Provable,” and placed the trolley’s unmatched forty-first line stamped with Sorrel Tank’s stop number instead of striking it. Inside the tank, Beck wore Harl’s dead copper plate against his chest, warmed by Kellow, and was logged as Harl while Harl was buried nameless in the ash hollow. A crewless sealed rig rolled onto the apron with its cell ticking and the bar down; a second light approaches up the grade."
       ],
-      "summary": "",
-      "isClosed": false,
+      "summary": "Trask’s column reached Sorrel Tank with forty-one bodies and forty names after Harl died on the final grade. To pass Merrit’s plate-heat gate, Beck wore Harl’s dead copper plate against his chest, warmed by Kellow, and was logged as Harl while Trask spent Harl’s name as a chalk dash. Merrit entered him as warm and living, Auditor Vann stamped the stop provable but placed the unmatched discrepancy line with Sorrel Tank’s number, and the first crewless sealed rig arrived on the apron with its cell ticking.",
+      "isClosed": true,
       "firstChapter": 107
     }
   ],
