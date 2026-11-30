@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "book open to Plate 4409, pen hovering over Voss's blank receiver line, refusing transfer to Beck"
+      "status": "holding his shut book with Plate 4409 sold but undelivered, refusing any transfer outside the letter of the bargain."
     },
     {
       "name": "Tobin",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "head of Trask's column walking north, nameless and unlogged, chalk dash on his collar, pine block left on the rail at the dead siding"
+      "status": "walking north at the head of Trask's column as an unlogged forty-first body, chalk dash on his collar, no plate or name written down."
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "in the cinders off the rail at the wreck site, hands wire-burned, nameless and unable to sign for Plate 4409"
+      "status": "sitting in the cinders at the dead siding, burned and nameless, Plate 4409 still undelivered in Dray's book."
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "walking his column north with forty names and forty-one bodies chalked on the slate"
+      "status": "leading forty-one bodies north toward an unlogged lamp, having chalked Beck as body forty-one with no name beside it."
     },
     {
       "name": "Jyn",
@@ -392,24 +392,42 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "at the switch stand, points left as they fell, nothing written, name still off the act"
+      "status": "at the switch stand, lamp low, having thrown nothing and recorded nothing as the column passed."
+    },
+    {
+      "name": "Harl",
+      "pronouns": "he/him",
+      "role": "old Marrow Cut yard rider, one of Trask's forty",
+      "wants": "a bunk and to outlast his cough to the thaw",
+      "flaw": "hides how far gone his chest is so no one leaves him behind, so no one knows he's dying until he already has",
+      "status": ""
+    },
+    {
+      "name": "Merrit",
+      "pronouns": "she/her",
+      "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
+      "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
+      "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
+      "status": ""
+    },
+    {
+      "name": "Kellow",
+      "pronouns": "she/her",
+      "role": "Marrow Cut yard rider, one of Trask's forty",
+      "wants": "a counted bunk before the cold",
+      "flaw": "says the hard thing out loud to people who can't act on it",
+      "status": ""
     }
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
-    "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
-    "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat.",
-    "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
-    "Beck carries a pine block with Tobin’s true name cut into it, hidden in his coat.",
-    "an unknown person lifted and dropped the Relay Thirteen yard door latch during the night; their identity and intent are unknown"
+    "an unknown person lifted and dropped the Relay Thirteen yard door latch during the night; their identity and intent are unknown",
+    "Forty names on Trask's slate against forty-one bodies in the column — a count the checker will hold.",
+    "Coffey's consolidation is dissolving the Interior's off-schedule stops, and Sorrel Tank's fixed lights have already been pulled.",
+    "The pine block cut with Tobin's true name lies unclaimed on the rail at the dead siding behind them.",
+    "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and where the sweep's people are."
   ],
   "facts": [
-    "Fenn's line-trust clearance and spotless record are forfeit; her badge will be pulled by Kettering.",
-    "A printed Ansel Rusk card for plate 4409 rides north with Adisa Bale's coast puller to Kettering.",
-    "The blank rig remains locked in Culvert Nine's jaw as unclaimed Anza salvage with its hand lamp burning.",
-    "Voss burned his coat and stubs, erasing the only record of every name he ever sold, then walked nameless into the drift past the unknown rig on Spur Seven-Eleven.",
-    "Coombs logged four warm bodies—Neve, Ferry, Nix, and himself—on a thermal slip as departures; Coffey took the dead sick woman south as recovery.",
-    "Coombs retained an unburned stub bearing his true given name and a plate number, proof of a sale he believed was ash.",
     "The unknown rig’s sealed factory cooler began ticking as it moved north up the ore spur, its self-heating cell trigger live with no crew box light or ramp down.",
     "At Kettering remand hall, the coast puller delivered Ansel Rusk’s unsigned plate-4409 card and left without signing; the requisition drum then printed Ansel Rusk as live crew with no hand at the keys, and a second card began to rise.",
     "Relay Twelve is dark and off-network for winter after Sim pulled the main link and Bram threw the points by hand; Ondine removed the “NO REPLY” strip and cut a fifth mark into the doorframe.",
@@ -443,7 +461,13 @@
     "The rig's sealed factory cooler carries a live, self-heating cell ticking beneath the deck with no crew able to open it.",
     "Trask's column departed Spur Seven-Eleven north with forty riders and Amil as blank stock; Trask's slate reads forty, excluding Beck.",
     "Beck turned down Mott's four washers and coast chit at Relay Thirteen's gate and left Gant's proved bunk unclaimed.",
-    "The rig is heading to Marrow Cut, whose ramp light has burned green for nine days with no node answering."
+    "The rig is heading to Marrow Cut, whose ramp light has burned green for nine days with no node answering.",
+    "Beck dropped the pine block cut with Tobin's true name onto the rail at the dead siding; it lies unclaimed between the steel lines.",
+    "Plate 4409 remains sold to Calder Voss but undelivered in Dray's shut book, its receiver line blank and unclaimed by anyone.",
+    "Trask's column departed the dead siding as forty-one bodies: forty named riders plus Beck, who wears a chalk dash on his collar and carries no plate, card, or name.",
+    "Calder Voss remains at the dead siding in the ash, burned, wire-marked, nameless, and without any counterfoils or stubs to prove the names he once sold.",
+    "The brakeless ghost rig wrecked against the concrete buffer; its sealed factory cooler and live self-heating cell remain inside the wreckage, unopened and unclaimed.",
+    "Jyn stood at the switch stand with her lamp low, threw no points, wrote nothing down, and let forty-one people pass without her name touching the act."
   ],
   "arcs": [
     {
@@ -1203,32 +1227,64 @@
         "Riding loose in the sealed boxcar, Beck pried up a deck plate and found the factory cooler's self-heating cell ticking toward a red line stenciled TRIP, while the rig blew straight past Marrow Cut's ninth-day green ramp light and refused to brake. Calder Voss, the only man aboard who knew how the rig thought, sat wired hand-to-port in the locked crew box ahead, unable to move or be heard. The needle kissed TRIP and heat punched up through the deck as Beck pressed the pine block to the viewport slot and screamed Tobin's name and Plate 4409.",
         "Trask halted his column of forty at the dead switch, but Jyn refused to throw the points without a written order off a logged board, and the sealed rig came roaring down the main with no brake. Beck inside jammed the pine block against the receiver and screamed Tobin's name, the points dropped on their own, and the rig swung onto the dead siding just as the self-heating cell hit trigger temperature. The forty are safe in the ditch, but Beck is sealed in a cooking boxcar with the cell at white heat and no way out.",
         "Beck crawled out of the cooking boxcar, crossed the roof to the crew box, and learned from Voss that the rig is keyed to Plate 4409—sold by Dray eleven months ago and never delivered. He spoke Tobin's true name at the cab's reader, the rig accepted the plate, the crew-box port blew open, and Voss dumped the self-heating cell just before it hit trigger temperature. But Dray cut the brake line before the sale, so the rig is still running brakeless down the dead siding toward a concrete buffer, with Beck on the cab, Voss at the open port, and Trask's column of forty waiting in the ditch.",
-        "Beck and Calder Voss jumped from the brakeless rig onto the cinder shoulder seconds before it slammed into the concrete buffer at the end of the dead siding, destroying the boxcar and crew box. Dray arrives from Marrow Cut with his book and rules that Plate 4409 was sold to Voss but never delivered, so only Voss can claim it, while Trask demands Beck be counted as forty-one or his column of forty riders stays in the ditch."
+        "Beck and Calder Voss jumped from the brakeless rig onto the cinder shoulder seconds before it slammed into the concrete buffer at the end of the dead siding, destroying the boxcar and crew box. Dray arrives from Marrow Cut with his book and rules that Plate 4409 was sold to Voss but never delivered, so only Voss can claim it, while Trask demands Beck be counted as forty-one or his column of forty riders stays in the ditch.",
+        "Beck refused to sign for Plate 4409, rejecting Dray's claim that only buyer Calder Voss could take it, and instead dropped the pine block carved with Tobin's true name onto the rail between the steel lines. He walked to Trask's column and was counted as a nameless forty-first body with a chalk dash on his collar while Trask's forty riders walked north past Jyn's unthrown switch toward an approaching lamp; Voss stayed burned and nameless in the ash, and the rig's wreck smoldered with its live, unopened cell still inside."
       ],
+      "summary": "Beck rode north in a sealed boxcar with Voss wired in the crew box and a ticking self-heating cell beneath him, forcing the rig onto a dead siding before jumping clear at the buffer. Dray ruled Plate 4409 undelivered and claimable only by Voss; Trask demanded Beck be counted as a forty-first body or left behind. Beck dropped Tobin's named pine block on the rail, joining Trask's column as an unlogged body with only a chalk mark. Forty-one bodies walk north under an unlogged lamp; Voss stays burned and nameless in the ash, and the rig's live cell remains sealed in the wreck.",
+      "isClosed": true,
+      "firstChapter": 102
+    },
+    {
+      "title": "Plate-Heat",
+      "question": "When the cold kills one of the forty at the last gate, will the living spend the dead man's name — pin it on the nameless boy and hide the body — to carry the rest through, or set him down and freeze?",
+      "goal": "Marched to a consolidation gate that reads plate-heat and passes only the living, Trask's column loses old Harl to the cold on the final grade; to keep forty fed through winter they warm a dead man's plate on Beck's chest, pass the nameless boy under Harl's name, and bury Harl without a mark. It ends with the gate logged clean and the column fed, Harl owed and unlogged, and Merrit's stop kept on a lie Coffey's sweep will one day read.",
+      "author": "baidu/ernie-5.5-flash-preview:free",
+      "plan": [
+        {
+          "title": "The Lamp Off the Rail",
+          "summary": "Coming up the last grade to Sorrel Tank — its fixed lights pulled for Coffey's consolidation sweep — the column meets Merrit's hand lamp swinging toward them off the rail, and she warns that her gate reads plate-heat (a plate wired at the sternum reads warm only over a living chest) and will turn back forty names against forty-one bodies, while old Harl at the rear folds his bloody glove and says nothing."
+        },
+        {
+          "title": "Forty Names",
+          "summary": "In the lee of the tank Harl sits down and dies, and Merrit's lamp finds the cold plate — but the arithmetic hands them a monstrous gift, a dead man's name still on the slate and a warm slot the reader will fill, and Beck, unread by any plate, picks up Harl's still-warm plate and holds it to his own chest while Trask refuses to spend a chalked man's death on a lie."
+        },
+        {
+          "title": "A Dead Man's Name",
+          "summary": "Around the body the plan sets — warm Harl's plate on a living chest, pin it on Beck so the reader logs the boy as Harl, hide the man before the gate — and the price lands on people: Beck will need a rider pressed to his side the whole crossing to keep the heat in, Trask must let a nameless boy wear one of his own chalked names, and Merrit must choose whether to see the lie that keeps her stop alive."
+        },
+        {
+          "title": "No Breath-Fog",
+          "summary": "On the crossing Beck walks with Harl's plate wired warm under his coat and a rider clamped to his side, the reader logging warm plates one by one until its clerk marks that \"Harl\" throws no fog of breath — and Trask breaks the rule he has kept all his life by chalking a fresh dash on Harl's empty collar and calling the dead man's name aloud over the boy to hold the count."
+        },
+        {
+          "title": "The Clean Count",
+          "summary": "At the reader, Merrit's hand on the log, she strikes Harl's death from the record and enters Beck as Harl, warm and living, to save her stop and the forty — making herself a liar to Coffey and turning Harl into an unlogged departure the sweep will one day read as the discrepancy that unravels every kept stop on the line — and the gate goes green and the column is logged fed through winter."
+        },
+        {
+          "title": "The Line Reopens",
+          "summary": "Inside Sorrel Tank they cairn Harl out of coal-slag where no reader looks, a rider who knew him thanks \"Harl\" for an old kindness and Beck cannot correct him, and Merrit's lamp turns north as Coffey's auditor comes down the reopened line to count the newly kept stop — the sweep will now route its consolidated cargo through the gate Beck stands behind, and the first thing it sends is a sealed rig no reader can call warm or cold."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 102
+      "firstChapter": 107
     }
   ],
   "chapter": {
-    "arc": 18,
-    "number": 106,
-    "title": "The Letter",
+    "arc": 19,
+    "number": 107,
+    "title": "The Lamp Off the Rail",
     "beats": [
-      "Beck steps out of the cinders toward Dray's open book to sign for Plate 4409, but Dray blocks him with the letter of the bargain—sold to Calder Voss and undelivered, so only Voss can receive it—while Trask raises his chalk over the slate and calls Beck an uncounted forty-one.",
-      "Beck argues that Tobin carried the plate wired to his sternum before Dray ever sold it and that he speaks Tobin's true name, but Dray replies that the reader is buried under wreckage and his shut book is the only law that stands.",
-      "Voss cuts in from the ash, dry and sharp: he bought a ghost plate and ghosts don't sign, so Beck cannot claim it through him, and Beck realizes accepting the plate means having his own name wired to a sternum like Tobin's and Halla's, logged and sellable.",
-      "Beck looks at Trask's forty riders frozen in the ditch between rock and rail, waiting to be counted, and at Voss, who burned his coat to erase every name he ever sold, and decides being blank is better than being owned.",
-      "Beck opens his fist, drops the pine block with Tobin's true name cut into it onto the rail between the steel lines, and turns his back on Dray's book.",
-      "Beck steps into Trask's column as the uncounted forty-first; Trask stares at his slate, then marks forty-one not as a name but as a body because his own rule won't let him leave a count unfinished, and the column begins north with forty names and one nameless boy."
+      "On the last grade in full dark, the column climbs toward Sorrel Tank — a black shape where the node's fixed lights should burn, pulled for Coffey's consolidation sweep — Trask counting his forty at the head with chalk in his fist, Beck's chalk-dashed collar buried in the middle, and old Harl at the very rear folding a blood-soaked glove in on itself; a hand lamp swings off the rail ahead and a woman's voice orders them to stand where they are.",
+      "The woman comes down the rail bed with her lamp — Merrit, keeper of Sorrel Tank's reading gate for the sweep — and walks the halted line with a dry, needling tongue, counting bodies aloud the way the gate will count them; she reaches the end of the column, marks forty-one, and tells Trask his slate carries forty names while her gate passes only what it can match.",
+      "Trask sets his feet and holds up the chalk — a man he marks exists, that is his whole law and the only one that's kept forty people fed — and Merrit lays out the reader: the reading gate reads plate-heat, the yard plate wired at each rider's sternum, and it opens a body through only when the plate reads warm over a living chest that answers the name on the slate; she swings the lamp to Beck and finds a bare collar, a chalk dash, and no plate to read at all.",
+      "The trap closes: forty plates will read warm and answer, and the forty-first body offers the gate nothing to read, so Merrit means to walk the forty through and leave the extra standing out in the cold — one clean count is the only thing keeping Sorrel Tank off Coffey's dissolve-list, and one unread body is the discrepancy that erases the stop; Trask will not leave a boy he has not yet named to freeze on the rail.",
+      "At the rear Harl's cough folds him against the tank's cold flank; he wipes the glove, tucks the blood out of sight, and waves off the hand that reaches for him — hiding how far gone his chest is so no one counts him out — while Merrit's lamp drifts back down the line and stops on the plate at his sternum, reading thin and gray.",
+      "Merrit names her terms — the gate cycles once, the forty pass as forty, the unread body stays behind — then turns to wake the reader, her lamp swinging back a last time to find Harl's plate gone grayer still; the column stands caught between a boy the gate cannot read and an old man the cold is quietly reading on their behalf."
     ],
     "events": [
-      "Beck steps toward Dray's book to sign for Plate 4409, but Dray blocks him under the letter of the bargain—sold to Voss and undelivered—while Trask demands Beck be marked as an uncounted forty-one or the column of forty riders leaves without him.",
-      "Beck argues that Tobin's prior possession and spoken name should claim Plate 4409, but Dray insists the reader is buried under wreckage and his shut book is the only law, while Trask threatens to chalk Beck as an uncounted forty-one and leave him in the ditch.",
-      "Voss, from the cinders, tells Beck a ghost can't sign and that he burned the last proof of his own name, so the plate can't pass through him — and Beck understands that claiming Plate 4409 means his own name bolted to his sternum and sellable in Dray's book, as the wreck's sealed cooler ticks faster underfoot and Trask shouts for an answer.",
-      "Beck decides to remain nameless rather than sign for Plate 4409 and become a sellable entry in Dray's book.",
-      "Beck drops Tobin's true name onto the rail between the steel lines, turns his back on Dray's book, and takes his place at the head of Trask's column as an uncounted body.",
-      "Trask marked Beck on the slate as a body with no name, chalked him forty-one, and walked the column north toward Marrow Cut, where an unknown hand lamp came down the grade to meet them."
+      "Trask's column climbs the dark final grade to a lightless Sorrel Tank, Trask chalking his forty at the head with Beck unplated in the middle and Harl hiding his bloody glove at the rear, until a hand lamp swings off the rail and a woman's voice orders them to stand."
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 397133,
-  "passages": 662,
+  "words": 397820,
+  "passages": 663,
   "arcs": [
     {
       "number": 1,
@@ -110,6 +110,12 @@
       "title": "The Throat and the Block",
       "author": "nemotron-3.5-super-vl",
       "firstChapter": 102
+    },
+    {
+      "number": 19,
+      "title": "Plate-Heat",
+      "author": "ernie-5.5-flash-preview",
+      "firstChapter": 107
     }
   ],
   "chapters": [
@@ -854,6 +860,13 @@
       "title": "The Letter",
       "words": 3292,
       "passages": 6
+    },
+    {
+      "number": 107,
+      "numeral": "CVII",
+      "title": "The Lamp Off the Rail",
+      "words": 687,
+      "passages": 1
     }
   ]
 }
