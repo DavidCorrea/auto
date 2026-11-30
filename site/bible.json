@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "ANZ-MECH-112 badge discarded, no name on any board, stepping onto the siding at Relay Fifteen"
+      "status": "southbound on foot along the culvert line, no card, no badge, no name on any board, a crossing lamp tracking her from the ditch"
     },
     {
       "name": "Kass",
@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "logged as Toll on the boss's slate, riding north on the eight-hundred"
+      "status": "chalked as Toll, logged and riding north on the eight-hundred, spoke up for Rhea as the one who walked on"
     },
     {
       "name": "Gale",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "gone off the siding into the dark toward the culvert line, carrying Rhea's two blank cards"
+      "status": "gone north up the culvert line with Rhea's two blank cards"
     }
   ],
   "threads": [
@@ -1086,7 +1086,8 @@
       "The hand-gang boss laid out his two chalk lines — a name for a warm logged bunk north, or \"no name given\" on thin paper held till the morning bell — and Rhea named the arithmetic out loud, that the chalk line is how a name gets back onto the boards she just burned hers off of, while Pike stared at the slate like it was a bunk.",
       "Pike takes the name Toll on the boss's slate while Rook's hand rests on the far door latch, ready to open it into the siding dark.",
       "Rook snatched Rhea's two blank cards out of the ash and escaped out the far door into the siding dark, the boss chalked the count down to two and refused to chase, then turned his lamp and his slate on Rhea as the last warm body in the cooling boxcar.",
-      "Rhea discards her ANZ-MECH-112 badge, refuses to give her name, and prepares to step onto the siding as “no name given.”"
+      "Rhea discards her ANZ-MECH-112 badge, refuses to give her name, and prepares to step onto the siding as “no name given.”",
+      "Rhea steps off the sealed boxcar onto the siding with no cards, no badge and no name on any line, walks south up the culvert line toward Vetch Gap, and finds her own thin-paper description already relayed ahead of her by wire to a lamp waiting at the plank crossing."
     ]
   }
 }
