@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "inside Sorrel Tank's gate, logged warm as \"Harl,\" Harl's copper still wired to his chest"
+      "status": "last body in the slot at Sorrel Tank, Harl's copper cooling on his chest"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "at the gate lever, her mouth on the record, her stop kept"
+      "status": "Sorrel Tank gate, slate written HARL warm/living in her own hand, torn tape in her coat pocket"
     },
     {
       "name": "Kellow",
@@ -1306,7 +1306,8 @@
     "events": [
       "Merrit threw the gate lever, tore the spooling log strip from the housing to stop the unattended jaw from finishing its unmatched count, and Rudd warned that tearing the paper doesn't tear the wire — a nameless discrepancy is already on Kettering's desk — as the trolley reset and began printing again.",
       "Rudd laid Merrit's cold paddle in the reading jaw to stall the count and refused to cut the numbered wire seal or write Beck in by hand — calling it precisely the fraud Coffey's sweep hunts — until the wheel-song of the desk's handless reader came up the grade from the south.",
-      "Trask laid Harl's cut collar against the bank window so the chalk dash read as a manual notch with no seal broken and no ink used, and Merrit struck Harl's death-line from her slate and wrote Beck in as \"Harl, warm, living, this hand,\" saying the dead man's name over the living boy as the handless reader's headlight came over the crest."
+      "Trask laid Harl's cut collar against the bank window so the chalk dash read as a manual notch with no seal broken and no ink used, and Merrit struck Harl's death-line from her slate and wrote Beck in as \"Harl, warm, living, this hand,\" saying the dead man's name over the living boy as the handless reader's headlight came over the crest.",
+      "Rudd read the chalk dash in Harl's collar as a manual notch, raised the bank to an even forty so the window held green and the bar lifted, and the thirty-nine surged through while the handless trolley's jaw chattered over the cutter's blank plate and printed an unmatched line reading forty-one."
     ]
   }
 }
