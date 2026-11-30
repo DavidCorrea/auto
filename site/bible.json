@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "blank cutter, blank plate, disc at wrist, standing as witness one"
+      "status": "dragged off weigh plate by Trask's cord, coat torn, now on cold steel at plate's edge; nameless blank cutter with disc at wrist"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on weigh plate at Spur Seven-Eleven, silent, pine block with Tobin's true name against chest, cycle at pulse 24 of 40"
+      "status": "on weigh plate holding Amil's torn coat, pine block with Tobin's true name still against sternum, left behind as rig departs"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "on weigh plate beside Beck, hands ruined and useless, unable to work lever"
+      "status": "scrambled into rig's crew box via rising ramp, blackened hands hooked on override, inside as rig rolls north"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at plate's edge with Amil (witness one) and Mara Venn (witness two), demanding the name be spoken"
+      "status": "holding cord on plate steel, count at thirty-two of forty (second stage, double speed), column disordered with one rider down"
     }
   ],
   "threads": [
@@ -1182,7 +1182,8 @@
       "Voss steps onto the weigh plate, triggering the live-weight sensor; he explains the plate reads heat and pulse like the Vetch Gap scale, requiring forty pulses (about two minutes) of sustained live weight to drop and seal the ramp.",
       "Voss works the rig's cruel arithmetic out loud — the plate needs forty stone of live weight held through forty fresh pulses, more than he and Beck can supply, and because it sits on the ramp's hinge line whoever holds it down can't board — while Trask's column reaches the last flat and he quietly restarts his count at one.",
       "Two riders break from Trask's column to seize the pine block, but Beck stands his ground on the weigh plate and declares that anyone stepping on it becomes live weight logged to the rig — off Trask's board and count. The riders recognize the rule, abort, and rejoin the column; the amber light quickens and the ramp drops further as the cycle advances to pulse ten.",
-      "Trask brings Amil and Mara Venn as witnesses and demands Beck speak Tobin's true name aloud, which would force Amil to cut it despite having no letters left; Beck refuses, losing precious seconds as the cycle continues toward the twentieth pulse with the plate still six stone short."
+      "Trask brings Amil and Mara Venn as witnesses and demands Beck speak Tobin's true name aloud, which would force Amil to cut it despite having no letters left; Beck refuses, losing precious seconds as the cycle continues toward the twentieth pulse with the plate still six stone short.",
+      "Amil steps onto the weigh plate to provide the missing weight, the amber surges green, Trask hauls the cord and pulls Amil off the plate as a knot slips and a rider falls, Trask restarts the count at one while the cell enters second stage and the ramp begins to rise, Voss scrambles into the crew box, and the sealed rig rolls north with Beck and Amil left on the spur."
     ]
   }
 }
