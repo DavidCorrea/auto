@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "second three at Sorrel Tank slot, Harl's copper warm under Kellow's coat, chalk dash on collar"
+      "status": "alone in Sorrel Tank's reading slot with Kellow clamped to his side, last plate to read, one cycle left in the bank"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank reading gate, out of cycles, file walking to the slot"
+      "status": "at the gate lever with one empty line on her slate and her pencil not down"
     },
     {
       "name": "Kellow",
@@ -425,6 +425,14 @@
       "wants": "a counted bunk before the cold",
       "flaw": "warmed himself at Harl's fire for three winters and now can't look at or speak about what's being done with the man",
       "status": "out of the pump shed holding Harl's cut collar, still silent, still not looking at the plate"
+    },
+    {
+      "name": "Rudd",
+      "pronouns": "he/him",
+      "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
+      "wants": "to get the column read and his hands back before the cold takes the ends of them",
+      "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
+      "status": ""
     }
   ],
   "threads": [
@@ -1296,7 +1304,8 @@
       "Trask breaks the rule he has kept his whole life: he takes Harl's collar, chalks a fresh dash on it, presses his hand flat to the copper on Beck's chest and calls the dead man's name aloud over the boy — the cutter's hand moves to take it, Merrit's mouth echoes it onto the empty line, and the green floods back — while north, at the top of the grade, the sweep's cold reader stops square over the same plate with no hand on it, come to read it a second time."
     ],
     "events": [
-      "Out of cycles, Merrit stopped waiting for a name, waved Trask's forty-one to the reading slot at a walk, and put Kellow and Beck into the second three with the gray plate warming between their chests — as the sweep's mounted reader came over the grade behind them and stood still."
+      "Out of cycles, Merrit stopped waiting for a name, waved Trask's forty-one to the reading slot at a walk, and put Kellow and Beck into the second three with the gray plate warming between their chests — as the sweep's mounted reader came over the grade behind them and stood still.",
+      "Merrit waved the file through the reading slot and Rudd read thirty-nine plates warm, spending the bank down to its last cycle, until only Beck and Kellow stood at the slot with Harl's warming copper between them."
     ]
   }
 }
