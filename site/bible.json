@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "northbound lowboy at standpipe mile 40, brake line failing, drum printing HALLA SIM cards, headlight closing behind"
+      "status": "at Vetch Gap turnout in lowboy cab, brake line failing, barred from signing drum, watching Ivo strapped as drum hand"
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "Vetch Gap apron ice, holding a void-copy receipt, no name on any sheet"
+      "status": "on apron ice with Halla Sim, holding receipt naming Ivo as drum hand, no name on any sheet"
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "Vetch Gap apron ice, spoke for the first time (\"That's not mine\"), vouch box empty"
+      "status": "on apron ice, vouch box clamped, first words spoken (\"That's not mine\"), no node or count given"
     },
     {
       "name": "Cira",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "gate shut, slate blank, sixty-five kilos light and refusing his own plate"
+      "status": "at scale head, column full (Rhea hand, Ivo hand, Silt points), struck Ines's mark"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "Vetch Gap scale plate, chalk mark struck, holding the barrier up, clinic left empty"
+      "status": "holding barrier up on scale plate at Vetch Gap, trading her chalked slot for northbound clearance"
     },
     {
       "name": "Starling",
@@ -328,7 +328,7 @@
       "role": "coast-roster walker/trader",
       "wants": "a winter bunk draw on the board before the bell",
       "flaw": "treats every name as cargo and every person as a transaction, so she can't carry a name without calculating its weight",
-      "status": "on Vetch Gap apron ice, coast-roster walker with slate and burned name-stub for Miko, enforcing Halla's draw onto southbound rig"
+      "status": "on apron with slate, coast-roster draw for Halla Sim valid, Anza board closed"
     },
     {
       "name": "Hob Rill",
@@ -1018,7 +1018,8 @@
     "events": [
       "Sabra Dunn claims Halla Sim's printed name as a valid coast-roster bunk draw, produces a burned name-stub proving Miko's real identity and that Anza's board is closed, and demands Halla board the southbound rig while the ramp seals; Halla stays silent.",
       "Halla refuses to give her node or count, so Miko writes Halla Sim on a blank card and feeds the northbound drum's crew slot, which accepts the live name, voids the copy, and prints a receipt assigning the berth to Ivo as drum hand.",
-      "Ines refused Calloway's chalked hand slot and bought it struck by standing as live weight on the scale plate, holding the barrier up while the northbound cleared — and the drum had already filled the column with her brother's name."
+      "Ines refused Calloway's chalked hand slot and bought it struck by standing as live weight on the scale plate, holding the barrier up while the northbound cleared — and the drum had already filled the column with her brother's name.",
+      "Rhea arrives at Vetch Gap with the failing-brake lowboy and watches line-hands strap her brother Ivo into the drum's resonator housing as the live drum hand, the receipt having named him; she cannot sign the drum herself due to her barred status."
     ]
   }
 }
