@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "in cab, watched the exchange, did the weight math, sees Ines turn toward the culvert"
+      "status": "on Vetch Gap weigh-deck, slate updated with live-weight arithmetic, 42 minutes to sheet-shut"
     },
     {
       "name": "Eb Calloway",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "holding barrier down, enforcing Gap rule (full weight or Kettering doors stay shut), chalk capped, 47 minutes on the clock"
+      "status": "in gatehouse, barrier down, holding to rate sheet"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "at Vetch Gap gatehouse, way-bill pocketed, brother in southbound crew box seat seven, clinic bunk waiting, 47 minutes until sheet shuts, walking toward meltwater culvert"
+      "status": "at culvert edge, way-bill in pocket"
     },
     {
       "name": "Starling",
@@ -977,7 +977,8 @@
     "events": [
       "Dessa Lund's rig weighs in at 38,700 kilos at Vetch Gap — 3,300 short of the 42,000 winter minimum — and Eb Calloway drops the barrier, chalks her plate, and starts the hour.",
       "Ines Marrow arrives demanding her brother be added to the southbound way-bill, but Calloway refuses — the rig is 3,300 kilos short of the 42,000 minimum, and a name only rides free behind full weight; the crew box with her brother in seat seven adds just over 1,000 kilos, still leaving them 2,000 short; with 47 minutes until the sheet shuts, Ines realizes she's short too and her brother is stuck breathing in a crew box that can't roll.",
-      "Rhea discovers the deferred ANZ R-11 cell in Ivo's respirator is going runaway — pressure climbing, thermal delta rising — giving them twelve to fourteen hours before it cooks his chest, and the only bench that can cut it out is Ines Marrow's clinic at Vetch Gap, three hundred miles south on a dark ore line."
+      "Rhea discovers the deferred ANZ R-11 cell in Ivo's respirator is going runaway — pressure climbing, thermal delta rising — giving them twelve to fourteen hours before it cooks his chest, and the only bench that can cut it out is Ines Marrow's clinic at Vetch Gap, three hundred miles south on a dark ore line.",
+      "Dessa Lund tallies the live weight available on the Vetch Gap platform — 380 kilos across five people — and calculates that even with every body on the scale, the rig remains 2,920 kilos short of the 42,000-kilo toll with forty-two minutes until the rate sheet shuts."
     ]
   }
 }
