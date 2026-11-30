@@ -192,7 +192,7 @@
       "role": "Kettering oh-eight-hundred hauler driver",
       "wants": "eleven cans against the queue entry and a clean run closed before the cold",
       "flaw": "reads a deck by its slate and cannot see an empty apron",
-      "status": "Relay Twelve switch stand throat, pry bar on his shoulder, looking down the stub toward the cinder spur pit"
+      "status": "at Relay Twelve shop approach, coat loaded with rig salvage (protein bricks, medical kit, tools, tarred line), slate abandoned on cinder spur, pry bar on shoulder, eleven-count closed by hand not slate"
     },
     {
       "name": "Marshal Coffey",
@@ -277,11 +277,11 @@
   ],
   "threads": [
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
-    "The line has printed Ansel Rusk's name at two nodes (Relay Nine and Culvert Nine) with conflicting statuses — claimed as living crew at Relay Nine, flagged contested with File 2244 active at Culvert Nine — and an unknown rig approaches from the north on the ore stub.",
     "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
     "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
-    "The requisition drum is printing Ansel Rusk as live crew with no hand at the keys, and a driverless rig with a live self-heating cell is running north up the ore spur toward Relay Twelve, answering no channel — a node that has never once answered the line."
+    "The requisition drum is printing Ansel Rusk as live crew with no hand at the keys, and a driverless rig with a live self-heating cell is running north up the ore spur toward Relay Twelve, answering no channel — a node that has never once answered the line.",
+    "The abandoned slate on the cinder spur still holds an unclosed line — ONE MORE MOUTH. NO NAME GIVEN. FIVE ON THE NODE. TEN DAYS — and the wind may flip its pages again before the thaw."
   ],
   "facts": [
     "A plate-less ghost rig ran past Marrow Cut toward Culvert Nine and vanished down the spur with no crew box light.",
@@ -905,7 +905,8 @@
     "events": [
       "At first light Ondine counted Relay Twelve's four shelves onto a ten-day ration for five mouths, forbade anyone leaving or walking, ruled the nameless burned man stays and fed him from Tavis's mug without asking his name, then cut a fifth mark in the doorframe with no letter beside it and went running when Teague started calling for her at the switch stand.",
       "Teague cut Bram's sleeve out of the point machine's boot and splinted his broken right arm to a bench batten, Bram kept the shredded sleeve instead of burning it, and the freed points crept off their seat to sit between the two lines with a bent rod run nothing on the node can straighten before spring.",
-      "Teague can't log the burned man — the tallow-hard palms won't close on a pencil or press a thumb pad — the offered name \"Tavis\" is a dead loader's and gets withdrawn, so the man settles into being no one, then tells Teague the cooking rig's kit in the pit comes to eleven cans, and Teague's slate chimes open a new line behind him."
+      "Teague can't log the burned man — the tallow-hard palms won't close on a pencil or press a thumb pad — the offered name \"Tavis\" is a dead loader's and gets withdrawn, so the man settles into being no one, then tells Teague the cooking rig's kit in the pit comes to eleven cans, and Teague's slate chimes open a new line behind him.",
+      "Teague hauls the dead rig's scattered kit from the cinder spur pit — tarred line, tools, protein bricks, condensate, medical kit — tallying eleven loads against the eleven cans his slate promised, and leaves the slate face-up on the concrete, unclosed, walking back to the dark node with the real count in his coat."
     ]
   }
 }
