@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "pinned under the drum, gray, breathing shallow or not at all"
+      "status": "still pinned under the dead requisition drum, breathing shallow, with their name half-printed in the gears."
     },
     {
       "name": "Gale",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "lost the cell, grabbing for Rhea's seed card in the dark"
+      "status": "palm burned by Rhea's seed card, driven back against the boxcar wall, denied the dead cell."
     }
   ],
   "threads": [
@@ -1060,7 +1060,8 @@
       "chapterSummaries": [
         "Gale the brake-hand opened the sealed lead boxcar on the empty southbound coal rake and found it warm, empty of the four crates on his slate, and holding a requisition drum printing RHEA with no hand at the keys. Rhea matched the print to the void card in her pocket, which was blistering and smoking as the drum raised a second blank in its throat. Gale shut the door on the ticking and told her to jump to the gondolas or ride, because he isn't stopping before the yard.",
         "Gale found the requisition drum printing Rhea's name with no hand at the keys, took her cards as \"yard stores,\" and walked forward to the brake wheel. A stowaway, Pike, climbed out of the brake-line trough and fed their own slate to the drum, which locked a crushing weight to their body and now pins them to the deck. The cell stutters out a PIKE card every few minutes from a shrinking tray of blanks, and Gale's seal wire carries a round thumb-bite no hand of his made.",
-        "Gale sealed Rhea, Pike, and the requisition drum inside the lead boxcar as \"yard stores\" and rode on with the lockout set, refusing any stop before the yard. Pike explained the drum copies a seed card and locks a name as live weight on the third strike; Rhea smashed the cell window and burned the third RHEA card in the clear tallow, jamming the printer and stopping its tick, but strike two left her heavy, her void-card seed still smokes in her pocket, and the yard claw is opening. The chapter ends with the plum-thumb seal on the door turning from the outside."
+        "Gale sealed Rhea, Pike, and the requisition drum inside the lead boxcar as \"yard stores\" and rode on with the lockout set, refusing any stop before the yard. Pike explained the drum copies a seed card and locks a name as live weight on the third strike; Rhea smashed the cell window and burned the third RHEA card in the clear tallow, jamming the printer and stopping its tick, but strike two left her heavy, her void-card seed still smokes in her pocket, and the yard claw is opening. The chapter ends with the plum-thumb seal on the door turning from the outside.",
+        "On the runaway boxcar, Rhea grounded the loose self-heating cell through the steel frame into the rail, dumping its charge and killing the tick — but the seed card still carried her name as live weight, and Gale cut the car loose to roll into the sodium-lit yard. Rook, robbed of the dead cell, went for the burning card in Rhea's pocket as the yard's sorting claw came up on the lights."
       ],
       "summary": "",
       "isClosed": false,
@@ -1069,23 +1070,18 @@
   ],
   "chapter": {
     "arc": 15,
-    "number": 90,
-    "title": "Cell Chamber",
+    "number": 91,
+    "title": "Burn the Copy",
     "beats": [
-      "The plum-thumb seal turns the rest of the way and a scavenger in wired goggles rolls in off the brake line, a pry bar already seated in the drum's frame; they set that crimp two cars back to keep the drum's cooking cell for their dead relay and want the cell, not Rhea — and they tell her the cell's near cooked dry, and a dry cell doesn't quit, it lets go all at once.",
-      "Rhea reads the machine the way she'd read a knocking pump: the print gears are sheared dead, but the self-heating cell behind the broken glass is still cooking, its lead frame too hot to hold; she works out loud that it can't be switched off, only run to empty, and that a full dump will strike whatever card still carries the seed, drum or no drum — then her hip pocket goes hot, the void card answering.",
-      "Gale hammers the hasp from the catwalk, having felt the car ride light then heavy and heard the cell, and shouts no stop before the yard, the claw's set to sort by the card in her hand, and if she can't kill the cell he'll cut the car loose on the grade; the scavenger jams the pry bar through the hasp so no one can shut them in, and rows of gantry lights come up down the line.",
-      "The scavenger levers the cell up out of its cradle to carry it off, and the second it clears the drum it swings off the drum and onto the nearest seed — Rhea — starting the third strike with no print head at all; her legs go heavy as wet sand and the two RHEA cards in her pocket stiffen to sheet steel while the loose cell's tick climbs into a whine synced to her pulse.",
-      "She can't out-carry a locked card in a sealed car, so she stalls the scavenger with sass, gets one hand on the cell's terminals and the other on the steel pry bar, and remembers a freight frame is bonded to the rail through its trucks — one place to send a whole charge that isn't her body — as the whine peaks and the cell readies to dump on its own.",
-      "Rhea clamps the pry bar across the cell's terminals and jams its far end into the frame, grounding the cell into the rail; it dumps its whole charge in one blue flash that browns out the boxcar, the strike fizzles to nothing, the ticking stops for good, and the heaviness eases but doesn't lift — the seed's still in her pocket — as up front Gale throws the uncoupling lever, the car lurches loose toward the yard lights, and in the dark the scavenger, robbed of a winter's heat, comes for her wrench."
+      "Rhea can't out-wrestle Rook on a stiff leg and a scorched right hand, so she jams the hot seed card flat against Rook's grabbing palm; Rook recoils with a curse and she wrenches free, shoving the dead drum between them and reading it fast — the cell is gone, dumped to the rail, but the tallow bed under the print throat is still molten-clear from the cook, and a half-risen PIKE card is choked in the sheared gears.",
+      "She works out the only fire left in the car: the drum prints by pressing a card down into tallow the cell keeps melted, and the tallow takes the name and lifts the card as the next strike — so if she feeds her seed into that cooling bed it chars and there's nothing left to copy, but the tallow is going cloudy and solid at the rim and she gets one throw before the claw reads the card in her hand and drags the whole car to the scrap track as live weight.",
+      "Pike rouses at the stink of hot tallow and sees their own card climbing in the throat — the third strike, the name that finally sets them down on a board — and rasps at Rhea to hands off, that a name carved in a rail ledger beats the one they're carrying now, which is none, and that she's not the only one who gets to stop being nobody tonight.",
+      "Rhea makes the call for herself: she feeds her void card into the clear tallow and forces the sheared gears to bite it, and the card chars and the throat seizes — the same crush of hot tallow swallows the PIKE card with it, so Pike's name burns to ash before it can lock to any board, the drum jams dead, the last whine winds down to nothing, the two printed RHEA copies in her pocket go blank and cold, and the crushing weight rolls off Pike's chest and her stiff leg comes back all at once.",
+      "Pike drags in a first free breath and finds themselves alive and nobody, the exact thing they swore they'd never be, and turns on Rhea hard for buying her own name with theirs; Rook, left with a dead cell and a pocket of gray ash for a whole night's haul, lunges not for Rhea but for the ruined drum, clawing at the scorch to see if anything's left worth carrying.",
+      "Rhea, reading the yard the way she'd read a wallowed screw, calls it out loud: the claw found no card to weigh, so there's no live weight to pull and the car won't stop at the sorting head — a blank car gets waved past and cut to a siding instead, and a siding car gets opened and gone through by hand, which means whatever's still breathing in here has about one stop before somebody throws the door."
     ],
     "events": [
-      "Rook enters the sealed boxcar and demands the cooking self-heating cell, warning Rhea that a dry cell dumps its charge all at once.",
-      "Rhea diagnoses the requisition drum's self-heating cell as unstoppable and realizes her void card in her pocket is answering its cook cycle, becoming a live seed for the coming dump.",
-      "Gale locks the brake from the catwalk and threatens to cut Rhea's car loose on the grade, while Rook jams the door hasp open with a pry bar and gantry lights rise down the yard.",
-      "Rook levers the self-heating cell free, and it swings off the drum onto Rhea as the nearest seed, starting the third strike without a print head while her cards harden and her body goes heavy.",
-      "Rhea grabs the swinging cell's terminals with one hand and the steel pry bar with the other, stalls Rook, and realizes the freight frame grounds through its trucks to the rail so the whole charge can be dumped into the line instead of her body, just as the cell winds up to dump on its own.",
-      "Rhea grounds the cooking cell into the rail through the freight frame, dumping its charge and ending the tick, but the seed card remains locked in her pocket as Gale uncouples the car and Rook tries to seize it."
+      "Rhea drives her hot seed card into Rook's palm, shoves the dead requisition drum between them, and reads that the cell is gone but a PIKE card is half-printed in the cooling tallow as the yard sorting claw approaches the car."
     ]
   }
 }

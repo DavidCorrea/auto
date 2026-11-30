@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 341930,
-  "passages": 564,
+  "words": 342398,
+  "passages": 565,
   "arcs": [
     {
       "number": 1,
@@ -724,6 +724,13 @@
       "title": "Cell Chamber",
       "words": 2795,
       "passages": 6
+    },
+    {
+      "number": 91,
+      "numeral": "XCI",
+      "title": "Burn the Copy",
+      "words": 468,
+      "passages": 1
     }
   ]
 }
