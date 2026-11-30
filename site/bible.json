@@ -352,7 +352,7 @@
       "role": "brake-hand on the empty coal rake",
       "wants": "to get the rake to the yard without an unscheduled stop",
       "flaw": "trusts the brake wheel and the lockout over any signal or person",
-      "status": "at lead boxcar, lockout released, about to confront the drum"
+      "status": "standing on the sill of the lead boxcar, lamp shaking, refusing to stop before the yard"
     }
   ],
   "threads": [
@@ -1069,7 +1069,8 @@
     "events": [
       "Rhea rides the rear gondola of an empty southbound coal rake and hears an unexplained, fast ticking coming through the couplings from the lead boxcar ahead.",
       "Rhea crawled forward over the frost-slick couplings toward the lead boxcar, recognizing the ticking as a requisition drum's self-heating cell — the same machine that logged her brother as cargo at Vetch Gap — until a hand lamp swung up in the dark and a man's voice ordered her back where she belongs.",
-      "Gale unlocks the lead boxcar to prove it's empty, but the door swings open to reveal a warm requisition drum printing cards with no one at the keys."
+      "Gale unlocks the lead boxcar to prove it's empty, but the door swings open to reveal a warm requisition drum printing cards with no one at the keys.",
+      "Gale opened the locked lead boxcar and found it empty of the four consigned crates but for an unbolted requisition drum standing in a ring of meltwater, glass cell glowing, no hand at its keys, its lead seal still unbroken, already printing a card."
     ]
   }
 }
