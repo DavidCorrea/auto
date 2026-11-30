@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 286169,
-  "passages": 474,
+  "words": 286843,
+  "passages": 475,
   "arcs": [
     {
       "number": 1,
@@ -607,6 +607,13 @@
       "title": "Silence Reads as Open",
       "words": 4398,
       "passages": 6
+    },
+    {
+      "number": 76,
+      "numeral": "LXXVI",
+      "title": "The Tick Spaces Out",
+      "words": 674,
+      "passages": 1
     }
   ]
 }
