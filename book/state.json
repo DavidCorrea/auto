@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "re-clipped as blank stock at the far end of Trask's cord, nameless plate at throat, moving north with the column"
+      "status": "blank stock clipped to Trask's cord, moving north with the column toward Marrow Cut."
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "sealed inside the boxcar of the unknown rig, heading north toward Marrow Cut with Voss's coat and counterfoil stubs and Tobin's true name against his chest, unable to reach Voss or open the door or the cooler hatch."
+      "status": "riding north in the sealed boxcar on the ore spur, unlogged, with Tobin's true name on a pine block against his chest, the forward ramp sealed shut, and an unidentified mechanical tick counting under the deck."
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "sealed in the crew box ahead, hands wired to the port, unreachable as the rig moves north."
+      "status": "sealed inside the crew box of the unknown rig, wired to the port, unreachable; coat and stubs left in the boxcar."
     },
     {
       "name": "Silt",
@@ -384,7 +384,15 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "leading his column of forty riders and Amil as blank stock north on the cinder line toward Marrow Cut, count reset and slate clean"
+      "status": "leading forty riders and Amil north on the cinders, slate showing forty, Beck uncounted."
+    },
+    {
+      "name": "Jyn",
+      "pronouns": "she/her",
+      "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
+      "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
+      "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
+      "status": ""
     }
   ],
   "threads": [
@@ -396,12 +404,6 @@
     "an unknown person lifted and dropped the Relay Thirteen yard door latch during the night; their identity and intent are unknown"
   ],
   "facts": [
-    "Rhea installed the deferred respirator cell from that canister into Ivo's housing; Ivo now breathes on his own and the housing ticks.",
-    "Kass wrote Silt into the dispatcher's margin as author of record for the dead relay feed, witnessed by Saul and Ospina's chipped die; Silt stands on Culvert Nine's apron with a canvas bag and two witnesses, ready to name themselves.",
-    "Culvert Nine is logged as kept and staffed; Marshal Coffey's consolidation ruling is denied.",
-    "Rell Kade is recorded as living crew at Culvert Nine sump junction feed, badly burned and unconscious.",
-    "Silt is Sela Kade, Rell's sister, and admits to keeping the Culvert Nine reader alive and filing the respirator compressor priority.",
-    "Odessa Brill surrendered her storeroom invisibility; Fenn inventoried protein bricks, condensate drums, medical kit KTR-MED-7744, and canisters.",
     "Fenn's line-trust clearance and spotless record are forfeit; her badge will be pulled by Kettering.",
     "A printed Ansel Rusk card for plate 4409 rides north with Adisa Bale's coast puller to Kettering.",
     "The blank rig remains locked in Culvert Nine's jaw as unclaimed Anza salvage with its hand lamp burning.",
@@ -435,7 +437,13 @@
     "Trask’s column departed Relay Thirteen north with forty riders and the nameless cutter as blank stock on an empty cord; Trask holds the cut disc and claims the empty throat.",
     "Gant’s coast-tagged rider 904 paid four washers and a coast chit for the bunk, then yielded it when Amil’s name was cut before two witnesses; he kept his payment and left.",
     "The pine block bearing Tobin’s true name remains hidden in Beck’s coat; Tobin’s name was spoken and cut earlier but rests on no plate in the yard.",
-    "Relay Thirteen’s bell rang, the reader held green on every plate, and the winter roster is set."
+    "Relay Thirteen’s bell rang, the reader held green on every plate, and the winter roster is set.",
+    "Beck boarded the unclaimed driverless rig at Spur Seven-Eleven and rode north inside its boxcar, unlogged, carrying Tobin's true name cut into pine against his chest.",
+    "Calder Voss is sealed inside the rig's crew box, hands wired to the port, unreachable as the rig moves north; his half-burned coat and counterfoil stubs are loose in the boxcar with Beck.",
+    "The rig's sealed factory cooler carries a live, self-heating cell ticking beneath the deck with no crew able to open it.",
+    "Trask's column departed Spur Seven-Eleven north with forty riders and Amil as blank stock; Trask's slate reads forty, excluding Beck.",
+    "Beck turned down Mott's four washers and coast chit at Relay Thirteen's gate and left Gant's proved bunk unclaimed.",
+    "The rig is heading to Marrow Cut, whose ramp light has burned green for nine days with no node answering."
   ],
   "arcs": [
     {
@@ -1157,32 +1165,60 @@
         "Beck pried out of Relay Thirteen's barred yard door at dawn, left Gant's proved bunk and heat pipe behind, and turned down Mott's four washers and coast chit at the gate. He went north up the cinder line unlogged, Tobin's true name cut into pine against his sternum and his slate at his waistband. Trask's column is somewhere up the tangent, counting every mouth it can chalk.",
         "Voss found the ghost rig parked and ticking on its weigh plate with its ramp light holding amber, and in a sealed boxcar behind it discovered his own half-burned coat and every counterfoil stub he'd ever kept — pulled from the fire by someone who now holds the only proof he ever existed. A delivery chit showed the rig had sat eleven months waiting for plate 4409's live weight, and just as the oh-eight-hundred roared past without slowing, a lone figure carrying a slate and a pale wooden block stepped onto the spur.",
         "Trask halted his column at Spur Seven-Eleven, counted forty-one on the cord, and recognized the pale block under Beck's coat as a true name cut in wood; when he raised his voice and demanded it, Beck broke between two riders and ran north up the spur. Voss threw the yellow release lever and the rig's cell clicked into live cycle, the ramp beginning to lower toward the weigh plate. The column is holding the cinders behind them, Trask's count broken and the block still in Beck's coat.",
-        "On the weigh plate at Spur Seven-Eleven, Beck and Voss learned the rig's scale reads only living weight — not chalk, iron, or names. As Trask's column closed in and demanded Beck speak Tobin's true name before the nameless cutter Amil, Amil stepped onto the plate to make up the weight, the cell flushed green, and Voss clawed up the rising ramp into the crew box just as the seal engaged. The rig pulled north with Voss sealed inside and Beck left on the cold edge of the plate, the pine block still against his chest."
+        "On the weigh plate at Spur Seven-Eleven, Beck and Voss learned the rig's scale reads only living weight — not chalk, iron, or names. As Trask's column closed in and demanded Beck speak Tobin's true name before the nameless cutter Amil, Amil stepped onto the plate to make up the weight, the cell flushed green, and Voss clawed up the rising ramp into the crew box just as the seal engaged. The rig pulled north with Voss sealed inside and Beck left on the cold edge of the plate, the pine block still against his chest.",
+        "Beck jumped onto the moving boxcar of the unclaimed ghost rig as it pulled north from Spur Seven-Eleven, escaping Trask's column while keeping Tobin's true name sealed against his chest. Inside, Voss lies wired and unreachable in the sealed crew box ahead, while below the deck a factory cooler's self-heating cell ticks with no one able to open it. Trask counted forty on his slate and led his column north, leaving Beck unchalked and the rig unclaimed by any board."
       ],
+      "summary": "Beck fled Relay Thirteen north with Tobin's true name, refusing Trask's offer of a counted bunk. He and Voss forced the driverless ghost rig to accept them as live weight at Spur Seven-Eleven; Voss is sealed in the crew box while Beck rides loose in the boxcar with Voss's coat and forgery stubs, bound for a silent Marrow Cut. Trask re-chalked his column as forty and marched north, leaving Beck uncounted and unlogged; the rig's ticking cooler remains unopened beneath them.",
+      "isClosed": true,
+      "firstChapter": 97
+    },
+    {
+      "title": "The Throat and the Block",
+      "question": "Can Beck claim a plate that was never delivered to stop a driverless rig before its sealed cooler cooks him and Voss alive?",
+      "goal": "Beck uses Tobin's true name, carried on a pine block, to claim Plate 4409 and force the ghost rig onto a dead siding while Voss dumps the self-heating cell from inside the crew box; Trask's column reaches a switch that will not throw without a name, and Beck must choose between taking the plate and staying nameless.",
+      "author": "nvidia/nemotron-3.5-super-vl:free",
+      "plan": [
+        {
+          "title": "The Ticking Deck",
+          "summary": "Beck rides north in the sealed boxcar with Voss wired in the crew box ahead and the factory cooler ticking beneath him, realizes the rig will not stop at Marrow Cut's dark gate because no one answers the green light, and understands the cell will cook the boxcar before he finds a key."
+        },
+        {
+          "title": "The Count That Excludes",
+          "summary": "Trask halts his column of forty riders at the dead switch north of Spur Seven-Eleven with his slate reading forty and Beck absent, while switch-tender Jyn holds her lamp and refuses to throw points without a written order from a logged board, leaving the column trapped between an overtaking rig and a switch that will not move for an uncounted boy."
+        },
+        {
+          "title": "The Name on the Block",
+          "summary": "Beck climbs the coupling to the crew box and speaks through the wires to Voss, who explains that the rig is keyed to Plate 4409, sold by Dray eleven months ago and never delivered, and that Tobin's true name cut into pine is the only word the cab receiver will accept before the cell triggers."
+        },
+        {
+          "title": "The Trip and the Port",
+          "summary": "Beck breaks the pine block, wedges half into the track trip at the dead switch while shouting Tobin's true name, and the rig accepts Plate 4409, diverts onto a dead siding, dumps the crew box port, and lets Voss dump the cell just as it reaches trigger temperature."
+        },
+        {
+          "title": "The Letter",
+          "summary": "Dray arrives from Marrow Cut with ribs strapped and book shut to rule that Plate 4409 was sold and undelivered, so Beck cannot claim it under the letter of the bargain, while Trask demands Beck be counted as forty-one or the column stays put, and Beck drops his half of the pine block on the rail and walks to the column nameless."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 97
+      "firstChapter": 102
     }
   ],
   "chapter": {
-    "arc": 17,
-    "number": 101,
-    "title": "Unclaimed",
+    "arc": 18,
+    "number": 102,
+    "title": "The Ticking Deck",
     "beats": [
-      "The rig grinds off the flat onto the north tangent, towing the coupled boxcar, and Beck sees the crew box sealed with Voss's blackened hands flat to its wired port — the cab is closed to him, but the boxcar rolling up behind is not.",
-      "Trask halts at the plate's edge and offers Beck the warm counted bunk back — off the spur, chalked, fed through the thaw — in trade for the pine block, lifting his voice until Beck's knuckles go slack on the name the way they did at Relay Thirteen.",
-      "Beck doesn't fold: he presses the block deeper into his coat, refuses the bunk without a word, and as Trask's cord snaps taut to retake Amil as blank stock, he breaks for the moving car.",
-      "He catches the boxcar as the rig gathers speed and hauls himself through its door into Voss's half-burned coat and every counterfoil stub, Tobin's true name still sealed against his chest, Trask's outstretched hand closing on the empty plate behind him.",
-      "Left on the bare plate with the column re-formed and Amil re-clipped as blank stock, Trask tries to resume his count and finds it has nowhere to land — the one body that mattered gone north unlogged — so he starts the number over rather than leave it unfinished.",
-      "Inside the boxcar Beck rides north beside the only proof Voss ever existed, two unclaimed bodies on a rig no board can chalk and no node can claim, while ahead the spur runs toward Marrow Cut, dark and silent nine days, its ramp light burning green."
+      "The rig slams onto the ore spur and Beck comes up off the boxcar floor into wind screaming through the slats, taking stock by feel — Voss's half-burned coat, a fistful of counterfoil stubs, the pine block with Tobin's true name still lashed flat against his chest — while under the deck a slow mechanical tick starts counting.",
+      "He claws up a loose deck plate and finds the factory cooler bolted into the belly, a gauge needle creeping clockwise, and works out the rule cold: the tick is a self-heating cell warming on its own, faster the hotter it runs, crawling toward a red trigger line stenciled on the housing.",
+      "He cranks the forward door open a hand's width and sees the crew box riding coupled ahead, Voss sealed inside with his hands jacked to the port behind rig-locked steel — the one man aboard who knows how this train thinks, shut where a boy can't get at him.",
+      "Beck goes through the coat like a thief, hunting a key or a ramp code, and turns up nothing but dead strangers' sold names on their stubs, a whole coat of names worth not one drink of water down here and not one of them the thing that opens a locked box.",
+      "Through the nose of the car the ramp light at Marrow Cut burns on its ninth green day, and Beck plants his feet for the brake-scream and the shunt that means somebody down there has taken the rig in — and the rig runs the green clean through without so much as a shudder.",
+      "It lands on him boy-simple and total: nobody at that dark gate is ever going to answer the light, the rig is not going to stop, and the cell under the deck will bake this boxcar into a brick long before he finds a key that was never his to find."
     ],
     "events": [
-      "The rig grinds onto the north tangent with Voss sealed in the crew box at the wired port, the cab dark and closed, while the coupled boxcar rolls behind with its door standing open; Trask calls from the weigh plate edge as the column holds the cinders.",
-      "Trask offers Beck his proven bunk at Relay Thirteen in exchange for the pine block bearing Tobin's true name, pressing him with the memory of how Beck folded under pressure at Relay Thirteen; Beck's grip slackens but he hasn't released the block.",
-      "Beck refuses Trask's offer, breaks for the moving boxcar, and lunges for the open door as the rig pulls north.",
-      "Beck catches the moving boxcar, hauls himself inside past Voss's coat and counterfoil stubs with Tobin's true name still against his chest, while Trask's hand closes on empty air on the plate behind him.",
-      "Trask resets his count on the slate after Beck and Voss ride north on the ghost rig, starting from one and chalking forty-one again to make the number land, then leads his column north toward Marrow Cut.",
-      "Beck rides north in the sealed boxcar, finds Voss unreachable in the crew box ahead, discovers a ticking self-heating cell beneath a bolted deck hatch he cannot open, and watches the unresponsive green ramp light of Marrow Cut draw closer as the rig refuses to slow."
+      "Beck wakes in the moving boxcar, inventories Voss's coat, the counterfoil stubs, and the pine block bearing Tobin's true name, tries the sealed forward door, and feels an unidentified mechanical tick begin counting under the deck."
     ]
   }
 }

@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 382033,
-  "passages": 632,
+  "words": 382442,
+  "passages": 633,
   "arcs": [
     {
       "number": 1,
@@ -104,6 +104,12 @@
       "title": "Dead Reckoning",
       "author": "nemotron-3-ultra-550b-a55b",
       "firstChapter": 97
+    },
+    {
+      "number": 18,
+      "title": "The Throat and the Block",
+      "author": "nemotron-3.5-super-vl",
+      "firstChapter": 102
     }
   ],
   "chapters": [
@@ -813,6 +819,13 @@
       "title": "Unclaimed",
       "words": 2973,
       "passages": 6
+    },
+    {
+      "number": 102,
+      "numeral": "CII",
+      "title": "The Ticking Deck",
+      "words": 409,
+      "passages": 1
     }
   ]
 }
