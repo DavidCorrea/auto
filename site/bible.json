@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Thirteen bunk two, Tobin's true name pressed against his sternum under his coat, unlogged, awaiting dawn"
+      "status": "at Relay Thirteen gate, unlogged, pine block with Tobin's name concealed in coat, refusing Mott's offer"
     },
     {
       "name": "Calder Voss",
@@ -376,7 +376,7 @@
       "role": "coast-roster walker (walks the roster up from Vetch Gap, buys unspoken \"street\" runners and logs them south)",
       "wants": "to buy Beck's unspoken count and log him south warm before the bell",
       "flaw": "sure any name left unspoken is already his to buy, so he never guards what he hasn't paid for",
-      "status": "left Relay Thirteen without Beck’s count, holding washers and chit."
+      "status": "at Relay Thirteen gate with washers and coast chit, waiting for Beck's decision, hauler at Relay Fifteen"
     },
     {
       "name": "Trask",
@@ -1172,7 +1172,8 @@
     ],
     "events": [
       "Gant caps the inkwell at Relay Thirteen, closing the winter board; Beck collects his proved bunk as Amil, second from the heat pipe, and lies awake with Tobin's true name cut into a pine block hidden in his coat pocket.",
-      "Beck presses Tobin's true name on the pine block against his chest under his coat while someone tests the Relay Thirteen yard door latch in the night and leaves."
+      "Beck presses Tobin's true name on the pine block against his chest under his coat while someone tests the Relay Thirteen yard door latch in the night and leaves.",
+      "Mott intercepts Beck at the Relay Thirteen gate, offering four washers and a coast chit to buy Beck's unspoken count and log him south on a hauler, while Trask's column approaches from the north."
     ]
   }
 }
