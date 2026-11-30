@@ -128,7 +128,7 @@
       "role": "spur master of Marrow Cut, keeper of the yard's book of plates",
       "wants": "keep eleven off-board rigs and the forty riders wired to their plates alive through the line shutdown",
       "flaw": "holds a bargain to the exact letter it was struck in, even when the letter is the thing that will kill the person it was struck about",
-      "status": "tool-shed doorway, ribs strapped in steel, book shut, ruled the pine is not a page and cannot object"
+      "status": "at wreck site, yard's book open to Plate 4409, pen hovering over Voss's blank receiver line"
     },
     {
       "name": "Tobin",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the cinder shoulder beside the wreck, uncounted, refusing to step off, fist closed around the pine block"
+      "status": "standing at Dray's book with Tobin's pine block, choosing between claiming Plate 4409 or staying nameless as Trask's chalk is raised"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "lying in the cinders beside Beck, silent"
+      "status": "lying in cinders at wreck site, silent, has not claimed Plate 4409"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "standing at the head of his column with chalk raised over his slate, refusing to count Beck as forty-one"
+      "status": "chalk raised over slate, column stalled at forty, waiting to mark Beck as forty-one or leave him behind"
     },
     {
       "name": "Jyn",
@@ -1226,7 +1226,8 @@
       "Beck chooses the soft cinder shoulder over the rock-strewn ditch and Voss coaches him through the rules for jumping from a moving rig as the concrete buffer closes in.",
       "Beck and Voss jump from the moving rig into the cinder shoulder, roll to safety, and watch the unmanned rig thunder past them toward the concrete buffer while Trask's forty wait visible in the ditch.",
       "The brakeless rig slams the concrete buffer and wrecks, leaving Beck and Voss alive but deaf in the cinders as Trask's column begins to stir in the ditch behind them.",
-      "Trask confronts Beck as an uncounted forty-first rider while Voss stays silent and Amil stands among the forty with a blank plate."
+      "Trask confronts Beck as an uncounted forty-first rider while Voss stays silent and Amil stands among the forty with a blank plate.",
+      "Dray rules that Plate 4409 was sold to Calder Voss and never delivered, so it belongs to Voss or the ledger, not Beck, while Trask raises chalk to mark Beck as forty-one and Beck must decide whether to claim the plate or stay nameless."
     ]
   }
 }

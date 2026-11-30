@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 393230,
-  "passages": 655,
+  "words": 393841,
+  "passages": 656,
   "arcs": [
     {
       "number": 1,
@@ -845,8 +845,8 @@
       "number": 105,
       "numeral": "CV",
       "title": "The Trip and the Port",
-      "words": 2182,
-      "passages": 5
+      "words": 2793,
+      "passages": 6
     }
   ]
 }
