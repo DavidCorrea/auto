@@ -344,7 +344,7 @@
       "role": "stowaway scavenger",
       "wants": "the drum to print their name so they exist on some board",
       "flaw": "believes any name is better than no name",
-      "status": "climbed from the brake-line trough into the boxcar, cooked and demanding the drum print their name."
+      "status": "holding a printed card heavy as live weight, exposed to the gantry claw at Relay Fifteen or the yard"
     },
     {
       "name": "Gale",
@@ -1072,7 +1072,8 @@
     ],
     "events": [
       "Gale leaves Rhea alone in the boxcar with the ticking drum while he checks the brake wheel and switch, and she hears a second person breathing beneath the deck.",
-      "Pike climbs out from under the deck, Rhea grabs them, and the drum’s second card drops heavy into Rhea’s palm."
+      "Pike climbs out from under the deck, Rhea grabs them, and the drum’s second card drops heavy into Rhea’s palm.",
+      "Rhea weighs her void card against Pike’s newly printed card and learns the drum’s rule: three cell-ticks imprint a name with physical weight that the yard’s gantry claw reads as live cargo."
     ]
   }
 }
