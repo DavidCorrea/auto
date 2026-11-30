@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "laid the blank cut disc on the rail at the switch foot"
+      "status": "standing among Trask's forty riders with a blank plate, saying nothing"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the cinder shoulder beside Voss, pine block still whole in his pocket, hands shaking, rig moving toward buffer ahead"
+      "status": "on the cinder shoulder beside the wreck, uncounted, refusing to step off, fist closed around the pine block"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "on the cinder shoulder beside Beck, scraped knuckles, alive"
+      "status": "lying in the cinders beside Beck, silent"
     },
     {
       "name": "Silt",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at the switch stand with forty riders in the ditch, the points thrown to the unlogged siding without a written order, outcome uncertain"
+      "status": "standing at the head of his column with chalk raised over his slate, refusing to count Beck as forty-one"
     },
     {
       "name": "Jyn",
@@ -1225,7 +1225,8 @@
       "Voss frees himself from the crew box and joins Beck on the hot steel roof as their brakeless rig speeds toward the concrete buffer at the end of the dead siding.",
       "Beck chooses the soft cinder shoulder over the rock-strewn ditch and Voss coaches him through the rules for jumping from a moving rig as the concrete buffer closes in.",
       "Beck and Voss jump from the moving rig into the cinder shoulder, roll to safety, and watch the unmanned rig thunder past them toward the concrete buffer while Trask's forty wait visible in the ditch.",
-      "The brakeless rig slams the concrete buffer and wrecks, leaving Beck and Voss alive but deaf in the cinders as Trask's column begins to stir in the ditch behind them."
+      "The brakeless rig slams the concrete buffer and wrecks, leaving Beck and Voss alive but deaf in the cinders as Trask's column begins to stir in the ditch behind them.",
+      "Trask confronts Beck as an uncounted forty-first rider while Voss stays silent and Amil stands among the forty with a blank plate."
     ]
   }
 }
