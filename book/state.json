@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "at Vetch Gap gatehouse, burned badge C9-047 traded to Ines, one seat written on crew sheet, second seat promised to unknown party"
+      "status": "Vetch Gap apron, outside the crew box, one line written on a sheet that shuts in 34 minutes, her bunk welded to a rig held at the barrier."
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "in crew box lower bunk at Vetch Gap, plate wired at sternum, real name given to Miko, Relay Twelve jacket worn, wires at sternum pulsing faintly"
+      "status": "Vetch Gap crew box lower bunk, still holding her third name behind her teeth, wires at her sternum not pulsing."
     },
     {
       "name": "Cira",
@@ -304,6 +304,22 @@
       "role": "night clerk, Kettering requisition floor",
       "wants": "the drum's stack to stay even and his chair to stay his",
       "flaw": "will weigh any card put in his hand, and the last card he weighed was blank",
+      "status": ""
+    },
+    {
+      "name": "Vell",
+      "pronouns": "she/her",
+      "role": "Vetch Gap line-hand running the warn-down north",
+      "wants": "the warn delivered to the junction before the bell so no node sends a rig into a shut gate",
+      "flaw": "trusts a chalked slate over anything a person says.",
+      "status": ""
+    },
+    {
+      "name": "Piet",
+      "pronouns": "he/him",
+      "role": "Vetch Gap warn-down boy, reads the slate",
+      "wants": "to be the one who carries the word",
+      "flaw": "repeats whatever is written down as though writing makes it true.",
       "status": ""
     }
   ],
@@ -981,7 +997,8 @@
       "Rhea loads Ivo onto the pedal-rail at Culvert Nine's siding with eleven hours on his respirator cell, needs Silt to hand-throw frozen points for three hundred miles; Silt refuses until Rhea shows the reader's countdown, then takes the point-hook.",
       "Rhea cranks the pedal-rail up the grade out of Culvert Nine with Ivo slung beneath, Silt hand-throwing points ahead; they make six klicks an hour on frozen rail, but the math shows Ivo's cell has eleven hours and the Gap is three hundred miles away — the rail will never make it, and Rhea has no engine that will take a barred mechanic and a ticking man.",
       "Miko burns her provisional badge C9-047 at Vetch Gap and trades it to Ines Marrow for two southbound crew seats, but Ines writes only Miko's name and caps the pen over the second line — the last place is already promised to someone else.",
-      "Miko enters the southbound crew box welded to Dessa's rig and finds Halla Sim (using the false name Vossler Kray) in the lower bunk; Sim gives her real name — Halla Sim, plate wired at Marrow Cut, wearing a Relay Twelve jacket — and reveals Ines Marrow's brother in seat seven paid for the second seat with his name; the clinic bottle feeding seat seven fails, Miko forces the hatch open and clears the regulator, buying thirty-five minutes before the sheet shuts."
+      "Miko enters the southbound crew box welded to Dessa's rig and finds Halla Sim (using the false name Vossler Kray) in the lower bunk; Sim gives her real name — Halla Sim, plate wired at Marrow Cut, wearing a Relay Twelve jacket — and reveals Ines Marrow's brother in seat seven paid for the second seat with his name; the clinic bottle feeding seat seven fails, Miko forces the hatch open and clears the regulator, buying thirty-five minutes before the sheet shuts.",
+      "Word of the shut gate reaches the line by jigger — Miko learns her bought bunk is welded to a rig that isn't rolling, and Rhea, flagged down at the weeper junction, works out that the only engine that can carry Ivo is Dessa Lund's held OH-800 at Vetch Gap."
     ]
   }
 }
