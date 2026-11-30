@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 394314,
-  "passages": 657,
+  "words": 394723,
+  "passages": 658,
   "arcs": [
     {
       "number": 1,
@@ -852,8 +852,8 @@
       "number": 106,
       "numeral": "CVI",
       "title": "The Letter",
-      "words": 473,
-      "passages": 1
+      "words": 882,
+      "passages": 2
     }
   ]
 }
