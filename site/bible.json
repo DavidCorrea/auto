@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "on the lowboy at Vetch Gap, hand on the requisition drum's crank, crew column true-papered as RHEA — DRUM HAND and bound to ride the drum to Kettering"
+      "status": "at the controls of the northbound lowboy hauling the requisition drum, bound for Kettering as drum hand, hands raw from cranking, brother Ivo in surgery at Vetch Gap clinic with 3.5 hours on live ANZ R-11 cell"
     },
     {
       "name": "Kass",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "behind the barrier at Vetch Gap, unlined, still holding her third name unspoken"
+      "status": "named as living crew on drum-printed card HALLA SIM while standing at Vetch Gap barrier, third name still unspoken"
     },
     {
       "name": "Cira",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "at the lowboy hitch pin with the deck glazing, Rhea's name weighed and movable"
+      "status": "departed lowboy at Vetch Gap, northbound rolling with drum and Rhea aboard"
     },
     {
       "name": "Eb Calloway",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "at clinic door, bone saw ready, Ivo on bench, 34 minutes to southbound sheet shut"
+      "status": "named as living crew on drum-printed card INES MARROW while performing surgery on Ivo at Vetch Gap clinic, brother in seat seven of southbound crew box"
     },
     {
       "name": "Starling",
@@ -328,8 +328,8 @@
     "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
     "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
-    "Why two strangers north of the cut are reading Halla Sim's name off their own sheets.",
-    "Whether Vetch Gap ever gets its written toll, or goes into winter owing the southbound."
+    "Whether Vetch Gap ever gets its written toll, or goes into winter owing the southbound.",
+    "The drum's blind feed printed Halla Sim and Ines Marrow as living crew — two names neither asked for — and the cards now run on the line for every reader to Kettering; what happens when those readers act on names the women never chose?"
   ],
   "facts": [
     "Amil cut Ansel Rusk into a pine block before two witnesses and lost the M off their own plate, which reads only A and L; the knife lies flat and unpicked.",
@@ -1000,7 +1000,8 @@
       "Rhea went out to the requisition drum on Dessa's empty northbound lowboy, read the rule off its own maker's plate, and Dessa named her price — Rhea hauls the drum north before the deck glazes, but cranking it prints the whole blind-feed queue true, names she doesn't get to choose.",
       "Dessa writes RHEA — DRUM HAND in the drum's crew column, making Rhea both cargo and crew on the northbound manifest, and Rhea runs to find Wren for the countersign while Ines warns the southbound sheet shuts in thirty-four minutes.",
       "Wren Cardoso walked up the northbound road under her Kettering summons and countersigned Rhea's crew line in the drum's vouch box with her bare scarred palm, turning the card white and true — while the blind feed's rollers took up slack and a stack of queued cards shifted behind the slot before Rhea ever touched the crank.",
-      "Rhea took the drum's crank and the blind feed went live under her hand, binding her as crew to the lowboy's delivery at Kettering while the first card rose out of the slot blank."
+      "Rhea took the drum's crank and the blind feed went live under her hand, binding her as crew to the lowboy's delivery at Kettering while the first card rose out of the slot blank.",
+      "The requisition drum prints two live cards — HALLA SIM and INES MARROW — from its blind feed as Rhea cranks, making them true paper for every reader to Kettering; Dessa releases the hitch and the lowboy rolls north onto the icing deck with Rhea at the controls, bound for Kettering as drum hand while Ines returns to surgery and the southbound sheet counts down."
     ]
   }
 }
