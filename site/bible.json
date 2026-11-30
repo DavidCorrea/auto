@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen yard apron, plate still reading A and L, carbide point set to the steel, one cut owed before two witnesses"
+      "status": "plate reads only A after cutting L; Relay Thirteen yard apron, lamp oil low"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Thirteen yard board, name spoken and inked, bunk second from the heat pipe until the morning bell"
+      "status": "inked as Tobin on yard board, bunk second from heat pipe until morning wire from Relay Nine"
     },
     {
       "name": "Calder Voss",
@@ -368,7 +368,7 @@
       "role": "yard board-keeper at Relay Thirteen",
       "wants": "every bunk counted to a spoken, inked name he can hold or sell",
       "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
-      "status": "Relay Thirteen yard board, ink capped, chalk in fist, watching the cinder line"
+      "status": "board capped, bell rung, ruling that Relay Nine's morning wire will override local ink"
     },
     {
       "name": "Mott",
@@ -1108,7 +1108,9 @@
           "summary": "Gant tries to sell Beck's real count to another runner; Amil speaks Beck's true name to reclaim the bunk, forcing herself to cut the last letter A and leaving her plate blank."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Amil walked Beck down the cinder line to Relay Thirteen's yard, where Gant keeps the board and takes names in ink only — chalk is arithmetic, ink is a man. The coast-roster walker Mott came up the line to buy Beck's unspoken count, and when Gant raised his voice Beck folded and read Tobin's true name off the pine block in front of two witnesses; Gant inked him a bunk second from the heat pipe. Amil, who must cut any name spoken before them and pay a letter of their own name for each cut, set the carbide point on the L with the lamp oil down to a finger."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 93
@@ -1116,21 +1118,19 @@
   ],
   "chapter": {
     "arc": 16,
-    "number": 93,
-    "title": "The Cinder Line",
+    "number": 94,
+    "title": "The Yard Board",
     "beats": [
-      "Amil walks Beck down the cinder line toward Relay Thirteen's yard, the pine block with Tobin's true name cut into it hidden in Beck's coat; Beck coughs in the cold and begs her to speak the name so Gant will ink his bunk, and Amil refuses, laying out the rule: any name spoken aloud before her must be cut into her plate before two witnesses, and every cut takes another letter of her own name.",
-      "They reach Relay Thirteen's apron where Gant keeps the yard board, marking ink beside spoken names and telling Beck that no spoken name means no counted bunk, only the coal locker and a chalk count that the rain washes off by morning.",
-      "Beck pulls out the pine block and shows Amil Tobin's true name cut into the wood, offering to read it himself so Gant and Amil can witness without her speaking, but Amil closes his hand over it—her chest plate reads only A and L, two letters left before she is blank.",
-      "Gant raises his voice over the wind and gives Beck until the bell to speak up or lose the bunk to the next runner; Beck flinches, his mouth opening around the first syllable, and Amil realizes she cannot silence him without speaking a name herself.",
-      "Beck shouts Tobin's name at Gant before Amil can cover his mouth; the yard goes still as the rule locks in, and Amil steps forward with her plate-knife as the chapter ends on the hook that she has one letter left to pay before her plate is blank."
+      "Amil cuts the L out of the steel on the apron with Gant holding the lamp and Beck holding the pine, and the disc reads A; Gant leans in, squints, and rules that a plate you have to walk up to isn't a witness across a yard, so Amil is worth half what they were an hour ago.",
+      "The oil dies, Gant rings the brass bell and caps the board, then reads the inked lines back by hand lamp and lays down the rule that ruins the bunk: a name inked at two yards belongs to the yard that inked it first, so Beck's Tobin line holds only until Relay Nine's board reads out on the morning wire.",
+      "In the warm end the near-wall crew — four riders off the parked eleven who don't shift for anybody — want a name for the chalk count, and Beck gives them a false one; the near-wall man says that name is already chalked on the yard roll against a rider who walked out in spring, so the bunk is now counted to two people and Gant owns the difference.",
+      "Mott won't say a syllable in front of the disc: he lays his coast-roster slate on the board shelf under the lamp and lets Amil read it upside down — Beck's real name, a price written beside it, and a saucer-sized circle drawn in the margin.",
+      "Gant uncaps the pot and sells the second-from-the-pipe bunk to the near-wall crew's second man for two names out of Mott's book; Beck gets walked to the low door under the tank and folds completely, shouting his false name at the board over and over to make it stick somewhere.",
+      "Amil stops Gant's nib by holding the pine block over the lamp chimney, then proves the limit of their own rule out loud: the near-wall man says his own name with only one witness in earshot and nothing gets cut, no letter spent — and Gant goes silent and recaps the ink, because a plate-cutter has just told his whole yard how to spend a disc for free.",
+      "Gant names his price at the capped board: the bunk held till the morning bell against one name Amil will say in front of him and the near-wall man, and Mott turns his slate so the lamp finds a second line — a buyer for a blank disc, waiting at the bell; then a hand lamp comes up on the cinder line with a voice counting ties out loud, and Gant says that's the forty from the Cut coming up his line."
     ],
     "events": [
-      "On the walk to Relay Thirteen, Amil refuses to speak Tobin's name to buy Beck an inked bunk and shows him the two letters left on their plate, while Beck's chalk count smears off his hand — and at the top of the rise they see a man at the yard board already holding Coombs's notched tally slate as the close bell rings.",
-      "Gant refuses to ink Beck without a name spoken before him and offers only the coal locker and a chalk count, then spots a stranger coming down the cinder line early to buy.",
-      "Beck pulls the pine block and offers to read Tobin's true name himself to spare Amil, but Amil clamps his fist shut, because as one of the two witnesses they would still have to cut the spoken name and lose the L.",
-      "Gant gave Beck until the hand bell to speak a name or lose the bunk to the walker, Beck folded under the raised voice and drew breath to shout Tobin's name anyway, and Amil realized the only word that could stop him was Beck's own name, which would cost the second-to-last letter on their plate.",
-      "Beck shouted Tobin's true name in front of Gant and the coast-roster walker, Gant inked him onto the board for the warm bunk, and Amil stepped into the lamp light with the plate-knife to pay the cut with the L, leaving only the A."
+      "Amil cuts the L from their plate to satisfy the cutter's rule after Beck speaks Tobin's name before two witnesses, leaving Amil's plate reading only A; Gant rules the plate isn't a valid witness across the yard, devaluing Amil's future cuts by half, and caps the board until the morning bell when Relay Nine's wire will determine if Beck's bunk holds."
     ]
   }
 }

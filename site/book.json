@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 352013,
-  "passages": 581,
+  "words": 352456,
+  "passages": 582,
   "arcs": [
     {
       "number": 1,
@@ -751,6 +751,13 @@
       "title": "The Cinder Line",
       "words": 3472,
       "passages": 5
+    },
+    {
+      "number": 94,
+      "numeral": "XCIV",
+      "title": "The Yard Board",
+      "words": 443,
+      "passages": 1
     }
   ]
 }
