@@ -265,6 +265,14 @@
       "wants": "keep the points where he set them and his hands busy",
       "flaw": "would rather fight the automation with a pry bar than talk to anyone, and his stubbornness nearly gets him crushed when he goes to hand-throw a switch the rig is already taking",
       "status": ""
+    },
+    {
+      "name": "Tavis",
+      "pronouns": "he/him",
+      "role": "Anza-trained loader, Ondine's relief hand at Relay Twelve three winters back",
+      "wants": "(unknown)",
+      "flaw": "(unknown) — signed as second hand on Ondine's card and rode south in a sealed pod; dead or logged off the roster.",
+      "status": ""
     }
   ],
   "threads": [
@@ -893,7 +901,8 @@
     "events": [
       "Sim pulls Teague to the board and reads the held slot-line aloud, confirming Relay Twelve has been unanswered since first sweep; Ondine forbids anyone from touching the reader or answering the channel, but Sim leads Teague out to the switch stand to assess the cooking rig.",
       "At the receive-only tap on Relay Twelve's north wall, Sim reads the night's slot-lines and Teague reads them like a deck — Culvert Nine, Anza and Relay Nine all claimed and closed, Twelve alone open — and between them they name the rule that the network hands anything unclaimable to the node that never speaks, just as the tap reprints Twelve's line as DELIVERY ASSIGNED, CELL LIVE, 0900.",
-      "Teague lays out the driver's evidence that the rig arrived sealed, crewless and empty while his slate called it resupply, and Sim proves from the untouched answer roll and a matching broken-legged R that no hand at any key wrote Twelve's slot-line — then the reader drops a blank card and prints RECEIVER with an empty signature line."
+      "Teague lays out the driver's evidence that the rig arrived sealed, crewless and empty while his slate called it resupply, and Sim proves from the untouched answer roll and a matching broken-legged R that no hand at any key wrote Twelve's slot-line — then the reader drops a blank card and prints RECEIVER with an empty signature line.",
+      "With the rig's paint blistering and a rivet blown, Ondine turns from the board and lays out the chain that killed Tavis — answer, card, receiver's name, Kettering drum, a handle anyone can pick up — forbidding any word down the wire, and Bram comes in to report the points locked to the warm grate and a seam split open on the flank."
     ]
   }
 }
