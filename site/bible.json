@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "on pedal-rail at Culvert Nine siding, barred mechanic moving south with Ivo, no badge, cranking by hand"
+      "status": "on pedal-rail climbing out of Culvert Nine, Ivo at 10:17 hours on reader, badge scratched off, no engine in sight"
     },
     {
       "name": "Kass",
@@ -184,7 +184,7 @@
       "role": "dead-relay scavenger",
       "wants": "keep the diverted salvage flowing so they stay warm through winter",
       "flaw": "believes no one is ever coming back for the wire, so they never leave the relay and won't lift a hand for anyone else",
-      "status": "at points lever, agreed to throw points south despite years at Culvert Nine"
+      "status": "walking the line throwing points, prepared with methyl hydrate and tools, at weeper junction with ice ribs on gauge"
     },
     {
       "name": "Teague",
@@ -978,7 +978,8 @@
       "They reach the OH-800 and find the requisition drum lashed under a horse blanket, warm through the canvas, awake — the machine that turns a body into a name a desk must honor. Dessa plants herself over it, reading the crew as tonnage. Hook: she puts a boot on the tailgate and says the drum isn't cargo and isn't free, then names her price."
     ],
     "events": [
-      "Rhea loads Ivo onto the pedal-rail at Culvert Nine's siding with eleven hours on his respirator cell, needs Silt to hand-throw frozen points for three hundred miles; Silt refuses until Rhea shows the reader's countdown, then takes the point-hook."
+      "Rhea loads Ivo onto the pedal-rail at Culvert Nine's siding with eleven hours on his respirator cell, needs Silt to hand-throw frozen points for three hundred miles; Silt refuses until Rhea shows the reader's countdown, then takes the point-hook.",
+      "Rhea cranks the pedal-rail up the grade out of Culvert Nine with Ivo slung beneath, Silt hand-throwing points ahead; they make six klicks an hour on frozen rail, but the math shows Ivo's cell has eleven hours and the Gap is three hundred miles away — the rail will never make it, and Rhea has no engine that will take a barred mechanic and a ticking man."
     ]
   }
 }

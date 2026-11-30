@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 306394,
-  "passages": 505,
+  "words": 307063,
+  "passages": 506,
   "arcs": [
     {
       "number": 1,
@@ -653,8 +653,8 @@
       "number": 81,
       "numeral": "LXXXI",
       "title": "Two ways south",
-      "words": 313,
-      "passages": 1
+      "words": 982,
+      "passages": 2
     }
   ]
 }
