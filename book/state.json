@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "on the spur's weigh plate before the unknown rig, unlogged, pine block with Tobin's true name against his sternum, slate at waistband"
+      "status": "on the weigh plate beside Voss, feeling the plate warm under his boots, Trask's column approaching at count thirty-three"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "coatless at ramp edge, hands ruined by cold, knows the rig's self-heating cell mechanism but withholds what the rig requires"
+      "status": "on the weigh plate with Beck, hands ruined, coatless, counting the forty-pulse cycle"
     },
     {
       "name": "Silt",
@@ -1178,7 +1178,8 @@
     ],
     "events": [
       "Beck reaches the unknown rig's lowering ramp and learns from Voss that the amber light signals a self-heating cell cycle — a sealed chemical can, trigger thrown, unshuttable from outside — but Voss doesn't explain what the rig is waiting for.",
-      "Beck mounts the weigh plate and loads it with rail and his proved slate, but the amber light holds steady while Trask’s column closes up behind them."
+      "Beck mounts the weigh plate and loads it with rail and his proved slate, but the amber light holds steady while Trask’s column closes up behind them.",
+      "Voss steps onto the weigh plate, triggering the live-weight sensor; he explains the plate reads heat and pulse like the Vetch Gap scale, requiring forty pulses (about two minutes) of sustained live weight to drop and seal the ramp."
     ]
   }
 }
