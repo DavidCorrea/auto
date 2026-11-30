@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 360244,
-  "passages": 593,
+  "words": 361065,
+  "passages": 594,
   "arcs": [
     {
       "number": 1,
@@ -763,8 +763,8 @@
       "number": 95,
       "numeral": "XCV",
       "title": "Plate-Knife",
-      "words": 3424,
-      "passages": 5
+      "words": 4245,
+      "passages": 6
     }
   ]
 }
