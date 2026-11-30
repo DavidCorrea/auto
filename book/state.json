@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "sealed in the lead boxcar, both exits tried and failed, carrying a wet PIKE card and her smoking void card"
+      "status": "sealed in boxcar, drum copying her name, cell guarding void card"
     },
     {
       "name": "Kass",
@@ -1072,7 +1072,8 @@
     ],
     "events": [
       "Gale seals Rhea, Pike, and the printing drum inside the boxcar as one lot of yard stores and refuses to stop before the yard.",
-      "Both exits fail — the sealed door won't shift and the brake-line hatch is pinned under Pike's deadweight legs — and Pike tells Rhea the drum is the only thing on this rake that makes doors, but it prints names, not destinations, as it spits another PIKE card and lifts a clean blank."
+      "Both exits fail — the sealed door won't shift and the brake-line hatch is pinned under Pike's deadweight legs — and Pike tells Rhea the drum is the only thing on this rake that makes doors, but it prints names, not destinations, as it spits another PIKE card and lifts a clean blank.",
+      "Rhea tests the drum and finds it copies her void card onto fresh blanks, then the cell flares and the ticks accelerate to stop her from destroying the card."
     ]
   }
 }
