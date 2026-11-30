@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 383513,
-  "passages": 635,
+  "words": 384068,
+  "passages": 636,
   "arcs": [
     {
       "number": 1,
@@ -824,8 +824,8 @@
       "number": 102,
       "numeral": "CII",
       "title": "The Ticking Deck",
-      "words": 1480,
-      "passages": 3
+      "words": 2035,
+      "passages": 4
     }
   ]
 }

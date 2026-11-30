@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "sealed inside the crew box of the unknown rig, wired to the port, unreachable; coat and stubs left in the boxcar."
+      "status": "sealed in crew box ahead of Beck, hands wired to port, unable to help as cell nears trigger"
     },
     {
       "name": "Silt",
@@ -1220,7 +1220,8 @@
     "events": [
       "Beck wakes in the moving boxcar, inventories Voss's coat, the counterfoil stubs, and the pine block bearing Tobin's true name, tries the sealed forward door, and feels an unidentified mechanical tick begin counting under the deck.",
       "Beck pried up a loose deck plate and found the factory cooler with a self-heating cell ticking inside, its gauge needle creeping clockwise toward a stenciled red TRIP line, and worked out that the cell feeds its own heat and climbs faster the hotter it runs.",
-      "Beck opens the forward door a crack and sees Calder Voss sealed inside the rig-locked crew box ahead, hands wired to a port and unreachable, before the door slides shut on its own and the cell ticks faster."
+      "Beck opens the forward door a crack and sees Calder Voss sealed inside the rig-locked crew box ahead, hands wired to a port and unreachable, before the door slides shut on its own and the cell ticks faster.",
+      "Beck searches Voss’s half-burned coat for a key or ramp code and finds only worthless counterfoil stubs recording other people’s sold names, while the self-heating cell under the deck ticks closer to its trigger."
     ]
   }
 }
