@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 336175,
-  "passages": 552,
+  "words": 336622,
+  "passages": 553,
   "arcs": [
     {
       "number": 1,
@@ -710,6 +710,13 @@
       "title": "The Third Name",
       "words": 3690,
       "passages": 7
+    },
+    {
+      "number": 89,
+      "numeral": "LXXXIX",
+      "title": "The Stub",
+      "words": 447,
+      "passages": 1
     }
   ]
 }
