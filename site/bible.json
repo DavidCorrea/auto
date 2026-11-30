@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "inside the boxcar of the unknown rig pulling north, Tobin's true name in pine against his chest, Voss's burned coat and counterfoil stubs beside him"
+      "status": "sealed inside the boxcar of the unknown rig, heading north toward Marrow Cut with Voss's coat and counterfoil stubs and Tobin's true name against his chest, unable to reach Voss or open the door or the cooler hatch."
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "sealed in the crew box ahead, blackened hands wired to the port, live cycle confirmed"
+      "status": "sealed in the crew box ahead, hands wired to the port, unreachable as the rig moves north."
     },
     {
       "name": "Silt",
@@ -1181,7 +1181,8 @@
       "Trask offers Beck his proven bunk at Relay Thirteen in exchange for the pine block bearing Tobin's true name, pressing him with the memory of how Beck folded under pressure at Relay Thirteen; Beck's grip slackens but he hasn't released the block.",
       "Beck refuses Trask's offer, breaks for the moving boxcar, and lunges for the open door as the rig pulls north.",
       "Beck catches the moving boxcar, hauls himself inside past Voss's coat and counterfoil stubs with Tobin's true name still against his chest, while Trask's hand closes on empty air on the plate behind him.",
-      "Trask resets his count on the slate after Beck and Voss ride north on the ghost rig, starting from one and chalking forty-one again to make the number land, then leads his column north toward Marrow Cut."
+      "Trask resets his count on the slate after Beck and Voss ride north on the ghost rig, starting from one and chalking forty-one again to make the number land, then leads his column north toward Marrow Cut.",
+      "Beck rides north in the sealed boxcar, finds Voss unreachable in the crew box ahead, discovers a ticking self-heating cell beneath a bolted deck hatch he cannot open, and watches the unresponsive green ramp light of Marrow Cut draw closer as the rig refuses to slow."
     ]
   }
 }
