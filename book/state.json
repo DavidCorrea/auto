@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "at wreck site on dead siding, blocked from claiming Plate 4409 by Dray and pressured by Trask to join the column as uncounted forty-one"
+      "status": "cinder shoulder between Dray's book and Trask's column, still uncounted, hand on the pine block"
     },
     {
       "name": "Calder Voss",
@@ -176,7 +176,7 @@
       "role": "forger; Relay Nine's unlisted keeper of the requisition drum",
       "wants": "to hold every blank card on the line so each name printed passes through his hand, and to collect the plate he bought eleven months ago and never took delivery of",
       "flaw": "keeps a stub of everything he has ever sold and cannot burn one, so the only true record of him rides in his own coat",
-      "status": "lying in cinders at wreck site, silent, has not claimed Plate 4409"
+      "status": "in the cinders off the rail at the wreck site, hands wire-burned, nameless and unable to sign for Plate 4409"
     },
     {
       "name": "Silt",
@@ -1224,7 +1224,8 @@
     ],
     "events": [
       "Beck steps toward Dray's book to sign for Plate 4409, but Dray blocks him under the letter of the bargain—sold to Voss and undelivered—while Trask demands Beck be marked as an uncounted forty-one or the column of forty riders leaves without him.",
-      "Beck argues that Tobin's prior possession and spoken name should claim Plate 4409, but Dray insists the reader is buried under wreckage and his shut book is the only law, while Trask threatens to chalk Beck as an uncounted forty-one and leave him in the ditch."
+      "Beck argues that Tobin's prior possession and spoken name should claim Plate 4409, but Dray insists the reader is buried under wreckage and his shut book is the only law, while Trask threatens to chalk Beck as an uncounted forty-one and leave him in the ditch.",
+      "Voss, from the cinders, tells Beck a ghost can't sign and that he burned the last proof of his own name, so the plate can't pass through him — and Beck understands that claiming Plate 4409 means his own name bolted to his sternum and sellable in Dray's book, as the wreck's sealed cooler ticks faster underfoot and Trask shouts for an answer."
     ]
   }
 }
