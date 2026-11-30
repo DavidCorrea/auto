@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "winch debt paid, still barred from relay work under Paragraph nine, recognized Silt's grease on her glove."
+      "status": "at Culvert Nine with Ivo, preparing to move south on the pedal-rail with Silt walking points, barred from all nodes but committed to showing up for the drum"
     },
     {
       "name": "Kass",
@@ -976,7 +976,8 @@
     ],
     "events": [
       "Dessa Lund's rig weighs in at 38,700 kilos at Vetch Gap — 3,300 short of the 42,000 winter minimum — and Eb Calloway drops the barrier, chalks her plate, and starts the hour.",
-      "Ines Marrow arrives demanding her brother be added to the southbound way-bill, but Calloway refuses — the rig is 3,300 kilos short of the 42,000 minimum, and a name only rides free behind full weight; the crew box with her brother in seat seven adds just over 1,000 kilos, still leaving them 2,000 short; with 47 minutes until the sheet shuts, Ines realizes she's short too and her brother is stuck breathing in a crew box that can't roll."
+      "Ines Marrow arrives demanding her brother be added to the southbound way-bill, but Calloway refuses — the rig is 3,300 kilos short of the 42,000 minimum, and a name only rides free behind full weight; the crew box with her brother in seat seven adds just over 1,000 kilos, still leaving them 2,000 short; with 47 minutes until the sheet shuts, Ines realizes she's short too and her brother is stuck breathing in a crew box that can't roll.",
+      "Rhea discovers the deferred ANZ R-11 cell in Ivo's respirator is going runaway — pressure climbing, thermal delta rising — giving them twelve to fourteen hours before it cooks his chest, and the only bench that can cut it out is Ines Marrow's clinic at Vetch Gap, three hundred miles south on a dark ore line."
     ]
   }
 }
