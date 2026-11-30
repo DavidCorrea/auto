@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 285359,
-  "passages": 473,
+  "words": 286169,
+  "passages": 474,
   "arcs": [
     {
       "number": 1,
@@ -605,8 +605,8 @@
       "number": 75,
       "numeral": "LXXV",
       "title": "Silence Reads as Open",
-      "words": 3588,
-      "passages": 5
+      "words": 4398,
+      "passages": 6
     }
   ]
 }
