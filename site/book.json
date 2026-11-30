@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 420447,
-  "passages": 696,
+  "words": 421125,
+  "passages": 697,
   "arcs": [
     {
       "number": 1,
@@ -900,8 +900,8 @@
       "number": 112,
       "numeral": "CXII",
       "title": "The Line Reopens",
-      "words": 3842,
-      "passages": 5
+      "words": 4520,
+      "passages": 6
     }
   ]
 }

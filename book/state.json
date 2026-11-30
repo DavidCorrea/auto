@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Sorrel Tank doorway, coat open, Harl's copper reading cold at the rim, called on by name as Harl's bunk"
+      "status": "Sorrel Tank apron, coat open, Harl's copper read flat with no difference left to read"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank doorway, now bound by the route rule to post a living chest at the paddle for every sealed rig"
+      "status": "Sorrel Tank north slot, both hands on a bar that will not lift, sixteen days of stores"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "through the slot clamped to Beck, arm still through his"
+      "status": "Sorrel Tank apron, off Beck's ribs, cooling"
     },
     {
       "name": "Deller",
@@ -432,7 +432,7 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": "at the housing, hand on the bank, forty lines answerable in his own hand and one line he cannot name"
+      "status": "Sorrel Tank north slot, hands on the bar"
     },
     {
       "name": "Grier Mabb",
@@ -440,7 +440,7 @@
       "role": "Marrow Cut yard rider, bunk twenty-six, one of Trask's forty",
       "wants": "to pay a dead man's kindness out loud before the cold settles in",
       "flaw": "settles debts in public, in front of whoever is counting",
-      "status": ""
+      "status": "inside Sorrel Tank, still owing a name at the gate"
     },
     {
       "name": "Auditor Vann",
@@ -448,7 +448,7 @@
       "role": "consolidation auditor on Coffey's sweep",
       "wants": "to sign one clean count and carry his own record back up the line unread",
       "flaw": "cannot strike a line he didn't print, so he places it instead, and a placed discrepancy is a findable one",
-      "status": "Sorrel Tank apron, stop logged kept/fed/provable with his wet stamp, standing at the north end listening for the inbound rig"
+      "status": "Sorrel Tank apron, stop stamped kept/fed/provable, refusing to strike the placed forty-first line"
     }
   ],
   "threads": [
@@ -1326,7 +1326,8 @@
       "A rider from the forty who was never told about the switch thanked \"Harl\" for a fire and a covered shift, and pledged to say the dead man's name aloud to Coffey's auditor, leaving Beck holding a borrowed name and a lie with a volunteer attached.",
       "Merrit counted Sorrel Tank's stores at sixteen days, laid down the law that only she and Rudd speak at the audit while Beck keeps his coat open and Kellow stays clamped to him, silenced Grier Mabb's plan to vouch for \"Harl,\" and turned her lamp north — where the trolley's jaw stopped open and a steady, non-swinging light came on above the north points.",
       "Auditor Vann read the take-up spool line by line on the apron, let the nameless forty-first line stand as the desk's own error once Merrit claimed it with her slate, and stamped Sorrel Tank's stop number in its corner before asking which of the forty is Harl.",
-      "Vann read Beck's chest warm at the paddle and logged Sorrel Tank kept, fed, and provable — then told Merrit the sweep will now route its sealed consolidated rigs through her plate-heat gate, each one needing a living chest to count it warm, and that the first is due now."
+      "Vann read Beck's chest warm at the paddle and logged Sorrel Tank kept, fed, and provable — then told Merrit the sweep will now route its sealed consolidated rigs through her plate-heat gate, each one needing a living chest to count it warm, and that the first is due now.",
+      "The sweep's first sealed rig rolled onto Sorrel Tank's apron throwing cell-heat with no chest behind it, the plate-heat reader found no cold difference to read and the gate bar would not lift, and a second bracket lamp came up the north grade behind it."
     ]
   }
 }
