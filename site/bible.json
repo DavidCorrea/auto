@@ -400,7 +400,7 @@
       "role": "old Marrow Cut yard rider, one of Trask's forty",
       "wants": "a bunk and to outlast his cough to the thaw",
       "flaw": "hides how far gone his chest is so no one leaves him behind, so no one knows he's dying until he already has",
-      "status": "rear of the column at Sorrel Tank, plate reading cold and gray, found and silent before Merrit"
+      "status": "lee of Sorrel Tank, out of the lamplight, seated against the steel and unread"
     },
     {
       "name": "Merrit",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": ""
+      "status": "rear of Trask's column, walking into the dark after Harl, empty-handed"
     }
   ],
   "threads": [
@@ -1265,7 +1265,9 @@
           "summary": "Inside Sorrel Tank they cairn Harl out of coal-slag where no reader looks, a rider who knew him thanks \"Harl\" for an old kindness and Beck cannot correct him, and Merrit's lamp turns north as Coffey's auditor comes down the reopened line to count the newly kept stop — the sweep will now route its consolidated cargo through the gate Beck stands behind, and the first thing it sends is a sealed rig no reader can call warm or cold."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Trask's column climbed the last dark grade to Sorrel Tank and found its nine fixed lamp heads cut off and carried away. Merrit came down the shoulder swinging a hand lamp, counted forty-one bodies, and offered forty through her reading gate — a thermopile that reads only heat off copper yard plates — with the unplated boy left in the pump shed. Then her lamp went back to the rear and found old Harl's plate gone gray as the slag, its heat lying flat and going out."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 107
@@ -1273,23 +1275,18 @@
   ],
   "chapter": {
     "arc": 19,
-    "number": 107,
-    "title": "The Lamp Off the Rail",
+    "number": 108,
+    "title": "Forty Names",
     "beats": [
-      "On the last grade in full dark, the column climbs toward Sorrel Tank — a black shape where the node's fixed lights should burn, pulled for Coffey's consolidation sweep — Trask counting his forty at the head with chalk in his fist, Beck's chalk-dashed collar buried in the middle, and old Harl at the very rear folding a blood-soaked glove in on itself; a hand lamp swings off the rail ahead and a woman's voice orders them to stand where they are.",
-      "The woman comes down the rail bed with her lamp — Merrit, keeper of Sorrel Tank's reading gate for the sweep — and walks the halted line with a dry, needling tongue, counting bodies aloud the way the gate will count them; she reaches the end of the column, marks forty-one, and tells Trask his slate carries forty names while her gate passes only what it can match.",
-      "Trask sets his feet and holds up the chalk — a man he marks exists, that is his whole law and the only one that's kept forty people fed — and Merrit lays out the reader: the reading gate reads plate-heat, the yard plate wired at each rider's sternum, and it opens a body through only when the plate reads warm over a living chest that answers the name on the slate; she swings the lamp to Beck and finds a bare collar, a chalk dash, and no plate to read at all.",
-      "The trap closes: forty plates will read warm and answer, and the forty-first body offers the gate nothing to read, so Merrit means to walk the forty through and leave the extra standing out in the cold — one clean count is the only thing keeping Sorrel Tank off Coffey's dissolve-list, and one unread body is the discrepancy that erases the stop; Trask will not leave a boy he has not yet named to freeze on the rail.",
-      "At the rear Harl's cough folds him against the tank's cold flank; he wipes the glove, tucks the blood out of sight, and waves off the hand that reaches for him — hiding how far gone his chest is so no one counts him out — while Merrit's lamp drifts back down the line and stops on the plate at his sternum, reading thin and gray.",
-      "Merrit names her terms — the gate cycles once, the forty pass as forty, the unread body stays behind — then turns to wake the reader, her lamp swinging back a last time to find Harl's plate gone grayer still; the column stands caught between a boy the gate cannot read and an old man the cold is quietly reading on their behalf."
+      "While Merrit's back is turned at the housing, Harl walks himself out of the lamplight into the lee of the tank, folds his bloody glove onto his knee, tells Kellow the back of a column is always the warmest place to freeze, and sits down against the steel on purpose — and the next time the lamp swings its wide slow arc twice, the rear of the file is empty.",
+      "Merrit comes back down the file to read the forty-first and finds a man sitting, unhurried, breath gone shallow; she holds her palm a hand's width over the copper, gets nothing, says the number out loud the way she says all of them — \"Forty\" — and Kellow, who has just been handed the glove, tells her exactly what she is.",
+      "Harl says the hard number to the people who can't act on it, thanks Merrit for not softening it, and stops; and in front of forty witnesses the plate goes from blood-warm to air-cold in the time it takes Kellow to swear once, copper having no memory, so the rule everybody just learned is what makes the next move possible.",
+      "Merrit wakes the reader — the bread-box housing lights, a hundred soldered dots come up green, the bar waits — then works the arithmetic out loud: thirty-nine lines already spoken off her slate, Harl's line still unwritten, and one warm slot the cycle will fill with whatever plate crosses it, so a dead man's name is still spendable and the boy in the middle has none.",
+      "The column takes the gift up before Trask can stop it — riders in the threes arguing forty fed through winter against one chalked name, a bunkmate saying Harl would hand it over and just did, voices climbing until Trask puts the chalk stub on the nearest chest to hold the line — and while they argue Beck steps out of the middle, lifts Harl's plate off the dead man's skin with his bare hand, and holds the warm copper flat to his own sternum.",
+      "Beck opens his coat under the lamp and asks Merrit to read him; she names the price instead — a rider clamped to his side the whole crossing to keep the ten seconds from slipping, and a tie-counter who must chalk a name he already chalked onto a boy not wearing it — and Trask puts his hand flat over his slate, refuses to spend a chalked man's death on a lie, while behind him the reader sits green and empty, waiting for a plate."
     ],
     "events": [
-      "Trask's column climbs the dark final grade to a lightless Sorrel Tank, Trask chalking his forty at the head with Beck unplated in the middle and Harl hiding his bloody glove at the rear, until a hand lamp swings off the rail and a woman's voice orders them to stand.",
-      "Merrit, keeper of Sorrel Tank's consolidation reading gate, walks the halted column counting forty-one bodies aloud, then informs Trask his slate carries forty names while her gate passes forty bodies — a mismatch that leaves one body unaccounted.",
-      "Trask declared his mark-is-existence law and Merrit explained that her reading gate matches a warm sternum plate to a name on the sweep's count slate, then found Beck's chest bare with only a smeared chalk dash and nothing for the head to write.",
-      "Merrit lays out the gate's rule — a plate must hold heat through a slow ten-count while the bar cycles — and states her terms that forty pass and the forty-first stays on the rail, while Trask refuses to leave Beck and Beck offers to walk on.",
-      "Old Harl hides his failing chest from Kellow at the rear, and Merrit's returning lamp settles on his plate and reads it cold and gray.",
-      "Merrit interrogates Harl's cold plate and tells him the gate will pass only forty warm bodies while any cold or unread one becomes the discrepancy that dissolves her stop, then turns to wake the reader and swings her lamp back to find Harl's plate grayer still."
+      "With Merrit's back turned at the reader housing, Harl walked himself into the lee of the tank, told Kellow the rear of a column is the warmest place to freeze, folded his bloody glove onto his knee and sat down on purpose, and by the lamp's next two swings the rear of the file was empty."
     ]
   }
 }
