@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 301916,
-  "passages": 497,
+  "words": 302742,
+  "passages": 498,
   "arcs": [
     {
       "number": 1,
@@ -633,8 +633,8 @@
       "number": 79,
       "numeral": "LXXIX",
       "title": "The Next Silent Node",
-      "words": 3175,
-      "passages": 4
+      "words": 4001,
+      "passages": 5
     }
   ]
 }
