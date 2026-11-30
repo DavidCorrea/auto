@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "southbound on the empty coal rake below Vetch Gap, one void drum-printed card, no badge, barred on every board"
+      "status": "riding southbound on an empty coal rake, badge stripped, carrying a warm void card printed with her name, hearing unexplained ticking from the lead boxcar."
     },
     {
       "name": "Kass",
@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "inside Dessa Lund's sealed southbound, aft of the eleven cans, riding as Halla Sim with a skinned palm and no name on any sheet"
+      "status": "southbound aboard Dessa Lund's rig under Halla Sim's printed name, unlisted Anza provisional, carrying the burned Miko-of-Anza stub."
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "Vetch Gap apron ice, vouch box empty and clamped, draw gone, no node or count given"
+      "status": "southbound aboard Dessa Lund's rig, claimed for bunk seven Vetch Gap to Kettering, vouch box empty and unsigned."
     },
     {
       "name": "Cira",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "rig short and ramped shut, uncounted runner lashed aft of the cans"
+      "status": "cleared Vetch Gap with eleven cans aboard, southbound departed toward Kettering."
     },
     {
       "name": "Eb Calloway",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "Vetch Gap clinic, struck off Calloway's column, door shut on her brother"
+      "status": "at Vetch Gap clinic, struck off Calloway's column, her brother breathing in a bunk, toll paid with her kit and ring."
     },
     {
       "name": "Starling",
@@ -312,7 +312,7 @@
       "role": "Vetch Gap line-hand running the warn-down north",
       "wants": "the warn delivered to the junction before the bell so no node sends a rig into a shut gate",
       "flaw": "trusts a chalked slate over anything a person says.",
-      "status": "driving the lowboy and the drum north to Relay Eleven, not on any column, to turn the stack by hand"
+      "status": "rode the requisition drum north to Relay Eleven as line-hand, then returned to Vetch Gap."
     },
     {
       "name": "Piet",
@@ -328,7 +328,7 @@
       "role": "coast-roster walker/trader",
       "wants": "a winter bunk draw on the board before the bell",
       "flaw": "treats every name as cargo and every person as a transaction, so she can't carry a name without calculating its weight",
-      "status": "Vetch Gap apron, draw chalked closed, carries the burned Miko-of-Anza stub and a palm print"
+      "status": "chalked Miko's substitution on her coast-roster slate and noted the substitution in her book."
     },
     {
       "name": "Hob Rill",
@@ -337,6 +337,22 @@
       "wants": "a warm cage with his count chalked on a slate",
       "flaw": "swears himself to whoever is nearest and warmest, so he'll pledge to the cage just to stop shaking",
       "status": ""
+    },
+    {
+      "name": "Pike",
+      "pronouns": "they/them",
+      "role": "stowaway scavenger",
+      "wants": "the drum to print their name so they exist on some board",
+      "flaw": "believes any name is better than no name",
+      "status": ""
+    },
+    {
+      "name": "Gale",
+      "pronouns": "he/him",
+      "role": "brake-hand on the empty coal rake",
+      "wants": "to get the rake to the yard without an unscheduled stop",
+      "flaw": "trusts the brake wheel and the lockout over any signal or person",
+      "status": ""
     }
   ],
   "threads": [
@@ -344,18 +360,10 @@
     "Who is running Relay Nine's apron now — the figure in the door with the hand lamp (4409 scratched in its base) and the machine still printing behind it — and whether Tobin's seized tender and its crew ever get logged there.",
     "Whether the rider who left the 4409 lamp and walked into the ditch comes back for the name that was once wired to that plate.",
     "Coombs's chalk line for the nameless woman reads only \"woman, forty, cough, no name given\" — thin paper for a desk to log a live body on",
-    "The drum's blind feed printed Halla Sim and Ines Marrow as living crew — two names neither asked for — and the cards now run on the line for every reader to Kettering; what happens when those readers act on names the women never chose?",
-    "the tallow in the drum has gone clear at the edges and the cell is still ticking faster than a heart"
+    "the tallow in the drum has gone clear at the edges and the cell is still ticking faster than a heart",
+    "The drum’s cell is ticking faster than a heart and its tallow has gone clear at the edges, waiting for the next print."
   ],
   "facts": [
-    "Amil cut Ansel Rusk into a pine block before two witnesses and lost the M off their own plate, which reads only A and L; the knife lies flat and unpicked.",
-    "Beck carries the pine block cut with Ansel Rusk, ten paces up the dark off the spur, going cold; his turn toward tender or shed is unresolved. Cira could not force the name read at the shed with only one witness.",
-    "Ospina's ring went from double-time to a single steady red as Kettering read File 2244 line by line over forty minutes; she holds File 2244 and the chipped crescent die at the foot of the grade, did not take Tobin off the moving rig, and said oh-eight-hundred came early.",
-    "Kass wrote Ansel Rusk into her dispatcher margin as living crew with Beck's witness mark; Plate 4409 is listed in service and Tobin is neither derelict nor cargo.",
-    "Tobin used his final start on the coast tender, drove it onto Relay Nine's warm apron, and the engine seized there; he stands on the warm grate with plate 4409 wired to his sternum, breathing steam.",
-    "Ospina's seal authority ring reads dead red after Kettering read File 2244; her hold flimsy is ruined and illegible, and she carries File 2244 and the chipped crescent die onto Relay Nine's apron.",
-    "Beck carried the cell-less lamp base to the apron, helped jam the wedge under the tender's wheel, and is with Tobin at Relay Nine.",
-    "A figure stands in Relay Nine's open door holding a hand lamp, did not come out to help, shone the lamp on Tobin's plate number 4409, and something inside the door began to print.",
     "Cira's count in the cut below reached one hundred and ended.",
     "Tobin wrote Vossler Kray on a Relay Nine common-stock card; Wren Cardoso countersigned it and Adisa Bale stamped it Kettering red as living crew.",
     "Coombs caged Voss north under the stub name Calder Voss and logged Tobin as drum hand and Beck as a warm bunk on his chalk slate at Relay Nine.",
@@ -387,7 +395,15 @@
     "A nameless burned man remains on Relay Twelve’s floor as the fifth mouth, unlogged; Teague wrote “ONE MORE MOUTH. NO NAME GIVEN. FIVE ON THE NODE. TEN DAYS” on the slate but left it unclosed, and the slate then went dark.",
     "Sim read a name on the dead reader’s ribbon but lied about knowing it; she and Ondine burned the ribbon in the stove, and forty matches remain.",
     "At Kettering, the requisition drum printed a name as living crew with no hand at the keys, and a second card began to rise behind it.",
-    "A driverless sealed rig rolled off the main onto an off-book spur toward Marrow Cut with its ramp-light amber and cell ticking; Marrow Cut has not answered a channel in nine days."
+    "A driverless sealed rig rolled off the main onto an off-book spur toward Marrow Cut with its ramp-light amber and cell ticking; Marrow Cut has not answered a channel in nine days.",
+    "Calloway's Vetch Gap scale required live weight to hold the barrier; Ines Marrow stood on the plate and paid with her medical kit and dead seal ring.",
+    "Miko fed a blank card to the requisition drum at Vetch Gap, but the blind feed logged Ivo ANZ as drum hand for the resonator housing on the northbound lowboy.",
+    "Rhea drove the lowboy north with Ivo strapped to the drum's drive as live weight, then rode south on an empty coal rake carrying a voided card printed RHEA, ANZ, POST: RESONATOR HOUSING, COLUMN FULL, COPY VOID.",
+    "Vetch Gap's crew column is logged full (Rhea hand, Ivo hand, Silt points), so the node is kept and its people eat through winter.",
+    "Miko and Halla Sim rode south on the southbound under Sabra Dunn's chalked substitution, with Halla listed for bunk seven Vetch Gap to Kettering.",
+    "Ines Marrow remains at the Vetch Gap clinic with Ivo breathing on his own after the cell was removed and placed in a lead bucket.",
+    "Rhea is barred from every relay board on the line (ANZ-MECH-112, Paragraph nine) but carries a machine-printed card bearing her name.",
+    "A hand lamp winks on the ore spur toward Culvert Nine, unanswered."
   ],
   "arcs": [
     {
@@ -995,34 +1011,63 @@
         "Ines read the Gap rule aloud — the southbound carries whoever's written on the crew sheet when the hour shuts, and everything else winters behind the barrier. Miko sold her bunk to make Dessa's eleven cans count as freight, but the rig weighed 41,930, still seventy kilos shy of the gate's 42,000, so Calloway refused to weigh her, wiped the slate back to sixty minutes, and chalked a fresh northbound column: Rhea hand, Ivo hand, Silt points. Ivo's cell ticked down to four hours, and the requisition drum pushed a blank card up under its horse blanket, waiting on a hand.",
         "At Vetch Gap, Ines refused to sign Ivo onto the southbound without true paper. Rhea wrote her barred name into the requisition drum's crew column, Wren countersigned it bare-palmed, and the blind feed printed three cards — one blank that blew north, then HALLA SIM and INES MARROW, crew box filled, vouch box empty. Calloway weighed the women but not the names, so Dessa put Rhea on the throttle and jumped; Rhea drives north with the drum while Ines takes a hot saw to her brother.",
         "Starling weighed Halla Sim and Ines Marrow as live crew at Kettering and signed the hold sheet binding their names to the line before oh-eight-hundred. Sabra and Hob left the dead relay to walk south and claim Halla for a bunk draw. Rhea drove north with the requisition drum while her brake line failed and a sealed headlight rig closed behind her, and Ines pulled the ticking cell from Ivo’s chest at the Vetch clinic.",
-        "At Vetch Gap, Calloway weighs Dessa’s rig five kilos light and wipes the crew slate after the bell, ruling that anything behind the sheet winters at the Gap. Ines pays the shortfall with the medical kit and her dead seal ring, securing the rig’s departure while Miko and Halla are dumped onto the apron ice under the falling ramp. A coast-roster walker reaches them reading Halla Sim’s name as a bunk draw, and the sealed headlight rig behind Dessa closes its own ramp with its cell still ticking."
+        "At Vetch Gap, Calloway weighs Dessa’s rig five kilos light and wipes the crew slate after the bell, ruling that anything behind the sheet winters at the Gap. Ines pays the shortfall with the medical kit and her dead seal ring, securing the rig’s departure while Miko and Halla are dumped onto the apron ice under the falling ramp. A coast-roster walker reaches them reading Halla Sim’s name as a bunk draw, and the sealed headlight rig behind Dessa closes its own ramp with its cell still ticking.",
+        "Miko and Halla Sim land on the Vetch Gap apron ice as the southbound ramp seals behind them, and coast-roster walker Sabra Dunn claims Halla for a bunk draw by reading her name off a slate. Miko feeds a blank card to the requisition drum to save her, but the blind feed logs Ivo ANZ as drum hand on the northbound lowboy instead. Ines Marrow stands on Calloway's scale plate as live weight, strikes her own mark from the column, and Rhea drives north with her brother strapped to the drum's drive before riding south on an empty coal rake with a voided card printed in her own name."
       ],
+      "summary": "Calloway held Dessa Lund's rig at Vetch Gap until Ines Marrow paid the weight with her kit and dead seal ring, freeing the rig but stranding Miko and Halla on the apron. Miko fed a blank card to the requisition drum, but the blind feed logged Ivo as drum hand instead, sending Rhea north with her brother bolted to the drive and then south on a coal rake with a void card bearing her name. Vetch Gap's column is logged full, so the node eats through winter. Ines stays at the clinic with Ivo breathing on his own, while Miko and Halla ride south under Halla's printed name.",
+      "isClosed": true,
+      "firstChapter": 80
+    },
+    {
+      "title": "Dead Card",
+      "question": "Can Rhea stop the requisition drum from printing her name as live weight before the coal rake reaches the yard?",
+      "goal": "Rhea rides a southbound empty coal rake with a self-printing requisition drum in the boxcar and must keep it from offloading her as cargo at the next node, ending with the drum jammed and her name off every board.",
+      "author": "nvidia/nemotron-3.5-super-vl:free",
+      "plan": [
+        {
+          "title": "The Brake Wheel",
+          "summary": "Rhea rides the rear gondola of an empty southbound coal rake when brake-hand Gale opens the lead boxcar and reveals a warm requisition drum already printing a card bearing her name with no hand at the keys."
+        },
+        {
+          "title": "The Third Name",
+          "summary": "A stowaway named Pike steps from the shadows and says the drum prints a name on every third cell-tick, and each print makes the name heavier until the rail-yard claw sorts it as live weight; the drum prints Pike's name while its tallow goes clear at the edges."
+        },
+        {
+          "title": "The Stub",
+          "summary": "Gale locks the boxcar from outside and refuses to unschedule a stop, so Rhea cannot leave until the yard; she matches her void card to the drum's output and realizes it is copying her name, not inventing one."
+        },
+        {
+          "title": "Cell Chamber",
+          "summary": "Rhea smashes the drum's glass cell housing with her wrench and finds the self-heating cell ticking faster than a heart, while Gale pounds on the door and the drum starts its third print cycle."
+        },
+        {
+          "title": "Burn the Copy",
+          "summary": "Rhea feeds her void card into the clear-edged tallow chamber where the cell burns paper; the drum jams, the ticking stops, and Pike's printed name turns to ash before it can lock to the board."
+        },
+        {
+          "title": "The Yard",
+          "summary": "The coal rake rolls past Relay Fifteen without stopping because no live weight was offloaded, Gale drops the boxcar at a siding, and Rhea steps onto the gravel with no card, no badge, and no name on any board."
+        }
+      ],
+      "chapterSummaries": [],
       "summary": "",
       "isClosed": false,
-      "firstChapter": 80
+      "firstChapter": 87
     }
   ],
   "chapter": {
-    "arc": 14,
-    "number": 86,
-    "title": "Miko of Anza",
+    "arc": 15,
+    "number": 87,
+    "title": "The Brake Wheel",
     "beats": [
-      "Sabra Dunn catches Miko and Halla on the apron ice and reads Halla Sim’s name off her slate as a coast-roster bunk draw, claiming the printed name like cargo; Miko steps between them and offers her own provisional loader’s badge in trade, but Sabra produces a burned name-stub with Miko’s real name and says Anza’s board is closed.",
-      "Halla will not speak her node or her count, so Miko writes Halla Sim on a blank card and feeds it into the northbound requisition drum’s crew slot beneath the two printed cards, claiming the duplicate as her own passage; the drum accepts it and kicks back a receipt naming Rhea’s brother as the next drum hand.",
-      "Ines refuses Calloway’s chalked hand slot on the northbound drum and stays at the Vetch clinic with her brother in seat seven and the medical kit, trading her chalked slot back so the gate stays open long enough for the northbound to clear.",
-      "Rhea reaches the Vetch turnout with her brake line failing but is barred from every board, so she cannot sign the drum herself; she watches line-hands carry Ivo out on a clinic door and strap him to the resonator housing as the drum hand the receipt named, his respirator ticking against the cell’s twelve-hour count.",
-      "Miko, left with no name on any sheet, climbs aboard Dessa’s southbound rig under Halla Sim’s chalked count—the last open count on the slate—and rides aft of the eleven cans as the ramp comes down while Halla stays on the ice with her empty vouch box.",
-      "The northbound drum pulls out of Vetch Gap with Ivo strapped to the resonator as drum hand while Rhea’s brake line holds just long enough to clear the grade.",
-      "Rhea turns south on a coal rake with one printed card and no badge, Ines closes the clinic door with her brother breathing inside, and Miko rides south under a count that isn’t hers as the unknown rig’s hand lamp winks from the ore spur."
+      "Rhea rides the rear gondola of the empty southbound coal rake, coat collar up against the freeze, her relay badge stripped and only a machine-printed void card in her pocket; she left her brother Ivo breathing on his own back at Vetch Gap and is running the line to disappear before anyone reads her name. Under the wind she hears a steady ticking coming up through the couplings from the lead boxcar ahead — quick, too quick, faster than a heart.",
+      "Rhea crawls forward along the frost-slick rake, hand over hand across the coupling pins, because she knows that ticking: it's a requisition drum's self-heating cell, the sealed cell that keeps a name-card printer warm enough to stamp, the same machine that printed her void card at Vetch Gap. A hand lamp swings up out of the dark ahead and a voice tells her to get back where she belongs.",
+      "She reaches the lead boxcar and meets Gale, the brake-hand, a man who trusts his brake wheel and his lockout over any signal or any person; they bicker while the cold bites — he will not make an unscheduled stop for anything, schedule or no schedule, and he's been ordered to keep this car locked till the yard. He admits the boxcar has ridden warm the whole run and he doesn't like a warm car he can't explain, so he thumbs the lockout to prove to her there's nothing in it.",
+      "The lead boxcar door swings open and warm air rolls out into the freeze like breath; Gale lifts his lamp across the decking and there sits the requisition drum alone, no hands at its keys, its glass cell housing glowing from the inside and ticking fast. Paper is already sliding out of the print slot.",
+      "Rhea leans into the lamplight and reads the card the drum has printed with no one standing there — her own name, RHEA, in wet machine ink — as her hand finds the void card in her coat gone strangely warm, and behind the first card a second blank begins to rise in the drum's throat, the ticking quickening to match."
     ],
     "events": [
-      "Sabra Dunn claims Halla Sim's printed name as a valid coast-roster bunk draw, produces a burned name-stub proving Miko's real identity and that Anza's board is closed, and demands Halla board the southbound rig while the ramp seals; Halla stays silent.",
-      "Halla refuses to give her node or count, so Miko writes Halla Sim on a blank card and feeds the northbound drum's crew slot, which accepts the live name, voids the copy, and prints a receipt assigning the berth to Ivo as drum hand.",
-      "Ines refused Calloway's chalked hand slot and bought it struck by standing as live weight on the scale plate, holding the barrier up while the northbound cleared — and the drum had already filled the column with her brother's name.",
-      "Rhea arrives at Vetch Gap with the failing-brake lowboy and watches line-hands strap her brother Ivo into the drum's resonator housing as the live drum hand, the receipt having named him; she cannot sign the drum herself due to her barred status.",
-      "Sabra closed her coast-roster draw by chalking Miko's bare palm as Halla Sim, Miko went in under the southbound's falling ramp with no name of her own, Halla stayed on the ice with her empty vouch box, and the unweighed body lashed aft of the cans coughed and spoke.",
-      "Rhea clears the grade marker with a failing brake line; the drum accepts Ivo as live hand; Vell, a Vetch Gap line-hand, rides the lowboy north to monitor the drum and the ticking cell, warning that Relay Eleven is dark.",
-      "Rhea took Ivo off the northbound drum and left Vell driving it to dark Relay Eleven, carried him back down on an empty coal rake to Ines's clinic, and rode south herself with the drum's void card in her coat and no badge while a hand lamp winked on the ore spur."
+      "Rhea rides the rear gondola of an empty southbound coal rake and hears an unexplained, fast ticking coming through the couplings from the lead boxcar ahead."
     ]
   }
 }
