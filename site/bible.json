@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "inside Sorrel Tank, coat open at the throat, Kellow's arm through his"
+      "status": "Sorrel Tank doorway, coat open, Harl's copper reading cold at the rim, called on by name as Harl's bunk"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank doorway, lamp north, torn forty-first line in her coat pocket"
+      "status": "Sorrel Tank apron, her hand named on the forty-first line, slate in the lamp beam"
     },
     {
       "name": "Kellow",
@@ -440,6 +440,14 @@
       "role": "Marrow Cut yard rider, bunk twenty-six, one of Trask's forty",
       "wants": "to pay a dead man's kindness out loud before the cold settles in",
       "flaw": "settles debts in public, in front of whoever is counting",
+      "status": ""
+    },
+    {
+      "name": "Auditor Vann",
+      "pronouns": "he/him",
+      "role": "consolidation auditor on Coffey's sweep",
+      "wants": "to sign one clean count and carry his own record back up the line unread",
+      "flaw": "cannot strike a line he didn't print, so he places it instead, and a placed discrepancy is a findable one",
       "status": ""
     }
   ],
@@ -1316,7 +1324,8 @@
     "events": [
       "Inside Sorrel Tank the riders bury Harl nameless under a cairn of warm coal-slag, forbidden by Trask to speak or mark any name, while his copper cools on Beck's chest and the trolley keeps chattering on the far side of the dropped pin.",
       "A rider from the forty who was never told about the switch thanked \"Harl\" for a fire and a covered shift, and pledged to say the dead man's name aloud to Coffey's auditor, leaving Beck holding a borrowed name and a lie with a volunteer attached.",
-      "Merrit counted Sorrel Tank's stores at sixteen days, laid down the law that only she and Rudd speak at the audit while Beck keeps his coat open and Kellow stays clamped to him, silenced Grier Mabb's plan to vouch for \"Harl,\" and turned her lamp north — where the trolley's jaw stopped open and a steady, non-swinging light came on above the north points."
+      "Merrit counted Sorrel Tank's stores at sixteen days, laid down the law that only she and Rudd speak at the audit while Beck keeps his coat open and Kellow stays clamped to him, silenced Grier Mabb's plan to vouch for \"Harl,\" and turned her lamp north — where the trolley's jaw stopped open and a steady, non-swinging light came on above the north points.",
+      "Auditor Vann read the take-up spool line by line on the apron, let the nameless forty-first line stand as the desk's own error once Merrit claimed it with her slate, and stamped Sorrel Tank's stop number in its corner before asking which of the forty is Harl."
     ]
   }
 }
