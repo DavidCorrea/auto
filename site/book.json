@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 287561,
-  "passages": 476,
+  "words": 288337,
+  "passages": 477,
   "arcs": [
     {
       "number": 1,
@@ -612,8 +612,8 @@
       "number": 76,
       "numeral": "LXXVI",
       "title": "The Tick Spaces Out",
-      "words": 1392,
-      "passages": 2
+      "words": 2168,
+      "passages": 3
     }
   ]
 }
