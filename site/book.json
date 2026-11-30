@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 401697,
-  "passages": 669,
+  "words": 402386,
+  "passages": 670,
   "arcs": [
     {
       "number": 1,
@@ -872,8 +872,8 @@
       "number": 108,
       "numeral": "CVIII",
       "title": "Forty Names",
-      "words": 588,
-      "passages": 1
+      "words": 1277,
+      "passages": 2
     }
   ]
 }

@@ -400,7 +400,7 @@
       "role": "old Marrow Cut yard rider, one of Trask's forty",
       "wants": "a bunk and to outlast his cough to the thaw",
       "flaw": "hides how far gone his chest is so no one leaves him behind, so no one knows he's dying until he already has",
-      "status": "lee of Sorrel Tank, out of the lamplight, seated against the steel and unread"
+      "status": "seated against the tank steel in the lee, breath shallow, plate reading cold"
     },
     {
       "name": "Merrit",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "at Sorrel Tank's reading gate, having found Harl's cold plate and named the discrepancy terms, moving to wake the reader for a single forty-body cycle"
+      "status": "three paces up the grade from the lee of Sorrel Tank, cycle unrun"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "rear of Trask's column, walking into the dark after Harl, empty-handed"
+      "status": "rear of the file, holding Harl's folded glove"
     }
   ],
   "threads": [
@@ -1286,7 +1286,8 @@
       "Beck opens his coat under the lamp and asks Merrit to read him; she names the price instead — a rider clamped to his side the whole crossing to keep the ten seconds from slipping, and a tie-counter who must chalk a name he already chalked onto a boy not wearing it — and Trask puts his hand flat over his slate, refuses to spend a chalked man's death on a lie, while behind him the reader sits green and empty, waiting for a plate."
     ],
     "events": [
-      "With Merrit's back turned at the reader housing, Harl walked himself into the lee of the tank, told Kellow the rear of a column is the warmest place to freeze, folded his bloody glove onto his knee and sat down on purpose, and by the lamp's next two swings the rear of the file was empty."
+      "With Merrit's back turned at the reader housing, Harl walked himself into the lee of the tank, told Kellow the rear of a column is the warmest place to freeze, folded his bloody glove onto his knee and sat down on purpose, and by the lamp's next two swings the rear of the file was empty.",
+      "Merrit came down the file, held her palm over Harl's copper and got no heat, said \"Forty\" into her slate, and Kellow told her she was a gate that writes down what its own hand got; Merrit ordered them out of her lee and revealed the sweep's crew had taken her lamp heads and will return with a reader that needs no human hand."
     ]
   }
 }
