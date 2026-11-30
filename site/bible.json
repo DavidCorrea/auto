@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "Vetch Gap scale platform, written in Calloway's northbound chalk column as HAND, unsigned"
+      "status": "Vetch Gap clinic, preparing to operate the requisition drum crank to generate true paper for northbound weight"
     },
     {
       "name": "Kass",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "eleven cans loaded and weighed as counted freight on the OH-800 sheet; her rate sheet is 230 kilos light"
+      "status": "Vetch Gap scale, holding northbound column with three chalked names (Rhea hand, Ivo hand, Silt points), 51 minutes on slate"
     },
     {
       "name": "Eb Calloway",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "brother in seat seven graying out, pen hovering over crew sheet, decision pending"
+      "status": "Vetch Gap clinic, committed to cutting Ivo while her brother fades in seat seven of southbound crew box (51 minutes until sheet shuts)"
     },
     {
       "name": "Starling",
@@ -975,7 +975,8 @@
       ],
       "chapterSummaries": [
         "At Vetch Gap, Calloway holds Dessa Lund's rig at the gate — 38,700 kilos against the 42,000 the southbound needs to roll — while Ines Marrow's brother breathes in seat seven of the crew box and the sheet shuts within the hour. Three hundred miles north, Rhea finds the ANZ R-11 cell in Ivo's respirator has a live trigger and about twelve hours left, and the only bench that can cut it out is Ines's clinic. Dessa promises to find the weight, then sees a shape in the culvert ice that isn't rock.",
-        "Rhea hauled her brother Ivo — a live ANZ R-11 cell ticking in his respirator, hours from cooking — from Culvert Nine to Vetch Gap by pedal-rail and ore rake, while at the Gap Miko burned her loader's badge for a southbound bunk and found it promised to Halla Sim, who wouldn't give her real name. Rhea reached the scale with the clock in single digits, and Dessa named her price: ride the requisition drum north as its hand and stand on Calloway's plate as live weight, or Ivo winters on a bicycle with a man who walks."
+        "Rhea hauled her brother Ivo — a live ANZ R-11 cell ticking in his respirator, hours from cooking — from Culvert Nine to Vetch Gap by pedal-rail and ore rake, while at the Gap Miko burned her loader's badge for a southbound bunk and found it promised to Halla Sim, who wouldn't give her real name. Rhea reached the scale with the clock in single digits, and Dessa named her price: ride the requisition drum north as its hand and stand on Calloway's plate as live weight, or Ivo winters on a bicycle with a man who walks.",
+        "Ines read the Gap rule aloud — the southbound carries whoever's written on the crew sheet when the hour shuts, and everything else winters behind the barrier. Miko sold her bunk to make Dessa's eleven cans count as freight, but the rig weighed 41,930, still seventy kilos shy of the gate's 42,000, so Calloway refused to weigh her, wiped the slate back to sixty minutes, and chalked a fresh northbound column: Rhea hand, Ivo hand, Silt points. Ivo's cell ticked down to four hours, and the requisition drum pushed a blank card up under its horse blanket, waiting on a hand."
       ],
       "summary": "",
       "isClosed": false,
@@ -984,23 +985,18 @@
   ],
   "chapter": {
     "arc": 14,
-    "number": 82,
-    "title": "The Gap rule",
+    "number": 83,
+    "title": "Live weight",
     "beats": [
-      "Ines Marrow climbs onto the scale platform with her brother's way-bill crushed in her fist and reads the Gap rule to the apron: the southbound carries whoever is written on the crew sheet when the chalk strikes the hour, everything else stays behind the barrier to winter, so a way-bill is only paper and the rig rolls on weight it's still three thousand kilos short of.",
-      "Barred off every southbound board since Paragraph nine, Rhea sees the only column that will still take her hand is the drum's crew, which runs north, away from the bench where Ivo has to stay to have the cell cut out — and Silt warns that Calloway's scale is a plate over a pit that eats whatever's set on it.",
-      "Miko, who burned her C9-047 badge for the one line that is her single road off the Interior before winter, watches Ines's brother gray out in seat seven and offers the trade: strike her name and write Dessa's eleven unlisted cans into the freed line as counted freight.",
-      "Ines scratches Miko through and inks the cans in; Calloway runs the platform — a deck over a pit, a needle, a stick of chalk — the count leaps to just under 42,000, and he wipes out the hour and chalks a fresh one sixty minutes on, the first time he's ever bent his own clock.",
-      "Now unlined and behind the barrier, Miko and Sim face wintering as the two bodies the sheet won't carry; Rhea quietly asks Sim for the third name she keeps behind her teeth as a possible line, Sim refuses until someone she trusts asks, and Ivo's reader ticks past a single digit.",
-      "Calloway — who reads a face as tonnage and hasn't stopped looking at the unweighed shape in the culvert ice — carries his chalk to a fresh column headed NORTHBOUND that isn't his gate's to write and hands three names into it, Rhea, Ivo, and Silt, counting them out of the cold no southbound will take; behind him the drum pushes up the edge of a blank card."
+      "Rhea hauls Ivo — breathing on the ticking ANZ R-11 cell, four hours off cooking — onto Ines Marrow's clinic bench, the only cutter on the line that can pull a live cell without killing the patient, and has to hold Calloway's \"no live cell winters in my gate\" rule off long enough for Ines to open him, while Ines keeps one eye on her own brother graying in seat seven of the stuck southbound.",
+      "Barred off every board by Paragraph nine and facing a slow winter behind the barrier, Rhea goes to the requisition drum under Dessa's horse blanket — the one manifest no desk controls — and Dessa names both the rule and her price: a name in the crew column plus a second living hand's countersign prints as true paper no desk can void, but the drum's blind feed keeps queuing names, and the second a living hand takes the crank the queue prints true and you don't get to pick who — in exchange Rhea works it north before the scale deck glazes shut.",
+      "Dessa writes RHEA — DRUM HAND into the crew column in block hauler's letters, making Rhea cargo and crew at once — a hand the northbound carries, since the northbound runs on hands and chalk, not weight — bound for Dessa's own lowboy, light now that Miko's cans are off it.",
+      "Wren Cardoso walks up the northbound road under her Kettering summons and countersigns Rhea's line as the second living hand, turning it true paper — and for the ex-lid-hand who'd sooner be nobody than the woman who sealed a man to death, putting her name behind a living body costs her more than the badge she already burned.",
+      "Rhea takes the drum's crank and the blind feed goes live under her hand — rollers bite, the crew column feeds the queue, and she stops being a barred no-one and becomes live weight, bound to carry the drum till it's delivered at Kettering — as the first blank card starts to rise.",
+      "The drum prints two cards with no hand at the keys but Rhea's on the crank: HALLA SIM, the third name Halla never spent, feeding out two feet from where she stands behind the barrier, and INES MARROW, named while she's elbow-deep saving Ivo — both true paper now, running out onto the line for every reader to Kettering, as Dessa throws the hitch and the light lowboy rolls north into the ice."
     ],
     "events": [
-      "Ines Marrow reads the Gap rule aloud on the scale platform — southbound takes only those on the crew sheet when the hour strikes, everything else winters behind the barrier — while the rig sits 3,000 kilos short, her brother holds seat seven with a way-bill, and Ivo's ANZ R-11 cell ticks down on Rhea's stretcher awaiting Ines's clinic bench.",
-      "Rhea realizes her Paragraph nine bar leaves only the northbound drum's crew column as an option, but that runs away from Ines's clinic where Ivo needs the cell cut out; Silt warns the scale is a trap door that will open and consume whatever weight hits true, and Calloway prepares to chalk the sheet with his eyes on the culvert's hidden weight.",
-      "Miko offers to trade her southbound bunk for Dessa's eleven unlisted cans to be written as counted freight; Ines considers the offer with her pen hovering over the crew sheet.",
-      "Ines struck Miko from the crew sheet and inked Dessa's eleven cans in as counted freight, Calloway weighed the rig at 41,930 — seventy kilos short of the 42,000 the gate needs — refused to weigh Miko herself, and wiped the hour to chalk sixty fresh minutes, the first time he has ever bent his own clock.",
-      "Miko and Halla Sim are left unlined behind the barrier facing winter, and when Rhea quietly asks Halla for the third name she keeps as a possible line, Halla refuses — she'll speak it only to someone she trusts — as Ivo's cell reader ticks down to five.",
-      "Calloway chalked a NORTHBOUND column on his own slate that isn't his gate's to write, betting his bunk over the shed on it, and counted Rhea, Ivo and Silt out of the cold as hand, hand and points while the drum pushed up a blank card and Ivo's reader dropped to four."
+      "Rhea brings Ivo to Ines's clinic at Vetch Gap with the ANZ R-11 cell ticking in his respirator (four hours to critical), and Ines agrees to cut the live cell out only if Rhea works the requisition drum's crank to generate true paper that will force Calloway to weigh them both onto the northbound, while Ines's own brother fades in seat seven of the stuck southbound with fifty-one minutes left on the crew sheet."
     ]
   }
 }
