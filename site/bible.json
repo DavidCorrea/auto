@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "inside Sorrel Tank, last through the gate, logged HARL warm/living for the winter, Harl's copper still wired to his chest, Kellow holding his sleeve"
+      "status": "inside Sorrel Tank, wearing Harl's warm copper under an open coat, claimed to his face as Harl by a rider who intends to vouch for him to the auditor"
     },
     {
       "name": "Calder Voss",
@@ -433,6 +433,14 @@
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
       "status": "at the housing, hand on the bank, forty lines answerable in his own hand and one line he cannot name"
+    },
+    {
+      "name": "Grier Mabb",
+      "pronouns": "he/him",
+      "role": "Marrow Cut yard rider, bunk twenty-six, one of Trask's forty",
+      "wants": "to pay a dead man's kindness out loud before the cold settles in",
+      "flaw": "settles debts in public, in front of whoever is counting",
+      "status": ""
     }
   ],
   "threads": [
@@ -1306,7 +1314,8 @@
       "The first thing the sweep sends is a sealed factory rig no reader can call warm or cold: driverless, crew box shut, a self-heating cell ticking under the deck so it throws heat with no chest behind it and no copper plate wired to any sternum — and at the gate the jaw finds a warmth it can't hang a name on, chatters over nothing, and the bar will not move, leaving Beck with a dead man's copper on his chest standing face to face with the one thing the whole system has no word for."
     ],
     "events": [
-      "Inside Sorrel Tank the riders bury Harl nameless under a cairn of warm coal-slag, forbidden by Trask to speak or mark any name, while his copper cools on Beck's chest and the trolley keeps chattering on the far side of the dropped pin."
+      "Inside Sorrel Tank the riders bury Harl nameless under a cairn of warm coal-slag, forbidden by Trask to speak or mark any name, while his copper cools on Beck's chest and the trolley keeps chattering on the far side of the dropped pin.",
+      "A rider from the forty who was never told about the switch thanked \"Harl\" for a fire and a covered shift, and pledged to say the dead man's name aloud to Coffey's auditor, leaving Beck holding a borrowed name and a lie with a volunteer attached."
     ]
   }
 }
