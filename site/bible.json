@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "at Relay Thirteen's capped board, plate reads A, offered Gant's trade of one spoken name for Beck's bunk held to the morning bell"
+      "status": "Relay Thirteen's yard, disc now blank (last letter A cut), having traded the last of their name for Beck's bunk"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "at the low door under the tank, bunk sold, still shouting a false name that takes nowhere"
+      "status": "still at the low door shouting Tobin into the cold, bunk held in ink as Tobin until the bell"
     },
     {
       "name": "Calder Voss",
@@ -1129,6 +1129,8 @@
       "Amil steps to Gant and the gray-haired rider, speaks Tobin aloud before them both, and the hook takes her: the plate-knife bites the A, her disc goes blank, and Gant inks Beck as Tobin to the warm bunk line.",
       "The tie-counter stops at the shelf and lays down his own ringed claim on a blank disc before the bell, revealing the buyer is already in the yard and that Amil’s last letter has bought Beck one night while selling herself into the dark."
     ],
-    "events": []
+    "events": [
+      "Amil speaks \"Tobin\" before Gant and the gray rider, the compulsion cuts the last letter A from their plate and leaves it blank, and Gant holds Beck's bunk warm as Tobin until the bell while Beck keeps shouting the name uselessly into the cold."
+    ]
   }
 }
