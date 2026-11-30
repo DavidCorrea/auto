@@ -891,7 +891,8 @@
       "Standing over the pit, Teague sees the whole shape of it: the ticking rig is not a rescue but a live-cell delivery, and the sump is the one place it could cook itself empty with no apron burned and no name written — yet the points still stand set to the warm apron, the slate still reads 0900 with nothing after it, and none of them yet knows how to hold the road onto a spur the auto keeps taking back."
     ],
     "events": [
-      "Sim pulls Teague to the board and reads the held slot-line aloud, confirming Relay Twelve has been unanswered since first sweep; Ondine forbids anyone from touching the reader or answering the channel, but Sim leads Teague out to the switch stand to assess the cooking rig."
+      "Sim pulls Teague to the board and reads the held slot-line aloud, confirming Relay Twelve has been unanswered since first sweep; Ondine forbids anyone from touching the reader or answering the channel, but Sim leads Teague out to the switch stand to assess the cooking rig.",
+      "At the receive-only tap on Relay Twelve's north wall, Sim reads the night's slot-lines and Teague reads them like a deck — Culvert Nine, Anza and Relay Nine all claimed and closed, Twelve alone open — and between them they name the rule that the network hands anything unclaimable to the node that never speaks, just as the tap reprints Twelve's line as DELIVERY ASSIGNED, CELL LIVE, 0900."
     ]
   }
 }
