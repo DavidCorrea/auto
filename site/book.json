@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 338178,
-  "passages": 556,
+  "words": 338691,
+  "passages": 557,
   "arcs": [
     {
       "number": 1,
@@ -715,8 +715,8 @@
       "number": 89,
       "numeral": "LXXXIX",
       "title": "The Stub",
-      "words": 2003,
-      "passages": 4
+      "words": 2516,
+      "passages": 5
     }
   ]
 }
