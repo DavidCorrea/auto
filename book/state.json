@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen apron beside Beck, plate reading A and L, hand not yet on the knife"
+      "status": "Relay Thirteen yard board, hand over Beck's fist, plate reading A and L, knowing Beck's true name and unwilling to spend it"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "Relay Thirteen apron, uninked, offered the coal locker"
+      "status": "Relay Thirteen yard board, mouth open on the first syllable of Tobin's name"
     },
     {
       "name": "Calder Voss",
@@ -1128,7 +1128,8 @@
     "events": [
       "On the walk to Relay Thirteen, Amil refuses to speak Tobin's name to buy Beck an inked bunk and shows him the two letters left on their plate, while Beck's chalk count smears off his hand — and at the top of the rise they see a man at the yard board already holding Coombs's notched tally slate as the close bell rings.",
       "Gant refuses to ink Beck without a name spoken before him and offers only the coal locker and a chalk count, then spots a stranger coming down the cinder line early to buy.",
-      "Beck pulls the pine block and offers to read Tobin's true name himself to spare Amil, but Amil clamps his fist shut, because as one of the two witnesses they would still have to cut the spoken name and lose the L."
+      "Beck pulls the pine block and offers to read Tobin's true name himself to spare Amil, but Amil clamps his fist shut, because as one of the two witnesses they would still have to cut the spoken name and lose the L.",
+      "Gant gave Beck until the hand bell to speak a name or lose the bunk to the walker, Beck folded under the raised voice and drew breath to shout Tobin's name anyway, and Amil realized the only word that could stop him was Beck's own name, which would cost the second-to-last letter on their plate."
     ]
   }
 }
