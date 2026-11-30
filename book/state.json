@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen apron, plate blank, now carrying the pine block with Tobin's true name cut into it, understanding that a blank disc is bought cargo with a buyer due at the bell."
+      "status": "Relay Thirteen apron, blank plate, pine block in coat, outside the lamplight"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "sent behind the low door out of the light, bunk still held warm till the bell"
+      "status": "behind the low door under the tank, unproved, bunk inked second from the heat pipe"
     },
     {
       "name": "Calder Voss",
@@ -368,7 +368,7 @@
       "role": "yard board-keeper at Relay Thirteen",
       "wants": "every bunk counted to a spoken, inked name he can hold or sell",
       "flaw": "treats a spoken name as true only once it is written before the yard closes, and will sell a runner’s count to the highest bidder",
-      "status": "ink capped and gone silent at the board after the cutter's rule was exposed; about to name a new price."
+      "status": "Relay Thirteen yard board, ink capped, board live green on the spur wire"
     },
     {
       "name": "Mott",
@@ -377,6 +377,14 @@
       "wants": "to buy Beck's unspoken count and log him south warm before the bell",
       "flaw": "sure any name left unspoken is already his to buy, so he never guards what he hasn't paid for",
       "status": "Relay Thirteen yard, Beck's unspoken count washed off his slate, has noted a buyer for a blank disc waiting at the bell."
+    },
+    {
+      "name": "Trask",
+      "pronouns": "he/him",
+      "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
+      "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
+      "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
+      "status": ""
     }
   ],
   "threads": [
@@ -1132,7 +1140,8 @@
     "events": [
       "Amil speaks \"Tobin\" before Gant and the gray rider, the compulsion cuts the last letter A from their plate and leaves it blank, and Gant holds Beck's bunk warm as Tobin until the bell while Beck keeps shouting the name uselessly into the cold.",
       "Amil crossed to Beck at the low door, let him believe his shouting had counted him, took the pine block off him and pocketed it, and sent him inside as an unknown man's hand lamp stopped at the apron edge, counting something in the dark.",
-      "Mott showed Amil the second line on his coast-roster slate — a buyer for a blank disc waiting at the bell — and Amil understood that going blank hadn't freed them but had turned their plate into merchandise already spoken for."
+      "Mott showed Amil the second line on his coast-roster slate — a buyer for a blank disc waiting at the bell — and Amil understood that going blank hadn't freed them but had turned their plate into merchandise already spoken for.",
+      "A tie-counter named Trask walked up the cinder line chalking sleepers, claimed the yard shelf as a spur master moving forty riders off the shut Cut, and brought Relay Thirteen's board live on the wire—meaning every bunk, including Beck's, must be proved with name, plate, and mouth before the bell or washed."
     ]
   }
 }
