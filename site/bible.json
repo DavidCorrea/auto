@@ -352,7 +352,7 @@
       "role": "brake-hand on the empty coal rake",
       "wants": "to get the rake to the yard without an unscheduled stop",
       "flaw": "trusts the brake wheel and the lockout over any signal or person",
-      "status": "forward on car tops, brake set for downhill run, not returning"
+      "status": "on catwalk, brake locked, refusing any stop before the yard"
     },
     {
       "name": "Rook",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": "poised with pry bar at cell rim, hand frozen after realizing Rhea carries live seed"
+      "status": "hasp jammed open with pry bar, cell still cooking inside the drum"
     }
   ],
   "threads": [
@@ -1081,7 +1081,8 @@
     ],
     "events": [
       "Rook enters the sealed boxcar and demands the cooking self-heating cell, warning Rhea that a dry cell dumps its charge all at once.",
-      "Rhea diagnoses the requisition drum's self-heating cell as unstoppable and realizes her void card in her pocket is answering its cook cycle, becoming a live seed for the coming dump."
+      "Rhea diagnoses the requisition drum's self-heating cell as unstoppable and realizes her void card in her pocket is answering its cook cycle, becoming a live seed for the coming dump.",
+      "Gale locks the brake from the catwalk and threatens to cut Rhea's car loose on the grade, while Rook jams the door hasp open with a pry bar and gantry lights rise down the yard."
     ]
   }
 }
