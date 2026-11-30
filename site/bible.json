@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "last body in the slot at Sorrel Tank, Harl's copper cooling on his chest"
+      "status": "inside Sorrel Tank, last through the gate, logged HARL warm/living for the winter, Harl's copper still wired to his chest, Kellow holding his sleeve"
     },
     {
       "name": "Calder Voss",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at Sorrel Tank's slot, slate closed at forty, the dash chalked on Harl's collar"
+      "status": "inside Sorrel Tank with his slate closed at forty"
     },
     {
       "name": "Jyn",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "Sorrel Tank gate, slate written HARL warm/living in her own hand, torn tape in her coat pocket"
+      "status": "Sorrel Tank tank-keeper, gate dropped and pinned shut, forty-one bodies inside, torn tape in her coat pocket"
     },
     {
       "name": "Kellow",
@@ -432,7 +432,7 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": "at the reader housing, logged the cold plate warm on Trask's order"
+      "status": "at the housing, hand on the bank, forty lines answerable in his own hand and one line he cannot name"
     }
   ],
   "threads": [
@@ -1307,7 +1307,8 @@
       "Merrit threw the gate lever, tore the spooling log strip from the housing to stop the unattended jaw from finishing its unmatched count, and Rudd warned that tearing the paper doesn't tear the wire — a nameless discrepancy is already on Kettering's desk — as the trolley reset and began printing again.",
       "Rudd laid Merrit's cold paddle in the reading jaw to stall the count and refused to cut the numbered wire seal or write Beck in by hand — calling it precisely the fraud Coffey's sweep hunts — until the wheel-song of the desk's handless reader came up the grade from the south.",
       "Trask laid Harl's cut collar against the bank window so the chalk dash read as a manual notch with no seal broken and no ink used, and Merrit struck Harl's death-line from her slate and wrote Beck in as \"Harl, warm, living, this hand,\" saying the dead man's name over the living boy as the handless reader's headlight came over the crest.",
-      "Rudd read the chalk dash in Harl's collar as a manual notch, raised the bank to an even forty so the window held green and the bar lifted, and the thirty-nine surged through while the handless trolley's jaw chattered over the cutter's blank plate and printed an unmatched line reading forty-one."
+      "Rudd read the chalk dash in Harl's collar as a manual notch, raised the bank to an even forty so the window held green and the bar lifted, and the thirty-nine surged through while the handless trolley's jaw chattered over the cutter's blank plate and printed an unmatched line reading forty-one.",
+      "Beck crossed last under Harl's name, Merrit dropped and locked the gate for the winter, and the trolley's spool retained the unattended second line as a nameless discrepancy with a sweep read due on the next frame down."
     ]
   }
 }
