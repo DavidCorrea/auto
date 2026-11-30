@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 398123,
-  "passages": 664,
+  "words": 398906,
+  "passages": 665,
   "arcs": [
     {
       "number": 1,
@@ -865,8 +865,8 @@
       "number": 107,
       "numeral": "CVII",
       "title": "The Lamp Off the Rail",
-      "words": 990,
-      "passages": 2
+      "words": 1773,
+      "passages": 3
     }
   ]
 }
