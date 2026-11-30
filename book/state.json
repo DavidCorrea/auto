@@ -24,7 +24,7 @@
       "role": "cargo loader",
       "wants": "buy her way off the Interior before winter",
       "flaw": "takes stupid risks when she's bored",
-      "status": "in crew box bunk, bought hour nearly expired, Halla Sim in second bunk"
+      "status": "on the apron ice at Vetch Gap, off the sheet, nothing chalked against her"
     },
     {
       "name": "the man in the pod",
@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "at Vetch Gap barrier holding own card with empty vouch box"
+      "status": "on the apron ice beside Miko, card in fist, vouch box empty, name being read aloud on the north road"
     },
     {
       "name": "Cira",
@@ -280,7 +280,7 @@
       "role": "hauler, oh-eight-hundred queue",
       "wants": "a backer for a written toll at Vetch Gap so her eleven cans clear before thaw",
       "flaw": "a rate sheet tells her what a thing is worth, so she reads people as tonnage and can't make change",
-      "status": "on her rig at Vetch Gap, seven minutes to bell, still five kilos light, runner loaded but ice-claimed weight insufficient"
+      "status": "rig short and ramped shut, uncounted runner lashed aft of the cans"
     },
     {
       "name": "Eb Calloway",
@@ -288,7 +288,7 @@
       "role": "Vetch Gap tollman",
       "wants": "his gate to take the whole southbound weight, because weight at the Gap is what makes Kettering open its doors in a hard winter",
       "flaw": "trusts a rate sheet over a face, and the first body that walks past his scale unweighed is a debt he can't carry",
-      "status": "in pit, beam reading 41,995, gate will not clear, holding Ines to northbound column"
+      "status": "gate shut, slate blank, sixty-five kilos light and refusing his own plate"
     },
     {
       "name": "Ines Marrow",
@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "at ramp top, medical kit and dead ring on plate, told she must ride drum north as INES MARROW — HAND"
+      "status": "name wiped from Calloway's slate, at the Gap with the medical kit and the dead ring, riding nothing"
     },
     {
       "name": "Starling",
@@ -1014,7 +1014,8 @@
     "events": [
       "Calloway straps the post-op Ivo onto the weigh deck as freight to cover Dessa's shortfall, and the rig comes up five kilos light with fifty minutes to the bell as Ines arrives from the clinic with the hot saw and tallow to find her brother on the plate.",
       "Ines trades the Kettering medical kit and Ospina's dead seal ring to clear Ivo from the scale, but Calloway accepts only if she rides the requisition drum north as its logged hand.",
-      "Dessa retrieved a frozen runner from the culvert ice — no plate, no card, only a burned name-stub — and loaded him as weight, but the scale still reads 41,995 kilos, five kilos short of the 42,000 needed, with seven minutes until the bell."
+      "Dessa retrieved a frozen runner from the culvert ice — no plate, no card, only a burned name-stub — and loaded him as weight, but the scale still reads 41,995 kilos, five kilos short of the 42,000 needed, with seven minutes until the bell.",
+      "Calloway wiped his slate blank, called Dessa's deck seventy kilos light because the uncarded runner counted as debt and not freight, dropped the ramp as Miko pulled Halla out from under it, and the oh-eight-hundred bell struck with a woman on the north road reading Halla Sim's name aloud."
     ]
   }
 }
