@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "blank stock clipped to Trask's cord, moving north with the column toward Marrow Cut."
+      "status": "blank stock on Trask's cord at column's tail, nameless, unresponsive"
     },
     {
       "name": "Halla Sim",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "leading forty riders and Amil north on the cinders, slate showing forty, Beck uncounted."
+      "status": "halted with forty riders at dead switch north of Spur Seven-Eleven, slate reads 40, Beck absent from count"
     },
     {
       "name": "Jyn",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": ""
+      "status": "switch-tender at stand with hand lamp up, refusing to throw points without a written order from a logged board"
     }
   ],
   "threads": [
@@ -1199,7 +1199,9 @@
           "summary": "Dray arrives from Marrow Cut with ribs strapped and book shut to rule that Plate 4409 was sold and undelivered, so Beck cannot claim it under the letter of the bargain, while Trask demands Beck be counted as forty-one or the column stays put, and Beck drops his half of the pine block on the rail and walks to the column nameless."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "Riding loose in the sealed boxcar, Beck pried up a deck plate and found the factory cooler's self-heating cell ticking toward a red line stenciled TRIP, while the rig blew straight past Marrow Cut's ninth-day green ramp light and refused to brake. Calder Voss, the only man aboard who knew how the rig thought, sat wired hand-to-port in the locked crew box ahead, unable to move or be heard. The needle kissed TRIP and heat punched up through the deck as Beck pressed the pine block to the viewport slot and screamed Tobin's name and Plate 4409."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 102
@@ -1207,23 +1209,18 @@
   ],
   "chapter": {
     "arc": 18,
-    "number": 102,
-    "title": "The Ticking Deck",
+    "number": 103,
+    "title": "The Count That Excludes",
     "beats": [
-      "The rig slams onto the ore spur and Beck comes up off the boxcar floor into wind screaming through the slats, taking stock by feel — Voss's half-burned coat, a fistful of counterfoil stubs, the pine block with Tobin's true name still lashed flat against his chest — while under the deck a slow mechanical tick starts counting.",
-      "He claws up a loose deck plate and finds the factory cooler bolted into the belly, a gauge needle creeping clockwise, and works out the rule cold: the tick is a self-heating cell warming on its own, faster the hotter it runs, crawling toward a red trigger line stenciled on the housing.",
-      "He cranks the forward door open a hand's width and sees the crew box riding coupled ahead, Voss sealed inside with his hands jacked to the port behind rig-locked steel — the one man aboard who knows how this train thinks, shut where a boy can't get at him.",
-      "Beck goes through the coat like a thief, hunting a key or a ramp code, and turns up nothing but dead strangers' sold names on their stubs, a whole coat of names worth not one drink of water down here and not one of them the thing that opens a locked box.",
-      "Through the nose of the car the ramp light at Marrow Cut burns on its ninth green day, and Beck plants his feet for the brake-scream and the shunt that means somebody down there has taken the rig in — and the rig runs the green clean through without so much as a shudder.",
-      "It lands on him boy-simple and total: nobody at that dark gate is ever going to answer the light, the rig is not going to stop, and the cell under the deck will bake this boxcar into a brick long before he finds a key that was never his to find."
+      "Trask walks the forty riders off the cinders and halts them at the dead switch north of Spur Seven-Eleven, chalks \"40\" on the slate, and loops the empty cord with Amil—blank, silent, nameless—at its end; the points sit set to a route nobody logged, and the only light on the whole line is switch-tender Jyn's hand lamp up on the stand, and it does not come down.",
+      "Trask climbs to the stand and demands Jyn throw the points to the numbered spur; she lays her palm flat over the lever and won't lift it without a written order off a logged board, and when he names the riders who'll freeze she tells him the boards up the line have been dark nine days—so the one paper that could move her switch can never be written, and she'd sooner hold a dark switch clean than a wrong one with her name on the wreck.",
+      "A rider in the forty speaks up for the boy who walked off with Tobin's true name cut into pine—the forty-first nobody chalked—and asks Trask to count him before they move; Trask refuses, the slate's set at forty and a boy not standing in front of him to be inked doesn't exist, and he'll keep the count shut in the dark rather than reopen it for a name he can't see.",
+      "Down the main from the south a green ramp light climbs fast with a heat-shimmer crawling ahead of it, and the riders spill off the rails into the ditch as someone shouts it's the same sealed car that ate Marrow Cut's green and never slowed; it's overtaking them with no brake-scream and no dip for the grade, gaining on forty people with a dead switch at their backs.",
+      "With the light flooding the stand, Trask orders Jyn to hand-throw the lever and clear the column onto the siding, but she keeps her palm nailed over it—throw it without a written order and her name's the one they read off the dead—while the forty crowd the switch foot and Amil steps up blank and quiet to lay the cut disc on the rail; Jyn's hand finally shifts off the lever, and no one can tell yet which way it's going.",
+      "The green light floods the stand and heat rolls over the ditch, and the trap closes on the count itself: Jyn's switch won't throw without a name on paper that can't be written, Trask's forty won't add up to a boy he never chalked, and the sealed car that ate Marrow Cut's green is almost on the points with no brake and no hand to stop it—forty riders flat in the freezing ditch, the lever still down, and the uncounted boy they left off the slate riding the fire straight at them."
     ],
     "events": [
-      "Beck wakes in the moving boxcar, inventories Voss's coat, the counterfoil stubs, and the pine block bearing Tobin's true name, tries the sealed forward door, and feels an unidentified mechanical tick begin counting under the deck.",
-      "Beck pried up a loose deck plate and found the factory cooler with a self-heating cell ticking inside, its gauge needle creeping clockwise toward a stenciled red TRIP line, and worked out that the cell feeds its own heat and climbs faster the hotter it runs.",
-      "Beck opens the forward door a crack and sees Calder Voss sealed inside the rig-locked crew box ahead, hands wired to a port and unreachable, before the door slides shut on its own and the cell ticks faster.",
-      "Beck searches Voss’s half-burned coat for a key or ramp code and finds only worthless counterfoil stubs recording other people’s sold names, while the self-heating cell under the deck ticks closer to its trigger.",
-      "Beck watches Marrow Cut's ninth green light pass without the rig braking or slowing, confirming no one will answer the gate.",
-      "Beck realizes the rig won't stop and the cell is about to trip, so he climbs to the crew-box viewport and screams Tobin's true name and Plate 4409 through the slit just as the self-heating cell reaches trigger and floods the car with heat."
+      "Trask halts his column of forty riders at the dead switch north of Spur Seven-Eleven, chalks the count as 40, tethers the nameless Amil to the cord at the column's tail, and finds Jyn's switch lamp unanswered and unlit on the stand above."
     ]
   }
 }

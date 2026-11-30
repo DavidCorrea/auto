@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 385454,
-  "passages": 638,
+  "words": 385850,
+  "passages": 639,
   "arcs": [
     {
       "number": 1,
@@ -826,6 +826,13 @@
       "title": "The Ticking Deck",
       "words": 3421,
       "passages": 6
+    },
+    {
+      "number": 103,
+      "numeral": "CIII",
+      "title": "The Count That Excludes",
+      "words": 396,
+      "passages": 1
     }
   ]
 }
