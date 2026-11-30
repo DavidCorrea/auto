@@ -152,7 +152,7 @@
       "role": "yard rider at Marrow Cut, plate wired at the sternum",
       "wants": "a bunk at a node with her name on a board nobody can sell",
       "flaw": "believes a name in a book is safer than a name nowhere, when the book is the thing that sells people",
-      "status": "hand pinned flat under Ondine's on the answer plate, her receiver claim unmade"
+      "status": "inside Relay Twelve's shop at the north-wall plate, bar keeper loose, rag in hand"
     },
     {
       "name": "Cira",
@@ -264,7 +264,7 @@
       "role": "Relay Twelve's switchman",
       "wants": "keep the points where he set them and his hands busy",
       "flaw": "would rather fight the automation with a pry bar than talk to anyone, and his stubbornness nearly gets him crushed when he goes to hand-throw a switch the rig is already taking",
-      "status": "shop doorway, points confirmed locked for the warm grate, iron ruled out while the box has power"
+      "status": "pinned by the lever on Relay Twelve's switch stand, arm trapped against the post, broken bar out of reach"
     },
     {
       "name": "Tavis",
@@ -905,7 +905,8 @@
     "events": [
       "Sim pulled her hand off the claim tray and told the crew the reader had to be killed before the nameless man finished his name, because a half-printed name completes itself out of the line's records and a live reader takes the hand behind the claim — and she stopped with the T still amber in the reader's throat as the man drew breath to give it a second letter.",
       "Bram lays out the interlock from the doorway — the live reader's four-second poll is the only thing the point machine obeys, so any hand-set points get rammed back onto the warm grate and the ram takes whatever's on the lever, his sheared bar still lying out on the apron as proof — and the machine cycles twice on cue while the man chooses not to spend his breath on a second letter.",
-      "Sim named the price of killing the reader's drop — full dark, no resupply till thaw, the heater dead with a nameless man depending on it — Ondine blocked the plate, and Sim claimed the kill as hers and took the hot rag."
+      "Sim named the price of killing the reader's drop — full dark, no resupply till thaw, the heater dead with a nameless man depending on it — Ondine blocked the plate, and Sim claimed the kill as hers and took the hot rag.",
+      "Bram went out onto the dished apron, armed himself with his own sheared bar, and started fighting the switch stand's lever toward the past-center notch before Sim could kill the reader — and the point machine's ram cycled on the poll and pinned his forearm between the lever and the post."
     ]
   }
 }
