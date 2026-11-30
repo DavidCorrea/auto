@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 339511,
-  "passages": 559,
+  "words": 340059,
+  "passages": 560,
   "arcs": [
     {
       "number": 1,
@@ -722,8 +722,8 @@
       "number": 90,
       "numeral": "XC",
       "title": "Cell Chamber",
-      "words": 376,
-      "passages": 1
+      "words": 924,
+      "passages": 2
     }
   ]
 }

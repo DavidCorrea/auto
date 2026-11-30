@@ -8,7 +8,7 @@
       "role": "relay mechanic",
       "wants": "get her brother to the next node before his respirator gives out",
       "flaw": "trusts a truck's diagnostics more than a person's word",
-      "status": "inside sealed boxcar with Rook, leg stiff from prior strike, void card smoking in her pocket"
+      "status": "inside lead boxcar, void card smoking in hip pocket, answering the cell's cook cycle"
     },
     {
       "name": "Kass",
@@ -360,7 +360,7 @@
       "role": "dead-relay scavenger",
       "wants": "the self-heating cell for their dead relay",
       "flaw": "will let a cell dump rather than lose it",
-      "status": ""
+      "status": "poised with pry bar at cell rim, hand frozen after realizing Rhea carries live seed"
     }
   ],
   "threads": [
@@ -1080,7 +1080,8 @@
       "Rhea clamps the pry bar across the cell's terminals and jams its far end into the frame, grounding the cell into the rail; it dumps its whole charge in one blue flash that browns out the boxcar, the strike fizzles to nothing, the ticking stops for good, and the heaviness eases but doesn't lift — the seed's still in her pocket — as up front Gale throws the uncoupling lever, the car lurches loose toward the yard lights, and in the dark the scavenger, robbed of a winter's heat, comes for her wrench."
     ],
     "events": [
-      "Rook enters the sealed boxcar and demands the cooking self-heating cell, warning Rhea that a dry cell dumps its charge all at once."
+      "Rook enters the sealed boxcar and demands the cooking self-heating cell, warning Rhea that a dry cell dumps its charge all at once.",
+      "Rhea diagnoses the requisition drum's self-heating cell as unstoppable and realizes her void card in her pocket is answering its cook cycle, becoming a live seed for the coming dump."
     ]
   }
 }
