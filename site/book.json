@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 414243,
-  "passages": 688,
+  "words": 415055,
+  "passages": 689,
   "arcs": [
     {
       "number": 1,
@@ -893,8 +893,8 @@
       "number": 111,
       "numeral": "CXI",
       "title": "The Clean Count",
-      "words": 1385,
-      "passages": 2
+      "words": 2197,
+      "passages": 3
     }
   ]
 }
