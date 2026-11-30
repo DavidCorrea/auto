@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "Relay Thirteen apron, plate blank, now carrying the pine block with Tobin's true name cut into it"
+      "status": "Relay Thirteen apron, plate blank, now carrying the pine block with Tobin's true name cut into it, understanding that a blank disc is bought cargo with a buyer due at the bell."
     },
     {
       "name": "Halla Sim",
@@ -376,7 +376,7 @@
       "role": "coast-roster walker (walks the roster up from Vetch Gap, buys unspoken \"street\" runners and logs them south)",
       "wants": "to buy Beck's unspoken count and log him south warm before the bell",
       "flaw": "sure any name left unspoken is already his to buy, so he never guards what he hasn't paid for",
-      "status": ""
+      "status": "Relay Thirteen yard, Beck's unspoken count washed off his slate, has noted a buyer for a blank disc waiting at the bell."
     }
   ],
   "threads": [
@@ -1131,7 +1131,8 @@
     ],
     "events": [
       "Amil speaks \"Tobin\" before Gant and the gray rider, the compulsion cuts the last letter A from their plate and leaves it blank, and Gant holds Beck's bunk warm as Tobin until the bell while Beck keeps shouting the name uselessly into the cold.",
-      "Amil crossed to Beck at the low door, let him believe his shouting had counted him, took the pine block off him and pocketed it, and sent him inside as an unknown man's hand lamp stopped at the apron edge, counting something in the dark."
+      "Amil crossed to Beck at the low door, let him believe his shouting had counted him, took the pine block off him and pocketed it, and sent him inside as an unknown man's hand lamp stopped at the apron edge, counting something in the dark.",
+      "Mott showed Amil the second line on his coast-roster slate — a buyer for a blank disc waiting at the bell — and Amil understood that going blank hadn't freed them but had turned their plate into merchandise already spoken for."
     ]
   }
 }
