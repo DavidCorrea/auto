@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 346329,
-  "passages": 572,
+  "words": 346736,
+  "passages": 573,
   "arcs": [
     {
       "number": 1,
@@ -736,8 +736,8 @@
       "number": 92,
       "numeral": "XCII",
       "title": "The Yard",
-      "words": 954,
-      "passages": 2
+      "words": 1361,
+      "passages": 3
     }
   ]
 }
