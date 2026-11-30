@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 322653,
-  "passages": 529,
+  "words": 323401,
+  "passages": 530,
   "arcs": [
     {
       "number": 1,
@@ -676,6 +676,13 @@
       "title": "What the drum weighs",
       "words": 4266,
       "passages": 7
+    },
+    {
+      "number": 85,
+      "numeral": "LXXXV",
+      "title": "Every count due",
+      "words": 748,
+      "passages": 1
     }
   ]
 }

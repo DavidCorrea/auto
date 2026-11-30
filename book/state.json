@@ -296,7 +296,7 @@
       "role": "clinic tender at Vetch Gap, brother aboard the southbound",
       "wants": "her brother's name on a southbound way-bill and the clinic to last another month",
       "flaw": "spends what isn't hers — other people's names, other people's cards — and calls it triage",
-      "status": "at Vetch Gap barrier carrying hot saw and condensate drum, named on northbound hold sheet (RHEA — HAND, INES MARROW — HAND, SILT — POINTS)"
+      "status": "on the southbound ramp at Vetch Gap, blocked from the plate by Calloway's line-hands, carrying hot saw and tallow drum"
     },
     {
       "name": "Starling",
@@ -993,7 +993,8 @@
         "At Vetch Gap, Calloway holds Dessa Lund's rig at the gate — 38,700 kilos against the 42,000 the southbound needs to roll — while Ines Marrow's brother breathes in seat seven of the crew box and the sheet shuts within the hour. Three hundred miles north, Rhea finds the ANZ R-11 cell in Ivo's respirator has a live trigger and about twelve hours left, and the only bench that can cut it out is Ines's clinic. Dessa promises to find the weight, then sees a shape in the culvert ice that isn't rock.",
         "Rhea hauled her brother Ivo — a live ANZ R-11 cell ticking in his respirator, hours from cooking — from Culvert Nine to Vetch Gap by pedal-rail and ore rake, while at the Gap Miko burned her loader's badge for a southbound bunk and found it promised to Halla Sim, who wouldn't give her real name. Rhea reached the scale with the clock in single digits, and Dessa named her price: ride the requisition drum north as its hand and stand on Calloway's plate as live weight, or Ivo winters on a bicycle with a man who walks.",
         "Ines read the Gap rule aloud — the southbound carries whoever's written on the crew sheet when the hour shuts, and everything else winters behind the barrier. Miko sold her bunk to make Dessa's eleven cans count as freight, but the rig weighed 41,930, still seventy kilos shy of the gate's 42,000, so Calloway refused to weigh her, wiped the slate back to sixty minutes, and chalked a fresh northbound column: Rhea hand, Ivo hand, Silt points. Ivo's cell ticked down to four hours, and the requisition drum pushed a blank card up under its horse blanket, waiting on a hand.",
-        "At Vetch Gap, Ines refused to sign Ivo onto the southbound without true paper. Rhea wrote her barred name into the requisition drum's crew column, Wren countersigned it bare-palmed, and the blind feed printed three cards — one blank that blew north, then HALLA SIM and INES MARROW, crew box filled, vouch box empty. Calloway weighed the women but not the names, so Dessa put Rhea on the throttle and jumped; Rhea drives north with the drum while Ines takes a hot saw to her brother."
+        "At Vetch Gap, Ines refused to sign Ivo onto the southbound without true paper. Rhea wrote her barred name into the requisition drum's crew column, Wren countersigned it bare-palmed, and the blind feed printed three cards — one blank that blew north, then HALLA SIM and INES MARROW, crew box filled, vouch box empty. Calloway weighed the women but not the names, so Dessa put Rhea on the throttle and jumped; Rhea drives north with the drum while Ines takes a hot saw to her brother.",
+        "Starling weighed Halla Sim and Ines Marrow as live crew at Kettering and signed the hold sheet binding their names to the line before oh-eight-hundred. Sabra and Hob left the dead relay to walk south and claim Halla for a bunk draw. Rhea drove north with the requisition drum while her brake line failed and a sealed headlight rig closed behind her, and Ines pulled the ticking cell from Ivo’s chest at the Vetch clinic."
       ],
       "summary": "",
       "isClosed": false,
@@ -1002,25 +1003,16 @@
   ],
   "chapter": {
     "arc": 14,
-    "number": 84,
-    "title": "What the drum weighs",
+    "number": 85,
+    "title": "Every count due",
     "beats": [
-      "On Kettering's requisition floor Starling finds two cards risen in the drum's tray, HALLA SIM and INES MARROW, crew box full and vouch box blank; he reads the desk rule off the plate — the stack stays even, and any live card not matched by its body before the oh-eight-hundred bell flips to cargo and puts a hold on the line — and weighs Halla Sim in, and the call prints out to every reader from the Gap to the cut.",
-      "A hundred miles north of the cut, two walkers who trade printed names for bunk draws, Sabra Dunn and a boy called Hob Rill, sit thawing their hands in a dead relay when its reader spits a fresh strip: HALLA SIM, living crew, Vetch Gap; the coast-roster rule they live on pays the carrier of a delivered name a place on the winter board, so they pocket their own sheaf, kick snow on the stove, and turn south toward the Gap.",
-      "Forty miles up the northbound Rhea can't close her hands, so she works the throttle with a pipe wrench and stops at a standpipe to thaw waxed fuel; with nobody at the crank the drum feeds out a second HALLA SIM, vouch box empty, and Rhea works out that her barred Paragraph-nine name would void the card instead of saving it — then a headlight comes up behind her with no crew box light and no ramp down.",
-      "At the Vetch Gap barrier Halla Sim lifts her own card out of the frost, Wren tells her flat that an empty vouch box means any desk from here to the coast can sell her, and Calloway wipes the slate back to sixty for the fourth time while Miko's bought hour burns; two lamps come up the northbound road at a walk, and one of them is carrying paper.",
-      "Starling weighs INES MARROW in and the stack goes odd; he squares it the only way the tray allows, with the blank that rose behind Ansel Rusk, and the oh-eight-hundred relief finds the stack even, the chair still his, and a hold sheet printing three names — RHEA, HALLA SIM, INES MARROW — that wants his signature before the bell.",
-      "In the Vetch clinic Ines works the tick down to a count she says out loud, clamps the housing feed, and lifts the ANZ R-11 cell out of her patient's chest into a condensate drum packed with tallow; the respirator housing is scrap, the local and the last of her stores are gone, and Ivo's chest rises on its own for the first time in eleven days.",
-      "Ivo takes his first unassisted breath and asks for his sister; Ines steps out to the barrier with the saw still in her hand and hears her own name chalked on a northbound column for a rig she is not standing on, her brother graying in seat seven behind her, three hundred miles north Rhea hauls the humming drum into the dark with hands she can't feel and the lowboy's brake not holding."
+      "Calloway straps Ivo onto the scale platform to make up Dessa’s weight short, because a gate that won’t weigh out stays shut and a tollman who loses his gate loses his bunk; Ines arrives from the clinic with her hot saw and tallow drum and finds her brother on the plate instead of in his bed.",
+      "Ines trades the Kettering medical kit and Ospina’s dead red seal ring into the toll to pull Ivo off the southbound sheet, but Calloway accepts and demands one more live body before the bell, pointing to INES MARROW — HAND on his fresh northbound column.",
+      "Dessa hauls an unweighed runner out of the Gap culvert ice—no card, no plate, only a burned name-stub in the coat—and loads the body on her deck, yet the scale still reads light and the rig won’t clear the barrier.",
+      "Miko’s bought hour runs out; Calloway wipes his slate to nothing and drops the ramp on Dessa’s rig while Miko and Halla are still standing under it, the deck seventy kilos short, and the oh-eight-hundred bell strikes."
     ],
     "events": [
-      "Starling weighs in the first live card (HALLA SIM) from the requisition drum, activating a line-wide hold; the second card (INES MARROW) and the blank from behind Ansel Rusk remain unweighed in the tray, leaving the stack odd.",
-      "Sabra Dunn and Hob Rill receive the live-crew print for Halla Sim at dead relay Marker 447, recognize the coast-roster rule that pays carriers of delivered names a winter bunk, and turn south toward Vetch Gap to deliver the name before the oh-eight-hundred bell.",
-      "Alone on the northbound forty miles out, Rhea drives with a pipe wrench because her hands won't close, thaws waxed fuel at a standpipe while the drum prints a second HALLA SIM card, works out that her barred Paragraph-nine name would void the card rather than vouch it, and sees a headlight coming up behind her with no crew box light and no ramp down.",
-      "At the Vetch Gap barrier Halla pulls her printed card from the frost, Wren tells her the empty vouch box leaves her sellable by any desk on the line despite the plate still wired to her sternum, Calloway wipes the slate back to sixty as Miko's bought hour burns down, and two lamps come up the northbound road at a walk with one carrying paper.",
-      "Starling weighs Ines Marrow's card, balances the odd stack by consuming the blank card from behind Ansel Rusk, and a line-wide hold sheet prints with three names — Rhea, Halla Sim, Ines Marrow — requiring his signature before the oh-eight-hundred bell as the relief clerk arrives.",
-      "Ines counts the runaway cell's tick against her own pulse, clamps the assist off for the eight seconds it takes to cut the housing open, and lifts Rhea's cell out into a drum of tallow — leaving the housing scrap, her stores empty, and Ivo with no machine at all and his breath count already dropping.",
-      "Ivo breathes unassisted on the clinic bench and calls for Rhea; Ines carries the hot saw and condensate drum to the barrier, finds her own name on the northbound chalk column, and sees a headlight climbing the grade; Rhea drives the lowboy north with failing brakes, a humming drum printing HALLA SIM cards, and a headlight closing behind her."
+      "Calloway straps the post-op Ivo onto the weigh deck as freight to cover Dessa's shortfall, and the rig comes up five kilos light with fifty minutes to the bell as Ines arrives from the clinic with the hot saw and tallow to find her brother on the plate."
     ]
   }
 }
