@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "inside the boxcar as the self-heating cell reaches TRIP and heat vents into the car, having shouted Tobin's true name through the crew-box viewport"
+      "status": "inside the boxcar on the diverted siding, pine block broken and jammed into the track trip, cell at trigger temperature, unlogged and still nameless to Trask's board"
     },
     {
       "name": "Calder Voss",
@@ -384,7 +384,7 @@
       "role": "tie-counter and spur master walking forty Marrow Cut riders down to a line that counts",
       "wants": "to get forty parked riders onto a numbered spur and a proved board before deep cold",
       "flaw": "can't leave a count unfinished, so he'll reopen a yard in the dark rather than wait for the bell, and a man he can't chalk doesn't exist to him",
-      "status": "at the switch stand, the sealed rig overtaking his column with forty riders in the ditch and Jyn still refusing to throw the points."
+      "status": "at the switch stand with forty riders in the ditch, the points thrown to the unlogged siding without a written order, outcome uncertain"
     },
     {
       "name": "Jyn",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "switch stand, hand lifted off lever, points undecided as rig approaches"
+      "status": "at the switch stand, hand lifted from the lever, the switch fell without her paper, her name unwritten on the act"
     }
   ],
   "threads": [
@@ -1224,7 +1224,8 @@
       "Trask climbs the switch stand and orders Jyn to throw the points, but she refuses without a written order from a logged board, and since every board up the line has been dark for nine days, no such paper can exist, leaving the column trapped.",
       "A rider speaks up for Beck, but Trask refuses to count him because he is not present, leaving the forty stuck at the dark switch.",
       "A driverless sealed rig bearing a green ramp light overtakes Trask's column from the south without braking, forcing forty riders into the ditch while Jyn still refuses to throw the unlogged switch without a written order.",
-      "Amil lays a blank cut disc on the rail by the switch, Jyn lifts her hand from the lever without throwing it, and the points sit undecided as the sealed rig reaches the stand."
+      "Amil lays a blank cut disc on the rail by the switch, Jyn lifts her hand from the lever without throwing it, and the points sit undecided as the sealed rig reaches the stand.",
+      "Beck forces the driverless rig to divert onto the dead siding by jamming Tobin's true name into its receiver just as the self-heating cell hits trigger temperature, leaving Trask's forty riders in the ditch waiting to see if the switch threw in time."
     ]
   }
 }

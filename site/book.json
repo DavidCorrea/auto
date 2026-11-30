@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 387565,
-  "passages": 643,
+  "words": 388074,
+  "passages": 644,
   "arcs": [
     {
       "number": 1,
@@ -831,8 +831,8 @@
       "number": 103,
       "numeral": "CIII",
       "title": "The Count That Excludes",
-      "words": 2111,
-      "passages": 5
+      "words": 2620,
+      "passages": 6
     }
   ]
 }
