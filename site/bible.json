@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "logged as bunk two, warm, under Harl’s name; Harl’s copper plate wired to his sternum; standing in Sorrel Tank’s doorway with coat open as the ticking rig arrives."
+      "status": "Sorrel Tank reading mark, coat open in Harl's copper plate, gate reads a dash and the plate-heat bar stays down"
     },
     {
       "name": "Calder Voss",
@@ -455,7 +455,9 @@
     "The figure in Relay Nine's open door held a hand lamp and never came out to help — who is running the apron, and will they log the tender?",
     "an unknown person lifted and dropped the Relay Thirteen yard door latch during the night; their identity and intent are unknown",
     "The pine block cut with Tobin's true name lies unclaimed on the rail at the dead siding behind them.",
-    "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and where the sweep's people are."
+    "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and where the sweep's people are.",
+    "The nine lamp heads at Sorrel Tank were cut off clean and carried away — who took them, and are the sweep's people still on the north grade?",
+    "The figure in Relay Nine's open door held a hand lamp and never came out — who is running that apron, and will they log the tender?"
   ],
   "facts": [
     "A driverless sealed rig rolled off the main onto an off-book spur toward Marrow Cut with its ramp-light amber and cell ticking; Marrow Cut has not answered a channel in nine days.",
@@ -1306,27 +1308,58 @@
       "summary": "Trask’s column reached Sorrel Tank with forty-one bodies and forty names after Harl died on the final grade. To pass Merrit’s plate-heat gate, Beck wore Harl’s dead copper plate against his chest, warmed by Kellow, and was logged as Harl while Trask spent Harl’s name as a chalk dash. Merrit entered him as warm and living, Auditor Vann stamped the stop provable but placed the unmatched discrepancy line with Sorrel Tank’s number, and the first crewless sealed rig arrived on the apron with its cell ticking.",
       "isClosed": true,
       "firstChapter": 107
+    },
+    {
+      "title": "Unswung",
+      "question": "Can Sorrel Tank answer the desk's discrepancy with paper instead of the forty-first body?",
+      "goal": "With the plate-heat bar locked by a warmed apron and Coffey's consolidation rig closing on the north grade, Merrit must choose between handing Beck over as the unmatched line or giving Kettering the torn discrepancy tape, ending with Beck still logged as Harl and the desk's line traveling north on paper.",
+      "author": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "plan": [
+        {
+          "title": "No Difference",
+          "summary": "At Sorrel Tank's apron the crewless rig's self-heating cell has warmed the deck until no temperature gap remains, so the thermopile gives a dash, the plate-heat bar stays down, and a second light climbs the north grade behind them."
+        },
+        {
+          "title": "Jyn's Switch",
+          "summary": "The second light reaches the dead switch where Jyn keeps her lamp low and refuses to throw points without a written order from a logged board that will never come, freezing Coffey's rig on the grade."
+        },
+        {
+          "title": "Blank Read",
+          "summary": "Amil offers the blank plate on their cord to the trolley hoping to be read as the dash the printer already gave, but the trolley strikes another dash and the bar does not move, proving blank stock cannot open the gate."
+        },
+        {
+          "title": "Forty-First Line",
+          "summary": "Beck opens his coat to Harl's copper plate and lets Merrit ink the forty-first discrepancy line against his chest so the thermopile finds a named warm read and the bar lifts, but Beck is now the desk's unmatched body."
+        },
+        {
+          "title": "The Dark Box",
+          "summary": "With the bar up the crewless rig's crew box is revealed dark and empty while the cell keeps ticking under the deck, and Coffey's rig arrives at the switch demanding Beck be surrendered as the discrepancy body."
+        },
+        {
+          "title": "The Tape",
+          "summary": "Merrit climbs the north grade with the torn discrepancy tape and places it in Jyn's hand as written authority from the desk; Jyn throws the points, Coffey's rig is routed onto the dead spur without stopping, and the desk's line travels north on paper while Beck stays logged as Harl at Sorrel Tank."
+        }
+      ],
+      "chapterSummaries": [],
+      "summary": "",
+      "isClosed": false,
+      "firstChapter": 113
     }
   ],
   "chapter": {
-    "arc": 19,
-    "number": 112,
-    "title": "The Line Reopens",
+    "arc": 20,
+    "number": 113,
+    "title": "No Difference",
     "beats": [
-      "Inside Sorrel Tank, out of the wind off the slag and out of any reader's reach, Trask's riders lay old Harl in a hollow and stack coal-slag over him into a nameless cairn, Deller hauling the heaviest blocks in silence — and when the last stone is set there is no plate, no mark, no name on the man at all, only the dead man's name wired warm to Beck's chest, and Trask says flat that a mark is the one thing that gets a fed stop dissolved.",
-      "A rider from the forty who never knew about the switch comes up to \"Harl\" and thanks him for an old kindness — the fire Harl let him warm at, a shift Harl covered — and Beck, who never met the man under the slag, has to stand and take it, covering the crack in his voice with sass, until the rider pledges to vouch for \"Harl\" to the auditor himself and Beck understands he's inherited a dead man's friends along with his name.",
-      "Merrit counts the stop's stores and lays down the law for the audit — only she and Rudd speak, the slate stays in her coat, the boy keeps his coat open at the throat so the copper reads — then turns her hand lamp north up the reopened line to watch for the frame, while Rudd says the sweep-read rule out loud and the torn tape sits warm in her pocket over the forty-first line that has no name in front of it.",
-      "Coffey's auditor comes down on the frame with a hand lamp and reads the take-up spool aloud in the yard, line by line, Rudd answering forty warm names in his own hand until the reader hits the forty-first — a dash, a count, NOT, nothing to say — and Merrit puts up the slate marked warm, living, this hand while Rudd calls it the desk's own jaw and its own error; the auditor lets it stand but writes the stop number down, and the lie is now on a record Coffey's people can hold to a lamp.",
-      "Having counted Sorrel Tank kept and fed through winter, the auditor does the thing that damns it — marks the stop provable on the consolidation route and tells Merrit the sweep will now run its consolidated cargo through her plate-heat gate, every sealed rig that comes needing a living chest to count it warm — then says the first shipment is already inbound on the line, due now.",
-      "The first thing the sweep sends is a sealed factory rig no reader can call warm or cold: driverless, crew box shut, a self-heating cell ticking under the deck so it throws heat with no chest behind it and no copper plate wired to any sternum — and at the gate the jaw finds a warmth it can't hang a name on, chatters over nothing, and the bar will not move, leaving Beck with a dead man's copper on his chest standing face to face with the one thing the whole system has no word for."
+      "The crewless rig squats on Sorrel Tank's apron, ramp light amber and crew box dark, its self-heating cell ticking under the deck; Rudd works Merrit's plate-heat bank while Merrit calls Beck up in Harl's copper plate for the same warm named read that carried the forty through, and Beck opens his coat to the paddle — the needle swings and gives a dash.",
+      "Kellow says the hard number out loud: the cell has cooked the deck to skin heat, and the thermopile reads a warm chest only against something colder, so with no cold left anywhere on the apron the gate reads difference and finds none, and the plate-heat bar stays down on a dash.",
+      "They try to build a gap — Rudd angles the paddle, they rig a tarp to shade Beck's chest, Kellow banks her stove to leave one cold patch — but the cell only ticks hotter, the tarp traps more heat, and the whole deck slides to a single temperature, the read coming back worse than before.",
+      "Vann, waiting on the north grade for a consignment to read clean, marks that a provable stop has stalled on its first rig, and Merrit does the arithmetic she hates: a stop that can't read drops off Coffey's route and her crew eats cold, with no body warm enough to show against a deck that is warm all over.",
+      "Beck stays open to the dead paddle, the only named warm chest on a deck too hot to read him, trading dry jokes with Kellow about being the warmest useless man on the line while Amil's blank plate hangs a dash beside a gate that now reads every chest as a dash — and nobody laughs.",
+      "Beck spots it first, a second light climbing the north grade behind the rig, Coffey's consolidation rig closing in, and Rudd calls it down the line as the plate-heat bar stays down, the deck gapless, and the desk's unmatched forty-first line waits on a body to ink."
     ],
     "events": [
-      "Inside Sorrel Tank the riders bury Harl nameless under a cairn of warm coal-slag, forbidden by Trask to speak or mark any name, while his copper cools on Beck's chest and the trolley keeps chattering on the far side of the dropped pin.",
-      "A rider from the forty who was never told about the switch thanked \"Harl\" for a fire and a covered shift, and pledged to say the dead man's name aloud to Coffey's auditor, leaving Beck holding a borrowed name and a lie with a volunteer attached.",
-      "Merrit counted Sorrel Tank's stores at sixteen days, laid down the law that only she and Rudd speak at the audit while Beck keeps his coat open and Kellow stays clamped to him, silenced Grier Mabb's plan to vouch for \"Harl,\" and turned her lamp north — where the trolley's jaw stopped open and a steady, non-swinging light came on above the north points.",
-      "Auditor Vann read the take-up spool line by line on the apron, let the nameless forty-first line stand as the desk's own error once Merrit claimed it with her slate, and stamped Sorrel Tank's stop number in its corner before asking which of the forty is Harl.",
-      "Vann read Beck's chest warm at the paddle and logged Sorrel Tank kept, fed, and provable — then told Merrit the sweep will now route its sealed consolidated rigs through her plate-heat gate, each one needing a living chest to count it warm, and that the first is due now.",
-      "The sweep's first sealed rig rolled onto Sorrel Tank's apron throwing cell-heat with no chest behind it, the plate-heat reader found no cold difference to read and the gate bar would not lift, and a second bracket lamp came up the north grade behind it."
+      "Merrit calls Beck up in Harl's warmed copper plate to pass the reading gate the same way the forty did, but the thermopile needle swings and reads a flat dash, the plate-heat bar stays down, and Beck is left standing open-chested as the only warm named read the gate won't take."
     ]
   }
 }
