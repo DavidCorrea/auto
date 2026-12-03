@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "coat open, Harl's copper plate warm at sternum, standing on deck too hot to read him, trading dry jokes about being the warmest useless man on the line"
+      "status": "in tarp shadow, coat buttoned, Harl's plate warming against trapped heat"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "at reading mark with tally slate, forty names proved, forty-first line blank, arithmetic running — a stop that can't read drops off route, crew eats cold"
+      "status": "at reading mark, slate unchanged, forty-first line blank, arithmetic running"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "pressed to Beck's side at Sorrel Tank apron, stove banked low, has spoken the hard number (104°F deck temp) that no one else would say"
+      "status": "stove banked low, cold patch attempt failed, speaking hard numbers"
     },
     {
       "name": "Deller",
@@ -432,7 +432,7 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": "at the plate-heat bank, paddle wiped clean, trying to find a workaround (tarp, shade, move rig) but each blocked by sealed factory design"
+      "status": "at the plate-heat bank, tarp rigged and failed, paddle reading dash on all surfaces"
     },
     {
       "name": "Grier Mabb",
@@ -1360,7 +1360,8 @@
     ],
     "events": [
       "Merrit calls Beck up in Harl's warmed copper plate to pass the reading gate the same way the forty did, but the thermopile needle swings and reads a flat dash, the plate-heat bar stays down, and Beck is left standing open-chested as the only warm named read the gate won't take.",
-      "Kellow states the hard truth — the self-heating cell has warmed the entire apron to skin temperature, eliminating the temperature differential the thermopile needs to read a warm chest, so the gate correctly gives a dash and the bar stays down; Rudd tries to problem-solve but Merrit confirms the sealed rig and cell can't be moved or banked, leaving them stuck in a thermodynamic loop that will cause Sorrel Tank to drop off Coffey's consolidated route unless they find a cold patch."
+      "Kellow states the hard truth — the self-heating cell has warmed the entire apron to skin temperature, eliminating the temperature differential the thermopile needs to read a warm chest, so the gate correctly gives a dash and the bar stays down; Rudd tries to problem-solve but Merrit confirms the sealed rig and cell can't be moved or banked, leaving them stuck in a thermodynamic loop that will cause Sorrel Tank to drop off Coffey's consolidated route unless they find a cold patch.",
+      "Rudd and Kellow attempt to create a temperature differential by tarping the reading mark and angling the paddle to read shaded steel, but the self-heating cell has equalized the entire apron to 104°F, so every read returns a flat dash and the plate-heat bar remains locked down."
     ]
   }
 }
