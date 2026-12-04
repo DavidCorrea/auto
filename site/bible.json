@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "blank plate on a cord, read as a dash by the trolley, still nameless blank stock inside Sorrel Tank."
+      "status": "blank plate on cord at gate, trolley's dash still showing"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "in tarp shadow, coat buttoned, Harl's plate warming against trapped heat"
+      "status": "at the gate throat, coat open, Harl's plate warm, light approaching"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "at reading mark, slate unchanged, forty-first line blank, arithmetic running"
+      "status": "at reading mark, slate with forty-first line blank, tape strip in coat"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "stove banked low, cold patch attempt failed, speaking hard numbers"
+      "status": "stove banked to nothing, hands under arms, not laughing"
     },
     {
       "name": "Deller",
@@ -432,7 +432,7 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": "at the plate-heat bank, tarp rigged and failed, paddle reading dash on all surfaces"
+      "status": "paddle in hand, last read dash"
     },
     {
       "name": "Grier Mabb",
@@ -1362,7 +1362,8 @@
       "Merrit calls Beck up in Harl's warmed copper plate to pass the reading gate the same way the forty did, but the thermopile needle swings and reads a flat dash, the plate-heat bar stays down, and Beck is left standing open-chested as the only warm named read the gate won't take.",
       "Kellow states the hard truth — the self-heating cell has warmed the entire apron to skin temperature, eliminating the temperature differential the thermopile needs to read a warm chest, so the gate correctly gives a dash and the bar stays down; Rudd tries to problem-solve but Merrit confirms the sealed rig and cell can't be moved or banked, leaving them stuck in a thermodynamic loop that will cause Sorrel Tank to drop off Coffey's consolidated route unless they find a cold patch.",
       "Rudd and Kellow attempt to create a temperature differential by tarping the reading mark and angling the paddle to read shaded steel, but the self-heating cell has equalized the entire apron to 104°F, so every read returns a flat dash and the plate-heat bar remains locked down.",
-      "Vann marks the stalled first read on his flimsy while Merrit works the arithmetic — strike the rig and lose the stop's coal, or read the rig and leave the desk's forty-first line waiting on a body — and refuses to say what the one cold thing on the line is, just as Vann's hand lamp unshutters and starts down the grade."
+      "Vann marks the stalled first read on his flimsy while Merrit works the arithmetic — strike the rig and lose the stop's coal, or read the rig and leave the desk's forty-first line waiting on a body — and refuses to say what the one cold thing on the line is, just as Vann's hand lamp unshutters and starts down the grade.",
+      "Beck returns to the gate, opens his coat for another read, gets another dash, trades a dry joke with Kellow about being the warmest useless man on the line, and nobody laughs as the second light continues down the grade toward them."
     ]
   }
 }

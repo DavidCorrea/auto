@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 423686,
-  "passages": 701,
+  "words": 424062,
+  "passages": 702,
   "arcs": [
     {
       "number": 1,
@@ -913,8 +913,8 @@
       "number": 113,
       "numeral": "CXIII",
       "title": "No Difference",
-      "words": 2561,
-      "passages": 4
+      "words": 2937,
+      "passages": 5
     }
   ]
 }
