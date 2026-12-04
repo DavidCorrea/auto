@@ -448,7 +448,7 @@
       "role": "consolidation auditor on Coffey's sweep",
       "wants": "to sign one clean count and carry his own record back up the line unread",
       "flaw": "cannot strike a line he didn't print, so he places it instead, and a placed discrepancy is a findable one",
-      "status": "stamped Sorrel Tank provable, placed the forty-first line stamped with the node’s number, and waits on the north grade as the first consignment arrives."
+      "status": "leaving the north grade on foot, hand lamp unshuttered, descending toward Sorrel Tank's apron with the stalled read marked"
     }
   ],
   "threads": [
@@ -1361,7 +1361,8 @@
     "events": [
       "Merrit calls Beck up in Harl's warmed copper plate to pass the reading gate the same way the forty did, but the thermopile needle swings and reads a flat dash, the plate-heat bar stays down, and Beck is left standing open-chested as the only warm named read the gate won't take.",
       "Kellow states the hard truth — the self-heating cell has warmed the entire apron to skin temperature, eliminating the temperature differential the thermopile needs to read a warm chest, so the gate correctly gives a dash and the bar stays down; Rudd tries to problem-solve but Merrit confirms the sealed rig and cell can't be moved or banked, leaving them stuck in a thermodynamic loop that will cause Sorrel Tank to drop off Coffey's consolidated route unless they find a cold patch.",
-      "Rudd and Kellow attempt to create a temperature differential by tarping the reading mark and angling the paddle to read shaded steel, but the self-heating cell has equalized the entire apron to 104°F, so every read returns a flat dash and the plate-heat bar remains locked down."
+      "Rudd and Kellow attempt to create a temperature differential by tarping the reading mark and angling the paddle to read shaded steel, but the self-heating cell has equalized the entire apron to 104°F, so every read returns a flat dash and the plate-heat bar remains locked down.",
+      "Vann marks the stalled first read on his flimsy while Merrit works the arithmetic — strike the rig and lose the stop's coal, or read the rig and leave the desk's forty-first line waiting on a body — and refuses to say what the one cold thing on the line is, just as Vann's hand lamp unshutters and starts down the grade."
     ]
   }
 }
