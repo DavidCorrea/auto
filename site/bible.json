@@ -1340,7 +1340,9 @@
           "summary": "Merrit climbs the north grade with the torn discrepancy tape and places it in Jyn's hand as written authority from the desk; Jyn throws the points, Coffey's rig is routed onto the dead spur without stopping, and the desk's line travels north on paper while Beck stays logged as Harl at Sorrel Tank."
         }
       ],
-      "chapterSummaries": [],
+      "chapterSummaries": [
+        "On Sorrel Tank's apron the crewless rig's cell had cooked deck, plate, paddle and air to one temperature, so the thermopile gave a flat dash and the plate-heat bar stayed down no matter how Rudd angled the read. Coffey's consolidation rig then climbed the grade, read Beck clean against its own cold deck, lifted its bar, and sent a pulse to the dead switch before rolling off toward the spur. It logged Sorrel Tank provable with Vann's forty-first discrepancy line placed on paper rather than inked on a body, leaving Beck still wearing Harl's plate under a gate that reads him as nothing."
+      ],
       "summary": "",
       "isClosed": false,
       "firstChapter": 113
@@ -1348,23 +1350,19 @@
   ],
   "chapter": {
     "arc": 20,
-    "number": 113,
-    "title": "No Difference",
+    "number": 114,
+    "title": "Jyn's Switch",
     "beats": [
-      "The crewless rig squats on Sorrel Tank's apron, ramp light amber and crew box dark, its self-heating cell ticking under the deck; Rudd works Merrit's plate-heat bank while Merrit calls Beck up in Harl's copper plate for the same warm named read that carried the forty through, and Beck opens his coat to the paddle — the needle swings and gives a dash.",
-      "Kellow says the hard number out loud: the cell has cooked the deck to skin heat, and the thermopile reads a warm chest only against something colder, so with no cold left anywhere on the apron the gate reads difference and finds none, and the plate-heat bar stays down on a dash.",
-      "They try to build a gap — Rudd angles the paddle, they rig a tarp to shade Beck's chest, Kellow banks her stove to leave one cold patch — but the cell only ticks hotter, the tarp traps more heat, and the whole deck slides to a single temperature, the read coming back worse than before.",
-      "Vann, waiting on the north grade for a consignment to read clean, marks that a provable stop has stalled on its first rig, and Merrit does the arithmetic she hates: a stop that can't read drops off Coffey's route and her crew eats cold, with no body warm enough to show against a deck that is warm all over.",
-      "Beck stays open to the dead paddle, the only named warm chest on a deck too hot to read him, trading dry jokes with Kellow about being the warmest useless man on the line while Amil's blank plate hangs a dash beside a gate that now reads every chest as a dash — and nobody laughs.",
-      "Beck spots it first, a second light climbing the north grade behind the rig, Coffey's consolidation rig closing in, and Rudd calls it down the line as the plate-heat bar stays down, the deck gapless, and the desk's unmatched forty-first line waits on a body to ink."
+      "At the dead switch north of Spur Seven-Eleven, Jyn sits the stand with her lamp shuttered to a slit and the points still set to the last logged route, the lever pinned in its keeper; she says her rule out loud to nobody — iron moves for written paper off a board that logs, and for nothing else, not a light, not a voice, not a pulse — and tells the story of the switchman at Relay Twelve who put a pry bar on points a rig was already taking. Eight wheels start up the grade below her.",
+      "The consolidation rig climbs and stops short of the stand with its ramp light amber: the line's junction acknowledged the pulse, so the rig's board reads dead spur set, but its track circuit shows no proved route and it will not roll on a dash. Coffey comes down out of the crew box with his flimsy and stamp case, leaving a sweep hand at the console with the cell ticking slower and deeper under the deck.",
+      "Coffey walks to the stand and puts his own glove on the lever, and Jyn stands in the stand's throat and reads his own sweep rule back to him word for word: no throw without written order from a logged board. He wrote that rule. Breaking it breaks the spotless record he came up the line to make, and the two of them stand there trading it back and forth while the rig idles and the sweep hand calls the bell countdown out the door.",
+      "Coffey tries to buy her instead — a bunk on the winter roster, her name chalked on the sweep board where she could hold it and read it — and Jyn refuses to be counted, because a counted woman answers for a derailment and an uncounted one is only weather. The points stay where she set them, Coffey's sweep stalls on the grade with the desk waiting on paper, and Jyn writes nothing in her book.",
+      "On the apron below, Rudd banks the stove to nothing and Merrit watches the sweep rig sit dead on the grade, stopped by a woman with no name on any board; she takes the torn tape strip out of her coat for the first time and lets Kellow read it — a placed forty-first line stamped with Sorrel Tank's own stop number, which means the desk can find the body it belongs to.",
+      "On the grade between the stand and the tank, Merrit meets Vann coming down with his hand lamp unshuttered, and he tells her everything before she asks: a placed line is a findable one, a tape is not an order, but a stamped tape off a logged board is written paper, and written paper is the only thing Jyn has ever taken. He will not carry it up himself — he cannot put his hand on a thing that crosses his own stamp — and he keeps walking down toward the apron and the boy in the open coat.",
+      "At the stand Coffey gives up on the lever, writes a demand on his flimsy for the unmatched body at Sorrel Tank, and sends the sweep hand down the grade with it; Jyn watches the second lamp start down past Vann's, and on the apron Beck sees two lights coming and buttons his coat over a dead man's number."
     ],
     "events": [
-      "Merrit calls Beck up in Harl's warmed copper plate to pass the reading gate the same way the forty did, but the thermopile needle swings and reads a flat dash, the plate-heat bar stays down, and Beck is left standing open-chested as the only warm named read the gate won't take.",
-      "Kellow states the hard truth — the self-heating cell has warmed the entire apron to skin temperature, eliminating the temperature differential the thermopile needs to read a warm chest, so the gate correctly gives a dash and the bar stays down; Rudd tries to problem-solve but Merrit confirms the sealed rig and cell can't be moved or banked, leaving them stuck in a thermodynamic loop that will cause Sorrel Tank to drop off Coffey's consolidated route unless they find a cold patch.",
-      "Rudd and Kellow attempt to create a temperature differential by tarping the reading mark and angling the paddle to read shaded steel, but the self-heating cell has equalized the entire apron to 104°F, so every read returns a flat dash and the plate-heat bar remains locked down.",
-      "Vann marks the stalled first read on his flimsy while Merrit works the arithmetic — strike the rig and lose the stop's coal, or read the rig and leave the desk's forty-first line waiting on a body — and refuses to say what the one cold thing on the line is, just as Vann's hand lamp unshutters and starts down the grade.",
-      "Beck returns to the gate, opens his coat for another read, gets another dash, trades a dry joke with Kellow about being the warmest useless man on the line, and nobody laughs as the second light continues down the grade toward them.",
-      "The consolidation rig arrives, reads Beck clean on its cold deck, lifts its bar, logs the stop as provable, places the forty-first discrepancy line on paper with Sorrel Tank's number, and routes itself onto the dead spur toward the wrecked ghost rig — leaving Sorrel Tank's own rig stalled on a hot deck with a dash, and the desk's placed line waiting for a body to match it."
+      "Jyn keeps the dead switch pinned and her book empty, recites her written-paper rule to nobody, tells herself the Relay Twelve switchman's story, and hears eight wheels start climbing toward her."
     ]
   }
 }
