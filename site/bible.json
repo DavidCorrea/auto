@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "at the gate throat, coat open, Harl's plate warm, light approaching"
+      "status": "standing at Sorrel Tank's gate in Harl's copper plate, logged as the warm chest that passed the consolidation rig's read, but still a dash on Sorrel Tank's own hot deck"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "at reading mark, slate with forty-first line blank, tape strip in coat"
+      "status": "holding the torn discrepancy tape strip, forty-first line placed by Vann on paper but uninked on a body"
     },
     {
       "name": "Kellow",
@@ -1363,7 +1363,8 @@
       "Kellow states the hard truth — the self-heating cell has warmed the entire apron to skin temperature, eliminating the temperature differential the thermopile needs to read a warm chest, so the gate correctly gives a dash and the bar stays down; Rudd tries to problem-solve but Merrit confirms the sealed rig and cell can't be moved or banked, leaving them stuck in a thermodynamic loop that will cause Sorrel Tank to drop off Coffey's consolidated route unless they find a cold patch.",
       "Rudd and Kellow attempt to create a temperature differential by tarping the reading mark and angling the paddle to read shaded steel, but the self-heating cell has equalized the entire apron to 104°F, so every read returns a flat dash and the plate-heat bar remains locked down.",
       "Vann marks the stalled first read on his flimsy while Merrit works the arithmetic — strike the rig and lose the stop's coal, or read the rig and leave the desk's forty-first line waiting on a body — and refuses to say what the one cold thing on the line is, just as Vann's hand lamp unshutters and starts down the grade.",
-      "Beck returns to the gate, opens his coat for another read, gets another dash, trades a dry joke with Kellow about being the warmest useless man on the line, and nobody laughs as the second light continues down the grade toward them."
+      "Beck returns to the gate, opens his coat for another read, gets another dash, trades a dry joke with Kellow about being the warmest useless man on the line, and nobody laughs as the second light continues down the grade toward them.",
+      "The consolidation rig arrives, reads Beck clean on its cold deck, lifts its bar, logs the stop as provable, places the forty-first discrepancy line on paper with Sorrel Tank's number, and routes itself onto the dead spur toward the wrecked ghost rig — leaving Sorrel Tank's own rig stalled on a hot deck with a dash, and the desk's placed line waiting for a body to match it."
     ]
   }
 }
