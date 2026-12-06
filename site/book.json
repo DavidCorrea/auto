@@ -1,7 +1,7 @@
 {
   "title": "Auto",
-  "words": 426723,
-  "passages": 706,
+  "words": 427306,
+  "passages": 707,
   "arcs": [
     {
       "number": 1,
@@ -920,8 +920,8 @@
       "number": 114,
       "numeral": "CXIV",
       "title": "Jyn's Switch",
-      "words": 1677,
-      "passages": 3
+      "words": 2260,
+      "passages": 4
     }
   ]
 }

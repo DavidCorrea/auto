@@ -200,7 +200,7 @@
       "role": "line consolidation marshal",
       "wants": "fold the Interior's scattered off-schedule nodes into fewer provable ones before deep cold, so the schedule runs clean and the most people eat by the clock",
       "flaw": "trusts the schedule over the people who break it to live, and will dissolve a fed, happy node just because it runs off-book",
-      "status": "at switch stand, glove on lever, flimsy and stamp case on belt, demanding Jyn throw based on desk's placed discrepancy line"
+      "status": "at dead switch, stepped back from lever without throwing, sweep stalled on grade with desk waiting on paper"
     },
     {
       "name": "Rell",
@@ -392,7 +392,7 @@
       "role": "switch-tender at the dead switch north of Spur Seven-Eleven",
       "wants": "to keep her lamp lit and her switch set to the last logged route so she is never blamed for a derailment",
       "flaw": "she believes a dark switch is safer than a wrong one, so she will not throw points without a written order from a logged board that will never come",
-      "status": "at dead switch north of Spur Seven-Eleven, lamp shuttered, lever pinned, refusing to throw without written order from logged board; has read consolidation discrepancy tapes and knows the cost of overridden switches"
+      "status": "remains at dead switch, lever pinned, book unopened, refuses to write anything or be counted"
     },
     {
       "name": "Harl",
@@ -1364,7 +1364,8 @@
     "events": [
       "Jyn keeps the dead switch pinned and her book empty, recites her written-paper rule to nobody, tells herself the Relay Twelve switchman's story, and hears eight wheels start climbing toward her.",
       "Coffey's consolidation rig stops at the dead switch, unable to proceed without a proved route; Coffey exits the crew box with flimsy and stamp case, leaving a sweep hand at the console as the self-heating cell ticks slower and deeper under the deck.",
-      "Coffey attempts to throw the switch lever at the dead switch, but Jyn refuses by quoting his own rule and giving a concrete reason: she has read the discrepancy tapes from consolidation runs and seen what happens when a marshal's voice overrides a switch's book — rigs roll onto dead spurs, rails spread, wreckage sits until thaw because the schedule says it isn't there; she demands wet-stamped, signed paper from a logged board before she will throw."
+      "Coffey attempts to throw the switch lever at the dead switch, but Jyn refuses by quoting his own rule and giving a concrete reason: she has read the discrepancy tapes from consolidation runs and seen what happens when a marshal's voice overrides a switch's book — rigs roll onto dead spurs, rails spread, wreckage sits until thaw because the schedule says it isn't there; she demands wet-stamped, signed paper from a logged board before she will throw.",
+      "Coffey offers Jyn a counted bunk and a place on the sweep board, she refuses to be logged or to throw the switch without written paper, so the consolidation rig stalls on the grade while an unlogged hand lamp approaches down the line."
     ]
   }
 }
