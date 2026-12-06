@@ -144,7 +144,7 @@
       "role": "Marrow Cut's plate-cutter, own plate blank",
       "wants": "to remember the name they cut off their own chest",
       "flaw": "must cut any name spoken aloud before them with two witnesses, and every cut takes another letter of their own name with it",
-      "status": "blank plate on cord at gate, trolley's dash still showing"
+      "status": "inside tank with blank plate on cord"
     },
     {
       "name": "Halla Sim",
@@ -168,7 +168,7 @@
       "role": "Marrow Cut yard runner, fourteen, second witness",
       "wants": "a bunk counted to him on the yard's board instead of the coal locker",
       "flaw": "folds and gives up whatever he is asked for the moment someone raises their voice",
-      "status": "standing at Sorrel Tank's gate in Harl's copper plate, logged as the warm chest that passed the consolidation rig's read, but still a dash on Sorrel Tank's own hot deck"
+      "status": "in tank doorway, coat open over Harl's plate"
     },
     {
       "name": "Calder Voss",
@@ -408,7 +408,7 @@
       "role": "consolidation tank-keeper at Sorrel Tank, running the sweep's reading gate",
       "wants": "to keep Sorrel Tank off Coffey's dissolve-list by passing one clean count, so her crew eats and she keeps her post",
       "flaw": "reads a count as a count and will turn people into the cold over an unmatched body, until the unmatched body is the only thing that can save her own",
-      "status": "holding the torn discrepancy tape strip, forty-first line placed by Vann on paper but uninked on a body"
+      "status": "climbing north grade toward dead switch with discrepancy tape in pocket"
     },
     {
       "name": "Kellow",
@@ -416,7 +416,7 @@
       "role": "Marrow Cut yard rider, one of Trask's forty",
       "wants": "a counted bunk before the cold",
       "flaw": "says the hard thing out loud to people who can't act on it",
-      "status": "stove banked to nothing, hands under arms, not laughing"
+      "status": "remaining at Sorrel Tank apron, stove banked"
     },
     {
       "name": "Deller",
@@ -432,7 +432,7 @@
       "role": "Sorrel Tank gate clerk, works Merrit's plate-heat paddle and bank",
       "wants": "to get the column read and his hands back before the cold takes the ends of them",
       "flaw": "narrates the rule out loud to people who can't do anything with it, then does exactly what he's told",
-      "status": "paddle in hand, last read dash"
+      "status": "at gate with paddle, bank dead"
     },
     {
       "name": "Grier Mabb",
@@ -1365,7 +1365,8 @@
       "Jyn keeps the dead switch pinned and her book empty, recites her written-paper rule to nobody, tells herself the Relay Twelve switchman's story, and hears eight wheels start climbing toward her.",
       "Coffey's consolidation rig stops at the dead switch, unable to proceed without a proved route; Coffey exits the crew box with flimsy and stamp case, leaving a sweep hand at the console as the self-heating cell ticks slower and deeper under the deck.",
       "Coffey attempts to throw the switch lever at the dead switch, but Jyn refuses by quoting his own rule and giving a concrete reason: she has read the discrepancy tapes from consolidation runs and seen what happens when a marshal's voice overrides a switch's book — rigs roll onto dead spurs, rails spread, wreckage sits until thaw because the schedule says it isn't there; she demands wet-stamped, signed paper from a logged board before she will throw.",
-      "Coffey offers Jyn a counted bunk and a place on the sweep board, she refuses to be logged or to throw the switch without written paper, so the consolidation rig stalls on the grade while an unlogged hand lamp approaches down the line."
+      "Coffey offers Jyn a counted bunk and a place on the sweep board, she refuses to be logged or to throw the switch without written paper, so the consolidation rig stalls on the grade while an unlogged hand lamp approaches down the line.",
+      "Merrit shows Kellow the placed discrepancy tape stamped with Sorrel Tank's stop number, confirms the desk can find the unmatched body, and begins climbing the north grade toward Jyn's dead switch with the tape in her pocket."
     ]
   }
 }
